@@ -1,1 +1,92 @@
-var a10_0x19daa3=a10_0x2403;(function(_0x23ebdc,_0x5b5064){var _0x18acf7=a10_0x2403,_0x574df9=_0x23ebdc();while(!![]){try{var _0x228f37=parseInt(_0x18acf7(0x8e,'I!h^'))/0x1+-parseInt(_0x18acf7(0x9b,'%!7%'))/0x2*(parseInt(_0x18acf7(0x7e,'9yG2'))/0x3)+-parseInt(_0x18acf7(0x96,'8itq'))/0x4*(-parseInt(_0x18acf7(0x89,'8itq'))/0x5)+-parseInt(_0x18acf7(0x9a,'yjR7'))/0x6*(-parseInt(_0x18acf7(0x94,'mtvy'))/0x7)+-parseInt(_0x18acf7(0x7d,'8itq'))/0x8+-parseInt(_0x18acf7(0x98,'Zn^r'))/0x9+parseInt(_0x18acf7(0x82,'yjR7'))/0xa*(parseInt(_0x18acf7(0x9c,'CdGv'))/0xb);if(_0x228f37===_0x5b5064)break;else _0x574df9['push'](_0x574df9['shift']());}catch(_0x483522){_0x574df9['push'](_0x574df9['shift']());}}}(a10_0x3533,0xe21e3));function a10_0x3533(){var _0x3cefaa=['gmo5W6ZdT8owWPCkW4eJ','WPWLW73dTthcHamLWQPs','W5izCa8','W7HGm3hcSeC','dSk3W7ioWQy','W4r1BCk5p2K2c0K/W4OxW74u','bmk7W74iWOW0WQSHW5PHrc8','kmkNA8kH','W4PCW6FdVXtcUrXwW4C9nCo/','e8kuW6FdJIRdNW3cLSoEt8ko','smova8kEFKTvW6VdUG','eSkyW6xdII7cNGdcRCo0w8kIW4u','A8ocrmolWORcOfHE','W7COvczQ','vmooDSkm','W6nFcCoUWR0','DNP1dW','W4DXBSk9psTMxLqQW4q','jCokzSoIWR/cLW','AfOGnW','dhdcM8kupW','W5ngW7/dPWBcQw03WO59DSkT','kJKyWOKpWOSNW7OOWO3dRs4H','zmoWxW','WQG6WOxcGgpdHW','WR8VWOpcJa','WOFcTH4eWRH0yCkG','smooWRZcIvFdGGZcKmox','mG0RWQfqnMhcGmoj','WOpcRd8tWQj8FmkI','W4b2ASoiAr1hBKi','oGJdG1/cRW','Emo2emkIWQFcM8o4W4uxW5dcHYjQmW','uCoSWQjBW4fOWPu2W5L8','rmowamobiLTYW7tdI8kEWOe','W7v1CuRcVwbdWR0','W4VdPsKlW6roAMpcUvmAWOe','W4b+WRNdGq7cHsGSWRq','pW8VW74YawhcQ8oHlmkl','W7K7W4mjWOxcRJjqqCotWPJcLM7dSW','kmogWPSqg1q','WPjFu8og','w8oYWQy0WRRcKbapsq','AhjnW7T8','W57dIfJdNSkPxNm','wLPej8kjsNG'];a10_0x3533=function(){return _0x3cefaa;};return a10_0x3533();}function a10_0x2403(_0x3166ef,_0x20ab6e){_0x3166ef=_0x3166ef-0x78;var _0x3d5c32=a10_0x3533();var _0x165568=_0x3d5c32[_0x3166ef];if(a10_0x2403['bTxdBj']===undefined){var _0x2cd770=function(_0x241df8){var _0x46bf93='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';var _0x3e6809='',_0xbb44dd='',_0x1a9acf=_0x3e6809+_0x2cd770,_0x3e631a=(''+function(){return 0x0;})['indexOf']('\x0a')!==-0x1;for(var _0x3e118b=0x0,_0x5b58cd,_0x1ce374,_0x11a81c=0x0;_0x1ce374=_0x241df8['charAt'](_0x11a81c++);~_0x1ce374&&(_0x5b58cd=_0x3e118b%0x4?_0x5b58cd*0x40+_0x1ce374:_0x1ce374,_0x3e118b++%0x4)?_0x3e6809+=_0x3e631a||_0x1a9acf['charCodeAt'](_0x11a81c+0xa)-0xa!==0x0?String['fromCharCode'](0xff&_0x5b58cd>>(-0x2*_0x3e118b&0x6)):_0x3e118b:0x0){_0x1ce374=_0x46bf93['indexOf'](_0x1ce374);}for(var _0x54ed93=0x0,_0x4002b4=_0x3e6809['length'];_0x54ed93<_0x4002b4;_0x54ed93++){_0xbb44dd+='%'+('00'+_0x3e6809['charCodeAt'](_0x54ed93)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0xbb44dd);};var _0x5a387d=function(_0x1b2d12,_0x5e8ab1){var _0x2cf910=[],_0x39e67e=0x0,_0x3a1928,_0x559f71='';_0x1b2d12=_0x2cd770(_0x1b2d12);var _0x3a5562;for(_0x3a5562=0x0;_0x3a5562<0x100;_0x3a5562++){_0x2cf910[_0x3a5562]=_0x3a5562;}for(_0x3a5562=0x0;_0x3a5562<0x100;_0x3a5562++){_0x39e67e=(_0x39e67e+_0x2cf910[_0x3a5562]+_0x5e8ab1['charCodeAt'](_0x3a5562%_0x5e8ab1['length']))%0x100,_0x3a1928=_0x2cf910[_0x3a5562],_0x2cf910[_0x3a5562]=_0x2cf910[_0x39e67e],_0x2cf910[_0x39e67e]=_0x3a1928;}_0x3a5562=0x0,_0x39e67e=0x0;for(var _0x5b0c45=0x0;_0x5b0c45<_0x1b2d12['length'];_0x5b0c45++){_0x3a5562=(_0x3a5562+0x1)%0x100,_0x39e67e=(_0x39e67e+_0x2cf910[_0x3a5562])%0x100,_0x3a1928=_0x2cf910[_0x3a5562],_0x2cf910[_0x3a5562]=_0x2cf910[_0x39e67e],_0x2cf910[_0x39e67e]=_0x3a1928,_0x559f71+=String['fromCharCode'](_0x1b2d12['charCodeAt'](_0x5b0c45)^_0x2cf910[(_0x2cf910[_0x3a5562]+_0x2cf910[_0x39e67e])%0x100]);}return _0x559f71;};a10_0x2403['ysjYOE']=_0x5a387d,a10_0x2403['MdbUft']={},a10_0x2403['bTxdBj']=!![];}var _0x353306=_0x3d5c32[0x0];a10_0x2403['yqvnwn']!==_0x353306&&(a10_0x2403['MdbUft']={},a10_0x2403['yqvnwn']=_0x353306);var _0x240399=a10_0x2403['MdbUft'][_0x3166ef];if(_0x240399===undefined){if(a10_0x2403['lDWycU']===undefined){var _0x30543a=function(_0x55cf35){this['dprgAI']=_0x55cf35,this['hYnlMy']=[0x1,0x0,0x0],this['Hsxdzh']=function(){return'newState';},this['DXRFGP']='\x5c\x77\x2b\x20\x2a\x5c\x28\x5c\x29\x20\x2a\x7b\x5c\x77\x2b\x20\x2a',this['nYFjwl']='\x5b\x27\x7c\x22\x5d\x2e\x2b\x5b\x27\x7c\x22\x5d\x3b\x3f\x20\x2a\x7d';};_0x30543a['prototype']['MxjMCw']=function(){var _0x3eb07e=new RegExp(this['DXRFGP']+this['nYFjwl']),_0x290db1=_0x3eb07e['test'](this['Hsxdzh']['toString']())?--this['hYnlMy'][0x1]:--this['hYnlMy'][0x0];return this['GxGPtr'](_0x290db1);},_0x30543a['prototype']['GxGPtr']=function(_0x26f182){if(!Boolean(~_0x26f182))return _0x26f182;return this['hZmCsU'](this['dprgAI']);},_0x30543a['prototype']['hZmCsU']=function(_0x5ef41b){for(var _0x1983ca=0x0,_0x437d45=this['hYnlMy']['length'];_0x1983ca<_0x437d45;_0x1983ca++){this['hYnlMy']['push'](Math['round'](Math['random']())),_0x437d45=this['hYnlMy']['length'];}return _0x5ef41b(this['hYnlMy'][0x0]);},(''+function(){return 0x0;})['indexOf']('\x0a')===-0x1&&new _0x30543a(a10_0x2403)['MxjMCw'](),a10_0x2403['lDWycU']=!![];}_0x165568=a10_0x2403['ysjYOE'](_0x165568,_0x20ab6e),a10_0x2403['MdbUft'][_0x3166ef]=_0x165568;}else _0x165568=_0x240399;return _0x165568;}var a10_0x2cd770=(function(){var _0x5a18f8=!![];return function(_0x364713,_0x4fd0d7){var _0x115858=_0x5a18f8?function(){var _0x5b1184=a10_0x2403;if(_0x4fd0d7){var _0x5a453e=_0x4fd0d7[_0x5b1184(0x85,'oB7w')](_0x364713,arguments);return _0x4fd0d7=null,_0x5a453e;}}:function(){};return _0x5a18f8=![],_0x115858;};}()),a10_0x165568=a10_0x2cd770(this,function(){var _0x16aa3f=a10_0x2403,_0x3fc868={'dNPHa':function(_0x5b5bb0,_0x5a7015){return _0x5b5bb0!==_0x5a7015;},'SIVcY':_0x16aa3f(0x8d,'*ePi')};if(_0x3fc868[_0x16aa3f(0x97,'yKCm')](a10_0x165568['bind']()['toString']()[_0x16aa3f(0xa5,'mBo$')]('\x0a'),-0x1))return;return a10_0x165568[_0x16aa3f(0x95,'!95^')]()[_0x16aa3f(0xa0,'hqB2')](_0x3fc868[_0x16aa3f(0x8c,'k5)A')])[_0x16aa3f(0x84,'kPX#')]()['constructor'](a10_0x165568)[_0x16aa3f(0x8a,'*R&9')](_0x3fc868['SIVcY']);});a10_0x165568();import{DataTypes,Model}from'sequelize';export class Orders extends Model{static[a10_0x19daa3(0x93,'p^b(')](_0x1fd70a){var _0x171e4a=a10_0x19daa3,_0x32db01={'FKTzq':'updated_at','ardQr':'sales','sxmDF':_0x171e4a(0x92,'!95^'),'uVSCu':_0x171e4a(0x79,'gxKm')};Orders[_0x171e4a(0x86,'e&O*')]({'id':{'type':DataTypes['INTEGER'],'primaryKey':!![],'autoIncrement':!![]},'customer_id':{'type':DataTypes[_0x171e4a(0xa4,'9^Ss')],'allowNull':![]},'order_type':{'type':DataTypes[_0x171e4a(0xa1,'5Xot')](_0x32db01['ardQr'],_0x32db01[_0x171e4a(0xa3,'I!h^')]),'allowNull':![],'defaultValue':_0x32db01[_0x171e4a(0x7c,'#Myj')]},'order_number':{'type':DataTypes[_0x171e4a(0x7b,'ji&Y')](0x32),'allowNull':![],'unique':!![]},'shipment_tracking_number':{'type':DataTypes[_0x171e4a(0x90,'*ePi')],'allowNull':!![]},'status':{'type':DataTypes['ENUM']('0','1','2','3','4','5','6','7'),'defaultValue':'1'},'notes':{'type':DataTypes[_0x171e4a(0x7f,'yjR7')],'allowNull':!![]},'payment_status':{'type':DataTypes[_0x171e4a(0x88,'mBo$')]('0','1','2'),'defaultValue':'0'},'paid_at':{'type':DataTypes['DATE'],'allowNull':!![]},'total_amount':{'type':DataTypes['STRING'],'allowNull':!![]},'order_meta':{'type':DataTypes[_0x171e4a(0x87,'!5x7')],'allowNull':!![]},'shipping_charges':{'type':DataTypes['DECIMAL'](0xc,0x2),'defaultValue':0x0},'discount':{'type':DataTypes['INTEGER'],'allowNull':!![]},'deleted_at':{'type':DataTypes[_0x171e4a(0x7a,'oB7w')],'allowNull':!![],'defaultValue':null},'created_at':{'type':DataTypes[_0x171e4a(0x8b,'#3NH')],'allowNull':![],'defaultValue':DataTypes[_0x171e4a(0x8f,'FnQj')]},'updated_at':{'type':DataTypes[_0x171e4a(0x91,'*ePi')],'allowNull':!![],'defaultValue':null}},{'sequelize':_0x1fd70a,'tableName':_0x32db01['uVSCu'],'timestamps':![],'paranoid':!![],'deletedAt':_0x171e4a(0x99,'9yG2'),'hooks':{'beforeUpdate':_0x43493c=>{_0x43493c['setDataValue'](_0x32db01['FKTzq'],new Date());}}});}}
+import { DataTypes, Model, } from "sequelize";
+export class Orders extends Model {
+    static initModel(sequelize) {
+        Orders.init({
+            id: {
+                type: DataTypes.INTEGER,
+                primaryKey: true,
+                autoIncrement: true,
+            },
+            customer_id: {
+                type: DataTypes.INTEGER,
+                allowNull: false,
+            },
+            order_type: {
+                type: DataTypes.ENUM("sales", "purchase"),
+                allowNull: false,
+                defaultValue: "sales",
+            },
+            order_number: {
+                type: DataTypes.STRING(50),
+                allowNull: false,
+                unique: true,
+            },
+            shipment_tracking_number: {
+                type: DataTypes.STRING,
+                allowNull: true,
+            },
+            status: {
+                type: DataTypes.ENUM("0", "1", "2", "3", "4", "5", "6", "7"),
+                defaultValue: "1",
+                // comment:
+                //   "Order Status: 0 = Cancelled (order terminated), 1 = Created (new order), 2 = Draft (not finalized), 3 = Confirmed/LocationSet (approved for processing), 4 = Ready to Ship (packed and awaiting dispatch), 5 = In Shipment (currently being transported), 6 = Shipped (dispatched to carrier), 7 = Completed (successfully delivered and closed).",
+            },
+            notes: {
+                type: DataTypes.TEXT,
+                allowNull: true,
+            },
+            payment_status: {
+                type: DataTypes.ENUM("0", "1", "2"),
+                defaultValue: "0",
+                //comment:
+                //   "Payment Status: 0 = Pending, 1 = Paid, 2 = Partial"
+            },
+            paid_at: {
+                type: DataTypes.DATE,
+                allowNull: true,
+            },
+            total_amount: {
+                type: DataTypes.STRING,
+                allowNull: true,
+            },
+            order_meta: {
+                type: DataTypes.JSONB,
+                allowNull: true,
+            },
+            shipping_charges: {
+                type: DataTypes.DECIMAL(12, 2),
+                defaultValue: 0,
+            },
+            discount: {
+                type: DataTypes.INTEGER,
+                allowNull: true,
+            },
+            deleted_at: {
+                type: DataTypes.DATE,
+                allowNull: true,
+                defaultValue: null,
+            },
+            created_at: {
+                type: DataTypes.DATE,
+                allowNull: false,
+                defaultValue: DataTypes.NOW,
+            },
+            updated_at: {
+                type: DataTypes.DATE,
+                allowNull: true,
+                defaultValue: null,
+            },
+        }, {
+            sequelize,
+            tableName: "ims_orders",
+            timestamps: false,
+            paranoid: true,
+            deletedAt: "deleted_at",
+            hooks: {
+                beforeUpdate: (purchaseOrder) => {
+                    purchaseOrder.setDataValue("updated_at", new Date());
+                },
+            },
+        });
+    }
+}

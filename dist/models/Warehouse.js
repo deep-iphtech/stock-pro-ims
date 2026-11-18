@@ -1,1 +1,48 @@
-(function(_0x438013,_0x3f9d1d){var _0xec9f4b=a11_0x8bb8,_0xa65d33=_0x438013();while(!![]){try{var _0x80faa9=-parseInt(_0xec9f4b(0xf9,'E102'))/0x1+-parseInt(_0xec9f4b(0xf5,'W%kN'))/0x2+parseInt(_0xec9f4b(0xeb,'[%aM'))/0x3*(-parseInt(_0xec9f4b(0xea,'Ljh%'))/0x4)+-parseInt(_0xec9f4b(0xed,'x53@'))/0x5*(-parseInt(_0xec9f4b(0x104,'WI*f'))/0x6)+parseInt(_0xec9f4b(0x105,'sONP'))/0x7+-parseInt(_0xec9f4b(0x100,'x53@'))/0x8*(parseInt(_0xec9f4b(0xfd,'m[UV'))/0x9)+parseInt(_0xec9f4b(0xe7,'bZ7z'))/0xa*(parseInt(_0xec9f4b(0xff,'dr0k'))/0xb);if(_0x80faa9===_0x3f9d1d)break;else _0xa65d33['push'](_0xa65d33['shift']());}catch(_0x652c58){_0xa65d33['push'](_0xa65d33['shift']());}}}(a11_0x6b81,0x1e03c));function a11_0x6b81(){var _0x425b29=['CMrlWRBdVSo9W5WcWOXLmw8','dsJdRhPAi8kU','lYldMa1nwcWJW4/dT0pdKG','c8o2B8oZmxu','fXddT8oA','gKFdRw8eowhcVqLZ','uL7dVgndWRNdMCotmmkkruC','W7ZcGYu','Fa7dGx5mjCkx','peJdVHSvoa','jdOqW7BcU8k4W7S0WP5giG','r8koW6DnWPnlW6CZC8kBWOGO','WQFcHbqc','oSkkW4yoyW','E8kml8kqcq','sCkGpSoli37dNtFdIW','nSk7W6SW','ldqMWRJdSWtcGw4HWOygWQi','mcK8WQpdRX/dOtvTW6X0W7u','q0JcN8onW5dcRmks','W6/dGCkFC8kJ','ahxdMN5VbmkRW6i','oeaJufLGCCoV','ErO/yu9TCCoT','FrXaBLPQtCoIWPm','n3HxW7ZcJ3VdJa','WOulW7ddQCk6','W7WxW7VdTCoa','ldPiWQBcKG','W58Bl8odW7lcH3a9wCkpWQu','W5vfB8k7WPFcTLe','aCotWOmiW5evW54S','edidpxpcIapcVmkkh04d','pH/cRZVdQgijfbxcHapcJq','g0RcGSkFESkCvSknbWvy','vwRdQ8kLsGNcGHdcQCkiWPrlW5dcPq','lSkEEmkplW','W4ddH8kpbSokFmo8BXfljhdcOG','p8o+ba7dHsLNW74'];a11_0x6b81=function(){return _0x425b29;};return a11_0x6b81();}var a11_0x46a93c=(function(){var _0xa6131b=!![];return function(_0x1e7924,_0x3f3a38){var _0x19fba4=_0xa6131b?function(){var _0x5aa4ea=a11_0x8bb8;if(_0x3f3a38){var _0x2b8930=_0x3f3a38[_0x5aa4ea(0xfc,'X$O4')](_0x1e7924,arguments);return _0x3f3a38=null,_0x2b8930;}}:function(){};return _0xa6131b=![],_0x19fba4;};}()),a11_0x53302d=a11_0x46a93c(this,function(){var _0xe4bb64=a11_0x8bb8,_0x212220={'nXCZF':function(_0x55afb4,_0x2f3a51){return _0x55afb4!==_0x2f3a51;},'eylXR':_0xe4bb64(0xe9,'Ljh%')};if(_0x212220[_0xe4bb64(0xe5,'&pn!')](a11_0x53302d[_0xe4bb64(0xe8,'&pn!')]()[_0xe4bb64(0xfe,'y@yi')]()['indexOf']('\x0a'),-0x1))return;return a11_0x53302d[_0xe4bb64(0xf7,'N7rj')]()[_0xe4bb64(0x102,'bZ7z')](_0x212220['eylXR'])[_0xe4bb64(0xee,'1hZ6')]()[_0xe4bb64(0xe2,'dr0k')](a11_0x53302d)['search'](_0x212220[_0xe4bb64(0xec,'zMoF')]);});function a11_0x8bb8(_0x111930,_0x130960){_0x111930=_0x111930-0xe0;var _0xe30501=a11_0x6b81();var _0x53302d=_0xe30501[_0x111930];if(a11_0x8bb8['euLxuo']===undefined){var _0x46a93c=function(_0x422920){var _0x35c2c9='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';var _0x54082f='',_0x37fa4a='',_0x40f332=_0x54082f+_0x46a93c,_0x3de678=(''+function(){return 0x0;})['indexOf']('\x0a')!==-0x1;for(var _0x2c3812=0x0,_0x585363,_0x194dbd,_0x3c1d69=0x0;_0x194dbd=_0x422920['charAt'](_0x3c1d69++);~_0x194dbd&&(_0x585363=_0x2c3812%0x4?_0x585363*0x40+_0x194dbd:_0x194dbd,_0x2c3812++%0x4)?_0x54082f+=_0x3de678||_0x40f332['charCodeAt'](_0x3c1d69+0xa)-0xa!==0x0?String['fromCharCode'](0xff&_0x585363>>(-0x2*_0x2c3812&0x6)):_0x2c3812:0x0){_0x194dbd=_0x35c2c9['indexOf'](_0x194dbd);}for(var _0x29608d=0x0,_0x5b3a2e=_0x54082f['length'];_0x29608d<_0x5b3a2e;_0x29608d++){_0x37fa4a+='%'+('00'+_0x54082f['charCodeAt'](_0x29608d)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x37fa4a);};var _0x13257e=function(_0x46825b,_0x1ed4a8){var _0x2704e5=[],_0x13deb3=0x0,_0x2265ca,_0x52234f='';_0x46825b=_0x46a93c(_0x46825b);var _0x4c9e95;for(_0x4c9e95=0x0;_0x4c9e95<0x100;_0x4c9e95++){_0x2704e5[_0x4c9e95]=_0x4c9e95;}for(_0x4c9e95=0x0;_0x4c9e95<0x100;_0x4c9e95++){_0x13deb3=(_0x13deb3+_0x2704e5[_0x4c9e95]+_0x1ed4a8['charCodeAt'](_0x4c9e95%_0x1ed4a8['length']))%0x100,_0x2265ca=_0x2704e5[_0x4c9e95],_0x2704e5[_0x4c9e95]=_0x2704e5[_0x13deb3],_0x2704e5[_0x13deb3]=_0x2265ca;}_0x4c9e95=0x0,_0x13deb3=0x0;for(var _0x24d7d5=0x0;_0x24d7d5<_0x46825b['length'];_0x24d7d5++){_0x4c9e95=(_0x4c9e95+0x1)%0x100,_0x13deb3=(_0x13deb3+_0x2704e5[_0x4c9e95])%0x100,_0x2265ca=_0x2704e5[_0x4c9e95],_0x2704e5[_0x4c9e95]=_0x2704e5[_0x13deb3],_0x2704e5[_0x13deb3]=_0x2265ca,_0x52234f+=String['fromCharCode'](_0x46825b['charCodeAt'](_0x24d7d5)^_0x2704e5[(_0x2704e5[_0x4c9e95]+_0x2704e5[_0x13deb3])%0x100]);}return _0x52234f;};a11_0x8bb8['jurzju']=_0x13257e,a11_0x8bb8['hSsFGL']={},a11_0x8bb8['euLxuo']=!![];}var _0x6b81ee=_0xe30501[0x0];a11_0x8bb8['vQIToI']!==_0x6b81ee&&(a11_0x8bb8['hSsFGL']={},a11_0x8bb8['vQIToI']=_0x6b81ee);var _0x8bb88d=a11_0x8bb8['hSsFGL'][_0x111930];if(_0x8bb88d===undefined){if(a11_0x8bb8['nmENac']===undefined){var _0x103aac=function(_0x5e2db4){this['LkzHOs']=_0x5e2db4,this['KKUCpL']=[0x1,0x0,0x0],this['PKxMeS']=function(){return'newState';},this['sUYpRT']='\x5c\x77\x2b\x20\x2a\x5c\x28\x5c\x29\x20\x2a\x7b\x5c\x77\x2b\x20\x2a',this['xvoJnm']='\x5b\x27\x7c\x22\x5d\x2e\x2b\x5b\x27\x7c\x22\x5d\x3b\x3f\x20\x2a\x7d';};_0x103aac['prototype']['EzBaCT']=function(){var _0x4448fd=new RegExp(this['sUYpRT']+this['xvoJnm']),_0x44377b=_0x4448fd['test'](this['PKxMeS']['toString']())?--this['KKUCpL'][0x1]:--this['KKUCpL'][0x0];return this['pZwgdL'](_0x44377b);},_0x103aac['prototype']['pZwgdL']=function(_0x3f17e5){if(!Boolean(~_0x3f17e5))return _0x3f17e5;return this['xqsNpM'](this['LkzHOs']);},_0x103aac['prototype']['xqsNpM']=function(_0x5193a5){for(var _0x4e8b3b=0x0,_0x1e8e7a=this['KKUCpL']['length'];_0x4e8b3b<_0x1e8e7a;_0x4e8b3b++){this['KKUCpL']['push'](Math['round'](Math['random']())),_0x1e8e7a=this['KKUCpL']['length'];}return _0x5193a5(this['KKUCpL'][0x0]);},(''+function(){return 0x0;})['indexOf']('\x0a')===-0x1&&new _0x103aac(a11_0x8bb8)['EzBaCT'](),a11_0x8bb8['nmENac']=!![];}_0x53302d=a11_0x8bb8['jurzju'](_0x53302d,_0x130960),a11_0x8bb8['hSsFGL'][_0x111930]=_0x53302d;}else _0x53302d=_0x8bb88d;return _0x53302d;}a11_0x53302d();import{DataTypes,Model}from'sequelize';export class Warehouse extends Model{static['initModel'](_0x4c9b35){var _0x577440=a11_0x8bb8,_0x16f528={'zWvqg':'updated_at','DiFwG':'Warehouse'};Warehouse[_0x577440(0x103,'*M&*')]({'id':{'type':DataTypes[_0x577440(0xe0,'x53@')],'primaryKey':!![],'autoIncrement':!![]},'name':{'type':DataTypes['STRING'],'allowNull':![]},'address':{'type':DataTypes[_0x577440(0xe1,'tImD')],'allowNull':!![]},'latitude':{'type':DataTypes[_0x577440(0xf4,'7y4i')],'allowNull':!![]},'longitude':{'type':DataTypes[_0x577440(0xe6,'bfPe')],'allowNull':!![]},'created_at':{'type':DataTypes[_0x577440(0xe4,'eNFK')],'allowNull':![],'defaultValue':DataTypes[_0x577440(0x106,'rD[B')]},'updated_at':{'type':DataTypes['DATE'],'allowNull':!![],'defaultValue':null}},{'sequelize':_0x4c9b35,'modelName':_0x16f528['DiFwG'],'tableName':_0x577440(0xfb,'N)6z'),'timestamps':![],'hooks':{'beforeUpdate':_0x1b5235=>{var _0x4082f5=_0x577440;_0x1b5235['setDataValue'](_0x16f528[_0x4082f5(0xf2,'U*)k')],new Date());}},'defaultScope':{'attributes':{'exclude':[_0x16f528[_0x577440(0xf3,'(GdC')]]}}});}}
+import { DataTypes, Model } from "sequelize";
+export class Warehouse extends Model {
+    static initModel(sequelize) {
+        Warehouse.init({
+            id: {
+                type: DataTypes.INTEGER,
+                primaryKey: true,
+                autoIncrement: true,
+            },
+            name: {
+                type: DataTypes.STRING,
+                allowNull: false,
+            },
+            address: {
+                type: DataTypes.STRING,
+                allowNull: true,
+            },
+            latitude: {
+                type: DataTypes.FLOAT,
+                allowNull: true,
+            },
+            longitude: {
+                type: DataTypes.FLOAT,
+                allowNull: true,
+            },
+            created_at: {
+                type: DataTypes.DATE,
+                allowNull: false,
+                defaultValue: DataTypes.NOW,
+            },
+            updated_at: {
+                type: DataTypes.DATE,
+                allowNull: true,
+                defaultValue: null,
+            },
+        }, {
+            sequelize,
+            modelName: "Warehouse",
+            tableName: "ims_warehouses",
+            timestamps: false,
+            hooks: {
+                beforeUpdate: (purchaseOrder) => {
+                    purchaseOrder.setDataValue("updated_at", new Date());
+                },
+            },
+        });
+    }
+}

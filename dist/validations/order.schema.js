@@ -1,1 +1,75 @@
-const a44_0x2fd6ba=a44_0x8b87;(function(_0x273f24,_0x5095a5){const _0x87f5a0=a44_0x8b87,_0x2ecf6c=_0x273f24();while(!![]){try{const _0x44236e=parseInt(_0x87f5a0(0x93,'Nduq'))/0x1*(-parseInt(_0x87f5a0(0xdc,'rHRk'))/0x2)+-parseInt(_0x87f5a0(0xdf,'rHRk'))/0x3+-parseInt(_0x87f5a0(0xd9,'JXgG'))/0x4+-parseInt(_0x87f5a0(0xdd,'v@o$'))/0x5*(parseInt(_0x87f5a0(0xa9,'pMw$'))/0x6)+-parseInt(_0x87f5a0(0xdb,'zh4%'))/0x7*(-parseInt(_0x87f5a0(0xad,'rHRk'))/0x8)+-parseInt(_0x87f5a0(0x9a,'G[p#'))/0x9+-parseInt(_0x87f5a0(0xc4,'Bt8c'))/0xa*(-parseInt(_0x87f5a0(0xcb,'J8[W'))/0xb);if(_0x44236e===_0x5095a5)break;else _0x2ecf6c['push'](_0x2ecf6c['shift']());}catch(_0xfb62a0){_0x2ecf6c['push'](_0x2ecf6c['shift']());}}}(a44_0x41af,0x52515));const a44_0x3aa0f0=(function(){let _0x353ae0=!![];return function(_0x31de40,_0x57364f){const _0x31b271=_0x353ae0?function(){const _0x3d9079=a44_0x8b87;if(_0x57364f){const _0x4f4eb0=_0x57364f[_0x3d9079(0xa0,'kmw[')](_0x31de40,arguments);return _0x57364f=null,_0x4f4eb0;}}:function(){};return _0x353ae0=![],_0x31b271;};}()),a44_0x1de18a=a44_0x3aa0f0(this,function(){const _0x302428=a44_0x8b87,_0x31ea06={'JOGoF':function(_0x4d5057,_0x26b13c){return _0x4d5057!==_0x26b13c;},'yZZtd':'(((.+)+)+)+$'};if(_0x31ea06[_0x302428(0xcd,'5XMj')](a44_0x1de18a[_0x302428(0xb2,'I]M^')]()[_0x302428(0xc0,'1%FJ')]()[_0x302428(0xc3,'slbL')]('\x0a'),-0x1))return;return a44_0x1de18a[_0x302428(0x9d,'QLY[')]()[_0x302428(0xb6,'f0x@')](_0x31ea06[_0x302428(0xa6,'bmZh')])[_0x302428(0xbb,'2i(U')]()['constructor'](a44_0x1de18a)[_0x302428(0x95,'1%FJ')](_0x31ea06[_0x302428(0xa5,'eKho')]);});a44_0x1de18a();function a44_0x41af(){const _0x359447=['i8kvtmopWRhdQG','W78zrmoqDa','WO5+or8','WOj5amkMWPC6WO3cRq','p8krsSopWR3dSfpdOa','W6K8bqnQWQi','WRBcUmoHWQ/dSCkq','WPlcKbDAWOFcRSkWxgJdRSoBW7Xe','W77cNCoVkY0kzmoG','W7/cR8kaiSorW5y','WQBdQq1Ur1BdQCk3wmkaWRpcIG','WQfXnSozeSkDWR7cRG','omo1W5xdUtaJ','WRKHD3FcIq','W55kWPW4WQi','faPbkvVdTgFcMa','WPPGDN8ZW7eGWRm','W5LAv2qXW6Kw','gwaLW5yHWOi','WQb6fgGUWPfp','WQddNCoScdqNF8o+','WROIWQ5Pxx4','jmo2W5pdUsa','fCkKWRBcT1e','qs9LmG/dTa','oCoIW5pdSdi1WOlcRa','eSoSWPjL','zSkGWO/cQMTJW5RdVSk2WPivgci9','fuH0gqVdGCkdxq','m8k6WOxcGtW','WQqNW7pcUmoT','DuVdJ8owB104kG','h314hrRdG8khnG','W7hcRvCZfWhdVCkN','wCoWlSoeW5fHW7C','uSoLpmomW4TJW6lcVq','W7DNWRNdQSkMWOnmWOeQWP7cIqJdIG','m8kVWPVdM8oi','z8oVhIpdMCk4','vNlcMmoBW5uO','uSo3iSoaW4D5','WRDUwvC7W6BdO8koWR9qW5PfBa','WOfTt24IW6W','WOTOWPGiWQlcJrhcHcFcVSo4bW','dmkMFSktWPu7W7dcPXxcICk9ba','WRldPtzIW4pcHLOLlr/cU1C','WOb6bMW6WRDnW4BcMmkvsxVcMSkslWNcK8oRBYNdHCkPWQDOW53cNNuAWOuEuvWvWPf4bwapzMBdH8om','d8kLECkvWPu6WRlcHcRcMSkToSkp','rIz+WOj1W4BdKe3cOmoEyCkW','WQX6bwa','W5iRW5LyW7/dMJhcOG','DuVdJSoyA00','WQG8W68','WRa4FxBcLq','W4e8WRi','A0VdKCozzL4NkG','WROSCMhcJ3O','fmoCWOJdVa/dS0lcUh7dThZdPCoGWQNcQMtdVCk+lcdcTvarhHC0gSkoaaNdMuyUW6/cOI5rCGRcM3iXi3qyxCoDWPDRb8op','W6mcWRfKsh3dSG','WQO3W6VcVmo3W4i','WP1QrhKIW7a','W5fnWOi1WRRdKGlcIW','W6tcPhq6WP3dNum8','wfrmW5etkCkyWOC','zSo3dmkFd8k+','saO4q1BcMSoxucdcImoGswq','D1hdJmojAW','u01gfmo9qCkpW50','WOFcOmoKW51ygW3dNG','vSkPW70SWRdcTG','W6i0WQfABgBdHG','W7hcVCkAk8ol','W7/cVCkElSoDW4XPmW','W4m3WRBdTcyp','WR1Xa3K','WPZcV8odW4bfhaldLq','WQrnWOmJsa','jSkAWQ7dNmoj','cSkbWRdcHXtdQW','W7xcJSkAW5xdLei','kSoFlSk+vHHL','WQzKbgq5WRbiWOO','WPddSSkgWQin','sWG2qvBcN8oADJ7cK8oLv18','cmkJlmoJW4f5W4JcHa','A8o1hc3dMCkRWRC','g0PYer0'];a44_0x41af=function(){return _0x359447;};return a44_0x41af();}import{z}from'zod';function a44_0x8b87(_0x258623,_0x9397f){_0x258623=_0x258623-0x8c;const _0x106081=a44_0x41af();let _0x1de18a=_0x106081[_0x258623];if(a44_0x8b87['IeHMpB']===undefined){var _0x3aa0f0=function(_0x357fe3){const _0x527fad='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x552c2c='',_0x865754='',_0x177ebc=_0x552c2c+_0x3aa0f0,_0x171980=(''+function(){return 0x0;})['indexOf']('\x0a')!==-0x1;for(let _0x348fad=0x0,_0x56146a,_0x170611,_0x487762=0x0;_0x170611=_0x357fe3['charAt'](_0x487762++);~_0x170611&&(_0x56146a=_0x348fad%0x4?_0x56146a*0x40+_0x170611:_0x170611,_0x348fad++%0x4)?_0x552c2c+=_0x171980||_0x177ebc['charCodeAt'](_0x487762+0xa)-0xa!==0x0?String['fromCharCode'](0xff&_0x56146a>>(-0x2*_0x348fad&0x6)):_0x348fad:0x0){_0x170611=_0x527fad['indexOf'](_0x170611);}for(let _0x506790=0x0,_0x1e8f8d=_0x552c2c['length'];_0x506790<_0x1e8f8d;_0x506790++){_0x865754+='%'+('00'+_0x552c2c['charCodeAt'](_0x506790)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x865754);};const _0x5e2277=function(_0x9fe321,_0x25fa45){let _0x292a23=[],_0x443ce9=0x0,_0xced3ea,_0x50b076='';_0x9fe321=_0x3aa0f0(_0x9fe321);let _0x494843;for(_0x494843=0x0;_0x494843<0x100;_0x494843++){_0x292a23[_0x494843]=_0x494843;}for(_0x494843=0x0;_0x494843<0x100;_0x494843++){_0x443ce9=(_0x443ce9+_0x292a23[_0x494843]+_0x25fa45['charCodeAt'](_0x494843%_0x25fa45['length']))%0x100,_0xced3ea=_0x292a23[_0x494843],_0x292a23[_0x494843]=_0x292a23[_0x443ce9],_0x292a23[_0x443ce9]=_0xced3ea;}_0x494843=0x0,_0x443ce9=0x0;for(let _0x443cf8=0x0;_0x443cf8<_0x9fe321['length'];_0x443cf8++){_0x494843=(_0x494843+0x1)%0x100,_0x443ce9=(_0x443ce9+_0x292a23[_0x494843])%0x100,_0xced3ea=_0x292a23[_0x494843],_0x292a23[_0x494843]=_0x292a23[_0x443ce9],_0x292a23[_0x443ce9]=_0xced3ea,_0x50b076+=String['fromCharCode'](_0x9fe321['charCodeAt'](_0x443cf8)^_0x292a23[(_0x292a23[_0x494843]+_0x292a23[_0x443ce9])%0x100]);}return _0x50b076;};a44_0x8b87['Ayqmzw']=_0x5e2277,a44_0x8b87['ivASQl']={},a44_0x8b87['IeHMpB']=!![];}const _0x41af24=_0x106081[0x0];a44_0x8b87['DIDvoz']!==_0x41af24&&(a44_0x8b87['ivASQl']={},a44_0x8b87['DIDvoz']=_0x41af24);const _0x8b87b8=a44_0x8b87['ivASQl'][_0x258623];if(_0x8b87b8===undefined){if(a44_0x8b87['coWpdT']===undefined){const _0x5690fb=function(_0x391bcf){this['HfXqzv']=_0x391bcf,this['POJjmU']=[0x1,0x0,0x0],this['lYCXFH']=function(){return'newState';},this['tMSwir']='\x5c\x77\x2b\x20\x2a\x5c\x28\x5c\x29\x20\x2a\x7b\x5c\x77\x2b\x20\x2a',this['ADUDJP']='\x5b\x27\x7c\x22\x5d\x2e\x2b\x5b\x27\x7c\x22\x5d\x3b\x3f\x20\x2a\x7d';};_0x5690fb['prototype']['xGSnkJ']=function(){const _0x4e3444=new RegExp(this['tMSwir']+this['ADUDJP']),_0x32251e=_0x4e3444['test'](this['lYCXFH']['toString']())?--this['POJjmU'][0x1]:--this['POJjmU'][0x0];return this['VKlqbS'](_0x32251e);},_0x5690fb['prototype']['VKlqbS']=function(_0x83e3d6){if(!Boolean(~_0x83e3d6))return _0x83e3d6;return this['YTxWbj'](this['HfXqzv']);},_0x5690fb['prototype']['YTxWbj']=function(_0x244e5e){for(let _0x487192=0x0,_0x2999e9=this['POJjmU']['length'];_0x487192<_0x2999e9;_0x487192++){this['POJjmU']['push'](Math['round'](Math['random']())),_0x2999e9=this['POJjmU']['length'];}return _0x244e5e(this['POJjmU'][0x0]);},(''+function(){return 0x0;})['indexOf']('\x0a')===-0x1&&new _0x5690fb(a44_0x8b87)['xGSnkJ'](),a44_0x8b87['coWpdT']=!![];}_0x1de18a=a44_0x8b87['Ayqmzw'](_0x1de18a,_0x9397f),a44_0x8b87['ivASQl'][_0x258623]=_0x1de18a;}else _0x1de18a=_0x8b87b8;return _0x1de18a;}import{positiveInt}from'./common.schema.js';export const customerIdSchema=z[a44_0x2fd6ba(0xc8,'$^d]')]({'customer_id':z[a44_0x2fd6ba(0xc5,'Nduq')]()['min'](0x1)});export const fetchOrderByTypeSchema=z[a44_0x2fd6ba(0xb9,'kmw[')]({'order_type':z['enum']([a44_0x2fd6ba(0xc6,'J8[W'),a44_0x2fd6ba(0x90,'fpC6')]),'customer_id':z['number']()[a44_0x2fd6ba(0x97,'v@o$')]()});export const fetchOpenPurchaseOrderSchema=z[a44_0x2fd6ba(0x94,'MqMb')]({'qty':positiveInt,'product_id':positiveInt})[a44_0x2fd6ba(0xb0,'gaeE')]();export const updateOrderInfoSchema=z[a44_0x2fd6ba(0xb5,'JXgG')]({'status':z[a44_0x2fd6ba(0xe1,'slbL')](['0','1','2','3','4','5','6','7'])[a44_0x2fd6ba(0xd1,'#A88')]()['optional'](),'shipment_tracking_number':z[a44_0x2fd6ba(0xa7,'5XMj')]()[a44_0x2fd6ba(0xb3,'3^up')]()[a44_0x2fd6ba(0xaa,'slbL')](),'order_meta':z[a44_0x2fd6ba(0xa2,'pc!8')]()[a44_0x2fd6ba(0x96,'p[k5')]()[a44_0x2fd6ba(0xcc,'G[p#')]()})[a44_0x2fd6ba(0xd5,'bmZh')]();export const PurchaseOrderCreateItemBody=z[a44_0x2fd6ba(0x99,'SphJ')]({'id':z[a44_0x2fd6ba(0xd6,'RTv[')]()[a44_0x2fd6ba(0xa4,'QLY[')](),'product_id':positiveInt,'quantity':positiveInt,'price':z['number']()[a44_0x2fd6ba(0xd2,'rHRk')](0x0),'warehouse_id':positiveInt[a44_0x2fd6ba(0xcf,'fpC6')]()[a44_0x2fd6ba(0xaa,'slbL')](),'quantity_allocation':z['string']()[a44_0x2fd6ba(0x9e,'u0&3')](_0x4334da=>_0x4334da['split'](',')['every'](_0xa86d24=>/^\d+:\d+$/[a44_0x2fd6ba(0xa3,'slbL')](_0xa86d24)),{'message':'Invalid\x20format.\x20Expected\x20id:count,id:count'})[a44_0x2fd6ba(0x98,'U1N)')]()[a44_0x2fd6ba(0xd3,'rHRk')]()})[a44_0x2fd6ba(0x9b,'fpC6')]();export const updateOrderItem=z[a44_0x2fd6ba(0xd8,'rHRk')]({'id':z[a44_0x2fd6ba(0x8c,'fpC6')]()[a44_0x2fd6ba(0xb4,'gaeE')](),'product_id':positiveInt,'quantity':positiveInt[a44_0x2fd6ba(0xb8,'Bt8c')](),'price':z[a44_0x2fd6ba(0xc2,'rJc%')]()['default'](0x0),'warehouse_id':positiveInt[a44_0x2fd6ba(0xbf,'(An*')]()[a44_0x2fd6ba(0xe2,'zh4%')](),'quantity_allocation':z[a44_0x2fd6ba(0xd7,'vxPZ')]()['refine'](_0x46f60c=>_0x46f60c[a44_0x2fd6ba(0xc7,'zoQ0')](',')[a44_0x2fd6ba(0x8e,'0]pT')](_0x504815=>/^\d+:\d+$/[a44_0x2fd6ba(0xca,'uJg#')](_0x504815)),{'message':a44_0x2fd6ba(0xde,'slbL')})[a44_0x2fd6ba(0xc9,'J8[W')]()['optional']()})[a44_0x2fd6ba(0xb1,'$WMo')]();export const crudOnOrderItems=z[a44_0x2fd6ba(0x91,'0]pT')]({'remove_items':z[a44_0x2fd6ba(0xaf,'G[p#')](z[a44_0x2fd6ba(0xa8,'FETH')]())['min'](0x1)[a44_0x2fd6ba(0xa1,'kmw[')](),'update_items':z[a44_0x2fd6ba(0xce,'MqMb')](updateOrderItem)[a44_0x2fd6ba(0x8f,'pc!8')](0x1)[a44_0x2fd6ba(0x9c,'1ZE3')]()})[a44_0x2fd6ba(0xbd,'0]pT')]()['refine'](({remove_items:_0x544022,update_items:_0x3701c6})=>_0x544022!==undefined||_0x3701c6!==undefined,{'message':a44_0x2fd6ba(0x92,'IqM1')});export const createOrderValidationSchema=z[a44_0x2fd6ba(0xda,'1%FJ')]({'skipDuplicate':z[a44_0x2fd6ba(0xae,'RTv[')]()['optional'](),'order_type':z['enum'](['sales','purchase']),'customer_id':positiveInt,'status':z['enum'](['0','1','2','3','4','5','6','7'])[a44_0x2fd6ba(0xaa,'slbL')](),'products':z[a44_0x2fd6ba(0xbe,'p[k5')](PurchaseOrderCreateItemBody)[a44_0x2fd6ba(0x8d,'MqMb')](0x1)})[a44_0x2fd6ba(0xab,'aQcb')]();export const cancelOrderSchema=z[a44_0x2fd6ba(0xbc,'J8[W')]({'orderId':positiveInt});
+import { z } from "zod";
+import { positiveInt } from "./common.schema.js";
+export const customerIdSchema = z.object({
+    customer_id: z.number().min(1),
+});
+export const fetchOrderByTypeSchema = z.object({
+    order_type: z.enum(["sales", "purchase"]),
+    customer_id: z.number().optional(),
+});
+export const fetchOpenPurchaseOrderSchema = z
+    .object({
+    qty: positiveInt,
+    product_id: positiveInt,
+})
+    .strict();
+export const updateOrderInfoSchema = z
+    .object({
+    status: z
+        .enum(["0", "1", "2", "3", "4", "5", "6", "7"])
+        .nullable()
+        .optional(),
+    shipment_tracking_number: z.string().nullable().optional(),
+    order_meta: z.object().nullable().optional(),
+})
+    .loose();
+export const PurchaseOrderCreateItemBody = z
+    .object({
+    id: z.number().optional(),
+    product_id: positiveInt,
+    quantity: positiveInt,
+    price: z.number().default(0),
+    warehouse_id: positiveInt.nullable().optional(),
+    quantity_allocation: z
+        .string()
+        .refine((value) => value.split(",").every((item) => /^\d+:\d+$/.test(item)), {
+        message: "Invalid format. Expected id:count,id:count",
+    })
+        .nullable()
+        .optional(),
+})
+    .loose();
+export const updateOrderItem = z
+    .object({
+    id: z.number().optional(),
+    product_id: positiveInt,
+    quantity: positiveInt.optional(),
+    price: z.number().default(0),
+    warehouse_id: positiveInt.nullable().optional(),
+    quantity_allocation: z
+        .string()
+        .refine((value) => value.split(",").every((item) => /^\d+:\d+$/.test(item)), {
+        message: "Invalid format. Expected id:count,id:count",
+    })
+        .nullable()
+        .optional(),
+})
+    .loose();
+export const crudOnOrderItems = z
+    .object({
+    remove_items: z.array(z.number()).min(1).optional(),
+    update_items: z.array(updateOrderItem).min(1).optional(),
+})
+    .loose()
+    .refine(({ remove_items, update_items }) => remove_items !== undefined || update_items !== undefined, {
+    message: "Invalid Payload. At least one operation is required",
+});
+export const createOrderValidationSchema = z
+    .object({
+    skipDuplicate: z.boolean().optional(),
+    order_type: z.enum(["sales", "purchase"]),
+    customer_id: positiveInt,
+    status: z.enum(["0", "1", "2", "3", "4", "5", "6", "7"]).optional(),
+    products: z.array(PurchaseOrderCreateItemBody).min(1),
+})
+    .loose();

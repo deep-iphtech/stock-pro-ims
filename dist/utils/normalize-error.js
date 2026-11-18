@@ -1,1 +1,61 @@
-(function(_0x53c150,_0x1a9b92){const _0x552f5b=a39_0x4fb6,_0xa85595=_0x53c150();while(!![]){try{const _0x1a9715=parseInt(_0x552f5b(0x159,'RA%H'))/0x1*(-parseInt(_0x552f5b(0x161,'b4Zz'))/0x2)+parseInt(_0x552f5b(0x15d,'b4Zz'))/0x3*(parseInt(_0x552f5b(0x17c,'F0&*'))/0x4)+parseInt(_0x552f5b(0x179,'zAwh'))/0x5*(parseInt(_0x552f5b(0x174,'mkCq'))/0x6)+-parseInt(_0x552f5b(0x170,'jAB0'))/0x7*(parseInt(_0x552f5b(0x15e,'qQmR'))/0x8)+parseInt(_0x552f5b(0x14f,'cgPQ'))/0x9+parseInt(_0x552f5b(0x155,'rjJn'))/0xa+-parseInt(_0x552f5b(0x17a,'wM90'))/0xb*(parseInt(_0x552f5b(0x16a,'#4NV'))/0xc);if(_0x1a9715===_0x1a9b92)break;else _0xa85595['push'](_0xa85595['shift']());}catch(_0xb332c9){_0xa85595['push'](_0xa85595['shift']());}}}(a39_0x3745,0xa856e));const a39_0x5c4d51=(function(){let _0x1aacb8=!![];return function(_0x4d5096,_0x5c5bd6){const _0xefd60b=_0x1aacb8?function(){if(_0x5c5bd6){const _0x3a86d9=_0x5c5bd6['apply'](_0x4d5096,arguments);return _0x5c5bd6=null,_0x3a86d9;}}:function(){};return _0x1aacb8=![],_0xefd60b;};}()),a39_0x35f183=a39_0x5c4d51(this,function(){const _0xda9831=a39_0x4fb6,_0xa76ef1={'NMQts':function(_0x4b81b4,_0x7b4481){return _0x4b81b4!==_0x7b4481;},'FLBhI':_0xda9831(0x153,'qcB1')};if(_0xa76ef1[_0xda9831(0x14c,'l4O(')](a39_0x35f183[_0xda9831(0x150,'pPT6')]()[_0xda9831(0x168,'#4NV')]()[_0xda9831(0x16e,'l@UP')]('\x0a'),-0x1))return;return a39_0x35f183[_0xda9831(0x156,'*BmZ')]()[_0xda9831(0x14a,'KTro')](_0xa76ef1[_0xda9831(0x16c,'bSUL')])['toString']()[_0xda9831(0x15f,'b4Zz')](a39_0x35f183)[_0xda9831(0x15a,'JTcH')](_0xa76ef1[_0xda9831(0x16c,'bSUL')]);});a39_0x35f183();function a39_0x3745(){const _0x3ee3e6=['W6SBv1xdLx8VBSk/t3xdJmo6','Cw9LiCkNbL04jCorWOFdRG','s8kenmkCeui','n8kwWRtcUeJcU2q','W6tcQCoJW4mc','a8oqW6PWjq','WQrHENa','WQLnESkLWQLXW6hcOSktqYyDWOe','cCopWOtcQq','WOFcGCkrdCkmWOq','WP3dJGBcSq','WPK4ke1/W7uoBK7dQXPb','WPhdGWJcSCoCkG','AdFdJuuBWP0JWR4vvmkIWOvN','WQbVxwZcMxlcO8kW','W7nsrrq3','WRpdMdJcLSow','omkJBHtdHbBdRa','kCkwWQBcUuRcTa','kmkFdmkWWQRcLdPwnmk9WRhcMwpcKSk/W6intclcNc0','W5XXCa','jConWPhcTh8GW4K','gfeLW7tcNSoXW7qpWPJcINXYqq','DCouWO3cQN8JW7BcHCo/WPal','bSoOD04bxGK','j8kkW5FdQZTNW7VcJ8oPWROPzq','W7qnBSkPkdjsBmoxWOG','m8kYW47dImoVB8kCWQWOlCkgW6O','DrbAWRZdTG','qSoxWPVcR1m','WP3dIGidmeXT','cSoxBmoyrbOQfXNcSchdPbm','xSo6mK1osIny','Acn2WRldUW','gmkIv0fLCq92W4G','y8olW7ddUbddPtesW7KyWPeJW7q','W6xcLCk+mIS','uCkIeSkAka','BSoVWP3cNCkUfSkS','WPJdK8keW48OEtVdTCkq','WRaEDSkvhWH5','Dwfxwq','W5/cRM7cJeK','zJ7dJKysWPqRWQGuCmk0WPnF','WPZdQImVaKDx','C8o6WOFdLGNcNmkC','fCk9WPtcK0m','jCkPmmoYmq','WPaGwexcRq4nWQ/cNx7dS8kyW6C','jdGkcSoonhuvq8o0W4hcKZ8','Dmk/W4lcI0tdM8kahg5LW7NcTW','W6hdJsaLWQe'];a39_0x3745=function(){return _0x3ee3e6;};return a39_0x3745();}import{ZodError}from'zod';function a39_0x4fb6(_0x12a4ad,_0x3f39df){_0x12a4ad=_0x12a4ad-0x149;const _0x43b335=a39_0x3745();let _0x35f183=_0x43b335[_0x12a4ad];if(a39_0x4fb6['zWkLSQ']===undefined){var _0x5c4d51=function(_0x2fd788){const _0x3f5a15='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x1921cd='',_0x3d2f23='',_0x1a48b9=_0x1921cd+_0x5c4d51,_0x2d4a9a=(''+function(){return 0x0;})['indexOf']('\x0a')!==-0x1;for(let _0x2bda09=0x0,_0x11a5c5,_0x588842,_0x4c7519=0x0;_0x588842=_0x2fd788['charAt'](_0x4c7519++);~_0x588842&&(_0x11a5c5=_0x2bda09%0x4?_0x11a5c5*0x40+_0x588842:_0x588842,_0x2bda09++%0x4)?_0x1921cd+=_0x2d4a9a||_0x1a48b9['charCodeAt'](_0x4c7519+0xa)-0xa!==0x0?String['fromCharCode'](0xff&_0x11a5c5>>(-0x2*_0x2bda09&0x6)):_0x2bda09:0x0){_0x588842=_0x3f5a15['indexOf'](_0x588842);}for(let _0x11a9d2=0x0,_0x1087cb=_0x1921cd['length'];_0x11a9d2<_0x1087cb;_0x11a9d2++){_0x3d2f23+='%'+('00'+_0x1921cd['charCodeAt'](_0x11a9d2)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x3d2f23);};const _0x5ec1af=function(_0x12f015,_0x2429e4){let _0x240ce7=[],_0x5c3b03=0x0,_0x1eb4f8,_0x5b6cef='';_0x12f015=_0x5c4d51(_0x12f015);let _0x2aaece;for(_0x2aaece=0x0;_0x2aaece<0x100;_0x2aaece++){_0x240ce7[_0x2aaece]=_0x2aaece;}for(_0x2aaece=0x0;_0x2aaece<0x100;_0x2aaece++){_0x5c3b03=(_0x5c3b03+_0x240ce7[_0x2aaece]+_0x2429e4['charCodeAt'](_0x2aaece%_0x2429e4['length']))%0x100,_0x1eb4f8=_0x240ce7[_0x2aaece],_0x240ce7[_0x2aaece]=_0x240ce7[_0x5c3b03],_0x240ce7[_0x5c3b03]=_0x1eb4f8;}_0x2aaece=0x0,_0x5c3b03=0x0;for(let _0x162582=0x0;_0x162582<_0x12f015['length'];_0x162582++){_0x2aaece=(_0x2aaece+0x1)%0x100,_0x5c3b03=(_0x5c3b03+_0x240ce7[_0x2aaece])%0x100,_0x1eb4f8=_0x240ce7[_0x2aaece],_0x240ce7[_0x2aaece]=_0x240ce7[_0x5c3b03],_0x240ce7[_0x5c3b03]=_0x1eb4f8,_0x5b6cef+=String['fromCharCode'](_0x12f015['charCodeAt'](_0x162582)^_0x240ce7[(_0x240ce7[_0x2aaece]+_0x240ce7[_0x5c3b03])%0x100]);}return _0x5b6cef;};a39_0x4fb6['lvbUCN']=_0x5ec1af,a39_0x4fb6['OdOZRY']={},a39_0x4fb6['zWkLSQ']=!![];}const _0x3745f1=_0x43b335[0x0];a39_0x4fb6['EmQDFL']!==_0x3745f1&&(a39_0x4fb6['OdOZRY']={},a39_0x4fb6['EmQDFL']=_0x3745f1);const _0x4fb65b=a39_0x4fb6['OdOZRY'][_0x12a4ad];if(_0x4fb65b===undefined){if(a39_0x4fb6['wWXRXS']===undefined){const _0x5cbfba=function(_0x9a5951){this['UIzZPb']=_0x9a5951,this['RInXNY']=[0x1,0x0,0x0],this['DIBLIE']=function(){return'newState';},this['RexAvu']='\x5c\x77\x2b\x20\x2a\x5c\x28\x5c\x29\x20\x2a\x7b\x5c\x77\x2b\x20\x2a',this['PRLlBp']='\x5b\x27\x7c\x22\x5d\x2e\x2b\x5b\x27\x7c\x22\x5d\x3b\x3f\x20\x2a\x7d';};_0x5cbfba['prototype']['RRPMTq']=function(){const _0x2bdf7a=new RegExp(this['RexAvu']+this['PRLlBp']),_0x3e29f6=_0x2bdf7a['test'](this['DIBLIE']['toString']())?--this['RInXNY'][0x1]:--this['RInXNY'][0x0];return this['xjnnid'](_0x3e29f6);},_0x5cbfba['prototype']['xjnnid']=function(_0x5a20ab){if(!Boolean(~_0x5a20ab))return _0x5a20ab;return this['bbXobS'](this['UIzZPb']);},_0x5cbfba['prototype']['bbXobS']=function(_0x1809b4){for(let _0xe928da=0x0,_0x58c03e=this['RInXNY']['length'];_0xe928da<_0x58c03e;_0xe928da++){this['RInXNY']['push'](Math['round'](Math['random']())),_0x58c03e=this['RInXNY']['length'];}return _0x1809b4(this['RInXNY'][0x0]);},(''+function(){return 0x0;})['indexOf']('\x0a')===-0x1&&new _0x5cbfba(a39_0x4fb6)['RRPMTq'](),a39_0x4fb6['wWXRXS']=!![];}_0x35f183=a39_0x4fb6['lvbUCN'](_0x35f183,_0x3f39df),a39_0x4fb6['OdOZRY'][_0x12a4ad]=_0x35f183;}else _0x35f183=_0x4fb65b;return _0x35f183;}export function normalizeError(_0x26d00f){const _0x58d772=a39_0x4fb6,_0x5d8a70={'uniSL':function(_0x2e52e3,_0x1958bb){return _0x2e52e3 instanceof _0x1958bb;},'eAlTv':'Validation\x20Error','GCgvU':function(_0x1e113c,_0x6d0e13){return _0x1e113c===_0x6d0e13;},'iCGtZ':_0x58d772(0x154,'VGTN'),'TlxvX':function(_0x308628,_0x26e2af){return _0x308628!==_0x26e2af;},'oCjse':function(_0x42e85b,_0xd10dd6){return _0x42e85b in _0xd10dd6;},'MyZBi':'FST_ERR_CTP_INVALID_MEDIA_TYPE','hHQTg':'Bad\x20Request','BBEwc':'Request\x20body\x20must\x20be\x20valid\x20JSON.','ONSXj':function(_0x14b0ca,_0x589956){return _0x14b0ca instanceof _0x589956;},'ZpKxX':_0x58d772(0x15b,'IoQ*'),'rGxhf':'An\x20unexpected\x20error\x20occurred.'};if(_0x5d8a70[_0x58d772(0x172,'H%qT')](_0x26d00f,ZodError))return{'statusCode':0x190,'payload':{'success':![],'error':_0x5d8a70[_0x58d772(0x177,'*rit')],'message':_0x26d00f[_0x58d772(0x151,'aM%K')][_0x58d772(0x15c,'qcB1')](_0x30f68b=>({'field':_0x30f68b[_0x58d772(0x14e,'*BmZ')]['join']('.'),'message':_0x30f68b['message']}))}};if(_0x5d8a70[_0x58d772(0x169,'qQmR')](typeof _0x26d00f,_0x5d8a70[_0x58d772(0x16d,'KTro')])&&_0x5d8a70[_0x58d772(0x165,'b4Zz')](_0x26d00f,null)&&_0x5d8a70['oCjse'](_0x58d772(0x152,'VGTN'),_0x26d00f)){const _0x132d78=_0x26d00f;switch(_0x132d78[_0x58d772(0x171,'zAwh')]){case _0x5d8a70[_0x58d772(0x158,'VGTN')]:return{'statusCode':0x190,'payload':{'success':![],'error':_0x5d8a70['hHQTg'],'message':_0x5d8a70[_0x58d772(0x157,'qcB1')]}};default:return{'statusCode':_0x132d78[_0x58d772(0x162,'jAB0')]??0x1f4,'payload':{'success':![],'error':'Request\x20Error','message':_0x132d78['message']}};}}if(_0x5d8a70[_0x58d772(0x176,'JTcH')](_0x26d00f,Error))return{'statusCode':0x1f4,'payload':{'success':![],'error':_0x5d8a70[_0x58d772(0x14d,'x24f')],'message':_0x26d00f[_0x58d772(0x14b,'JTcH')]}};return{'statusCode':0x1f4,'payload':{'success':![],'error':_0x5d8a70[_0x58d772(0x164,'qQmR')],'message':_0x5d8a70[_0x58d772(0x17b,'(^FV')]}};}
+import { ZodError } from "zod";
+export function normalizeError(error) {
+    // Zod validation errors
+    if (error instanceof ZodError) {
+        return {
+            statusCode: 400,
+            payload: {
+                success: false,
+                error: "Validation Error",
+                message: error.issues.map((issue) => ({
+                    field: issue.path.join("."),
+                    message: issue.message,
+                })),
+            },
+        };
+    }
+    // Fastify errors
+    if (typeof error === "object" && error !== null && "code" in error) {
+        const err = error;
+        switch (err.code) {
+            case "FST_ERR_CTP_INVALID_MEDIA_TYPE":
+                return {
+                    statusCode: 400,
+                    payload: {
+                        success: false,
+                        error: "Bad Request",
+                        message: "Request body must be valid JSON.",
+                    },
+                };
+            default:
+                return {
+                    statusCode: err.statusCode ?? 500,
+                    payload: {
+                        success: false,
+                        error: "Request Error",
+                        message: err.message,
+                    },
+                };
+        }
+    }
+    // Standard Error
+    if (error instanceof Error) {
+        return {
+            statusCode: 500,
+            payload: {
+                success: false,
+                error: "Internal Server Error",
+                message: error.message,
+            },
+        };
+    }
+    // Unknown
+    return {
+        statusCode: 500,
+        payload: {
+            success: false,
+            error: "Internal Server Error",
+            message: "An unexpected error occurred.",
+        },
+    };
+}

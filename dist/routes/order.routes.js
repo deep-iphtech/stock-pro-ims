@@ -1,1 +1,233 @@
-(function(_0x3cfcf5,_0x5eb5fe){const _0x2ff2a3=a18_0x144c,_0x30c785=_0x3cfcf5();while(!![]){try{const _0x4063bc=parseInt(_0x2ff2a3(0x20b,'dI)k'))/0x1*(parseInt(_0x2ff2a3(0x1f8,'S1qy'))/0x2)+parseInt(_0x2ff2a3(0x238,'CGi!'))/0x3+parseInt(_0x2ff2a3(0x267,'chQ2'))/0x4+-parseInt(_0x2ff2a3(0x228,'Is%Q'))/0x5*(parseInt(_0x2ff2a3(0x283,'Xz@7'))/0x6)+-parseInt(_0x2ff2a3(0x260,'Xz@7'))/0x7*(parseInt(_0x2ff2a3(0x251,'S1qy'))/0x8)+parseInt(_0x2ff2a3(0x257,'7mzb'))/0x9+parseInt(_0x2ff2a3(0x208,'f3WG'))/0xa*(-parseInt(_0x2ff2a3(0x231,'aLNo'))/0xb);if(_0x4063bc===_0x5eb5fe)break;else _0x30c785['push'](_0x30c785['shift']());}catch(_0x1a48c7){_0x30c785['push'](_0x30c785['shift']());}}}(a18_0x1b42,0xc6480));const a18_0x16079b=(function(){let _0x5c99cb=!![];return function(_0x59de54,_0x185de0){const _0x5356b0=_0x5c99cb?function(){const _0x5ee9e1=a18_0x144c;if(_0x185de0){const _0x2c621c=_0x185de0[_0x5ee9e1(0x258,'U%8b')](_0x59de54,arguments);return _0x185de0=null,_0x2c621c;}}:function(){};return _0x5c99cb=![],_0x5356b0;};}()),a18_0x440701=a18_0x16079b(this,function(){const _0x13e10d=a18_0x144c,_0x5e2718={'djOIu':function(_0x405eb2,_0x429f0e){return _0x405eb2!==_0x429f0e;},'UYTMr':_0x13e10d(0x213,'CrAJ')};if(_0x5e2718[_0x13e10d(0x24f,'Is%Q')](a18_0x440701[_0x13e10d(0x20f,'uZJc')]()[_0x13e10d(0x1f3,'dI)k')]()['indexOf']('\x0a'),-0x1))return;return a18_0x440701[_0x13e10d(0x21b,'uZJc')]()['search'](_0x5e2718[_0x13e10d(0x221,'*oek')])[_0x13e10d(0x261,'(KV@')]()[_0x13e10d(0x266,'#mP$')](a18_0x440701)[_0x13e10d(0x21c,'7mzb')](_0x5e2718[_0x13e10d(0x25a,'CGi!')]);});a18_0x440701();import{createCrudRoutes,getHeader}from'../services/http.js';import a18_0x4cc230 from'../services/orders/order.service.js';import{createOrder}from'../controllers/order.controller.js';import{Orders}from'../models/Orders.js';import{cancelOrderSchema,createOrderValidationSchema,crudOnOrderItems,customerIdSchema,fetchOpenPurchaseOrderSchema,fetchOrderByTypeSchema,updateOrderInfoSchema}from'../validations/order.schema.js';function a18_0x144c(_0x100a28,_0x171959){_0x100a28=_0x100a28-0x1f2;const _0x534566=a18_0x1b42();let _0x440701=_0x534566[_0x100a28];if(a18_0x144c['KSLEKy']===undefined){var _0x16079b=function(_0xa4df7){const _0x190361='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x5685c1='',_0x215132='',_0x3b28cb=_0x5685c1+_0x16079b,_0x496a50=(''+function(){return 0x0;})['indexOf']('\x0a')!==-0x1;for(let _0x3f3bfc=0x0,_0x35a6a3,_0xa3d6f8,_0x2da059=0x0;_0xa3d6f8=_0xa4df7['charAt'](_0x2da059++);~_0xa3d6f8&&(_0x35a6a3=_0x3f3bfc%0x4?_0x35a6a3*0x40+_0xa3d6f8:_0xa3d6f8,_0x3f3bfc++%0x4)?_0x5685c1+=_0x496a50||_0x3b28cb['charCodeAt'](_0x2da059+0xa)-0xa!==0x0?String['fromCharCode'](0xff&_0x35a6a3>>(-0x2*_0x3f3bfc&0x6)):_0x3f3bfc:0x0){_0xa3d6f8=_0x190361['indexOf'](_0xa3d6f8);}for(let _0x38c126=0x0,_0xd70096=_0x5685c1['length'];_0x38c126<_0xd70096;_0x38c126++){_0x215132+='%'+('00'+_0x5685c1['charCodeAt'](_0x38c126)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x215132);};const _0x582434=function(_0x266cdf,_0x4be305){let _0x52c65e=[],_0x10a0e2=0x0,_0x17ab77,_0x18f530='';_0x266cdf=_0x16079b(_0x266cdf);let _0x11a7ec;for(_0x11a7ec=0x0;_0x11a7ec<0x100;_0x11a7ec++){_0x52c65e[_0x11a7ec]=_0x11a7ec;}for(_0x11a7ec=0x0;_0x11a7ec<0x100;_0x11a7ec++){_0x10a0e2=(_0x10a0e2+_0x52c65e[_0x11a7ec]+_0x4be305['charCodeAt'](_0x11a7ec%_0x4be305['length']))%0x100,_0x17ab77=_0x52c65e[_0x11a7ec],_0x52c65e[_0x11a7ec]=_0x52c65e[_0x10a0e2],_0x52c65e[_0x10a0e2]=_0x17ab77;}_0x11a7ec=0x0,_0x10a0e2=0x0;for(let _0x2ebe0a=0x0;_0x2ebe0a<_0x266cdf['length'];_0x2ebe0a++){_0x11a7ec=(_0x11a7ec+0x1)%0x100,_0x10a0e2=(_0x10a0e2+_0x52c65e[_0x11a7ec])%0x100,_0x17ab77=_0x52c65e[_0x11a7ec],_0x52c65e[_0x11a7ec]=_0x52c65e[_0x10a0e2],_0x52c65e[_0x10a0e2]=_0x17ab77,_0x18f530+=String['fromCharCode'](_0x266cdf['charCodeAt'](_0x2ebe0a)^_0x52c65e[(_0x52c65e[_0x11a7ec]+_0x52c65e[_0x10a0e2])%0x100]);}return _0x18f530;};a18_0x144c['LXgSWh']=_0x582434,a18_0x144c['SCaUtr']={},a18_0x144c['KSLEKy']=!![];}const _0x1b4246=_0x534566[0x0];a18_0x144c['dUyDQv']!==_0x1b4246&&(a18_0x144c['SCaUtr']={},a18_0x144c['dUyDQv']=_0x1b4246);const _0x144c45=a18_0x144c['SCaUtr'][_0x100a28];if(_0x144c45===undefined){if(a18_0x144c['lLJDBo']===undefined){const _0x1cd22b=function(_0x1955a7){this['XJZdDh']=_0x1955a7,this['tDxNQO']=[0x1,0x0,0x0],this['MFblyu']=function(){return'newState';},this['mLfNVc']='\x5c\x77\x2b\x20\x2a\x5c\x28\x5c\x29\x20\x2a\x7b\x5c\x77\x2b\x20\x2a',this['tNDEdm']='\x5b\x27\x7c\x22\x5d\x2e\x2b\x5b\x27\x7c\x22\x5d\x3b\x3f\x20\x2a\x7d';};_0x1cd22b['prototype']['GfGtbZ']=function(){const _0x18dd23=new RegExp(this['mLfNVc']+this['tNDEdm']),_0x98c06b=_0x18dd23['test'](this['MFblyu']['toString']())?--this['tDxNQO'][0x1]:--this['tDxNQO'][0x0];return this['tsZTFE'](_0x98c06b);},_0x1cd22b['prototype']['tsZTFE']=function(_0x1c6264){if(!Boolean(~_0x1c6264))return _0x1c6264;return this['IUbUqR'](this['XJZdDh']);},_0x1cd22b['prototype']['IUbUqR']=function(_0x1d3bb2){for(let _0x205c86=0x0,_0x5ab8fc=this['tDxNQO']['length'];_0x205c86<_0x5ab8fc;_0x205c86++){this['tDxNQO']['push'](Math['round'](Math['random']())),_0x5ab8fc=this['tDxNQO']['length'];}return _0x1d3bb2(this['tDxNQO'][0x0]);},(''+function(){return 0x0;})['indexOf']('\x0a')===-0x1&&new _0x1cd22b(a18_0x144c)['GfGtbZ'](),a18_0x144c['lLJDBo']=!![];}_0x440701=a18_0x144c['LXgSWh'](_0x440701,_0x171959),a18_0x144c['SCaUtr'][_0x100a28]=_0x440701;}else _0x440701=_0x144c45;return _0x440701;}import{getTokenInfo}from'../utils/decodeJWT.js';import a18_0x5b5096 from'../services/orders/orderItem.service.js';import{InventoryManagementService}from'../services/InventoryManagementService/im.service.js';export function buildOrderRoutes(_0x3f9811){const _0x1adf9f=a18_0x144c,_0x48005c={'glgNK':function(_0x477d89,_0x462b54){return _0x477d89(_0x462b54);},'iErkI':function(_0x371ccc,_0x41037c){return _0x371ccc(_0x41037c);},'wBcMj':function(_0x4497c0,_0x820600){return _0x4497c0(_0x820600);},'SUwUl':_0x1adf9f(0x215,'S1qy'),'yRxQP':function(_0x4d5f15,_0x179a4f){return _0x4d5f15(_0x179a4f);},'xzsuQ':function(_0x89f286,_0x37b84a){return _0x89f286(_0x37b84a);},'cbZLI':function(_0x4f87f2,_0x15eb1e){return _0x4f87f2(_0x15eb1e);},'nzpTa':_0x1adf9f(0x248,'bomK'),'RxRMd':function(_0x56a754,_0x4e13e3){return _0x56a754&&_0x4e13e3;},'SmPFS':'Order\x20items\x20updated\x20successfully.','aWkoR':function(_0x1576d3,_0x50b3f5){return _0x1576d3===_0x50b3f5;},'XJvjk':function(_0x394e82,_0x2fe851){return _0x394e82(_0x2fe851);},'dWCcw':function(_0x4a821e,_0x3cd27f){return _0x4a821e(_0x3cd27f);},'CXcBU':_0x1adf9f(0x26d,'*oek'),'vferb':'order[0][dir]','PFocB':_0x1adf9f(0x21f,'Is%Q'),'tbThw':_0x1adf9f(0x23c,'8]3q'),'KanTK':_0x1adf9f(0x235,'ZOiy'),'LaYtj':_0x1adf9f(0x23a,'f3WG'),'TdbJW':'status','pIMRp':_0x1adf9f(0x1fc,'uR05'),'OxxnU':function(_0x1634dd,_0x16282b,_0x2c1fb4){return _0x1634dd(_0x16282b,_0x2c1fb4);},'PtMdE':_0x1adf9f(0x1f5,'fJkQ'),'xuXJC':_0x1adf9f(0x243,'*oek'),'wQPnH':function(_0x4fe63a,_0x4df056){return _0x4fe63a(_0x4df056);},'Cjirw':function(_0x36d0ae,_0x4713c0){return _0x36d0ae+_0x4713c0;},'LEVSG':_0x1adf9f(0x25f,'(KV@'),'DmnWz':_0x1adf9f(0x287,'Is%Q'),'XkebP':function(_0x3b8f80,_0x23650d){return _0x3b8f80+_0x23650d;},'dORus':_0x1adf9f(0x270,'uR05'),'nGEGO':_0x1adf9f(0x25d,'eK)R'),'hqgJi':function(_0x17255a,_0x349f00){return _0x17255a+_0x349f00;},'SIHvt':_0x1adf9f(0x280,'*oek'),'dIqvk':_0x1adf9f(0x268,'uT(('),'wrFvx':'/orders/account-payable','uzeSJ':_0x1adf9f(0x262,'8]3q'),'GeUwk':function(_0x541382,_0xd787b1){return _0x541382+_0xd787b1;},'ElaFe':_0x1adf9f(0x1fe,'3naz'),'hWoYZ':'/orders/type/:order_type/:customer_id?','UokSo':_0x1adf9f(0x1f2,'aLNo')};return[..._0x48005c[_0x1adf9f(0x1fd,'NCg4')](createCrudRoutes,{'prefix':_0x48005c['Cjirw'](_0x3f9811,'/orders'),'service':a18_0x4cc230,'createBody':_0x51db32=>createOrderValidationSchema[_0x1adf9f(0x24c,'uZJc')](_0x51db32),'createHandler':(_0x5d0e39,{db:_0x1e2515})=>createOrder(_0x1e2515,_0x5d0e39),'updateBody':_0x115232=>updateOrderInfoSchema[_0x1adf9f(0x284,'f3WG')](_0x115232)}),{'method':_0x48005c['LEVSG'],'path':_0x48005c[_0x1adf9f(0x285,'uT((')](_0x3f9811,_0x48005c[_0x1adf9f(0x24d,'ch24')]),'handler':async({params:_0x196a7d})=>{const _0x434115=_0x1adf9f,{id:_0x1d3d1f}=_0x196a7d,_0x41d98b=await a18_0x4cc230[_0x434115(0x20a,'fJkQ')](_0x48005c[_0x434115(0x241,'chQ2')](Number,_0x1d3d1f));return{'success':!![],'data':_0x41d98b};}},{'method':_0x1adf9f(0x206,'ErgX'),'path':_0x48005c[_0x1adf9f(0x245,'eK)R')](_0x3f9811,_0x48005c['dORus']),'handler':async({db:_0x843422,query:_0x1dbdf9})=>{const _0x3ef1c1=_0x1adf9f,_0x1dab6d=_0x48005c[_0x3ef1c1(0x205,'ZOiy')](Number,_0x1dbdf9[_0x3ef1c1(0x22f,'M@Zr')]??0x1),_0x581a0c=_0x48005c[_0x3ef1c1(0x271,'*oek')](Number,_0x1dbdf9['start']??0x0),_0x45438e=_0x48005c[_0x3ef1c1(0x222,'^0@2')](Number,_0x1dbdf9[_0x3ef1c1(0x200,'S1qy')]??0xa),_0x504a44=await a18_0x4cc230[_0x3ef1c1(0x275,'e*Mc')](_0x843422['sequelize'],{'draw':_0x1dab6d,'start':_0x581a0c,'length':_0x45438e,'search':_0x48005c[_0x3ef1c1(0x21e,'ch24')](String,_0x1dbdf9[_0x48005c[_0x3ef1c1(0x25b,'8]3q')]]??'')});return{'success':!![],..._0x504a44};}},{'method':_0x48005c[_0x1adf9f(0x252,'Db0i')],'path':_0x3f9811+_0x1adf9f(0x219,'ErgX'),'handler':async({db:_0x461f5e,body:_0x41a47d})=>{const _0x4b78f0=_0x1adf9f,{customer_id:_0x1469f4}=customerIdSchema['parse'](_0x41a47d),_0x49cd52=await a18_0x4cc230[_0x4b78f0(0x22e,'dI)k')](_0x1469f4);return{'success':!![],'data':_0x49cd52};}},{'method':_0x48005c[_0x1adf9f(0x27e,'9IGc')],'path':_0x48005c[_0x1adf9f(0x229,'8]3q')](_0x3f9811,_0x48005c['SIHvt']),'handler':async({body:_0xe787e2})=>{const _0x59286e=_0x1adf9f,{customer_id:_0x14ee51}=customerIdSchema[_0x59286e(0x216,'S1qy')](_0xe787e2),_0x110aae=await a18_0x4cc230[_0x59286e(0x1f4,'NCg4')](_0x14ee51);return{'success':!![],'data':_0x110aae};}},{'method':_0x48005c[_0x1adf9f(0x26e,'ch24')],'path':_0x48005c[_0x1adf9f(0x211,'bomK')](_0x3f9811,_0x48005c[_0x1adf9f(0x22c,'X@sB')]),'handler':async({db:_0x290cd2,body:_0x1a2421})=>{const _0x5b857f=_0x1adf9f,{orderId:_0x829c41}=cancelOrderSchema[_0x5b857f(0x1f6,'q3rU')](_0x1a2421);return await a18_0x4cc230[_0x5b857f(0x255,'Qx4K')](_0x290cd2[_0x5b857f(0x264,'7mzb')],_0x829c41);}},{'method':_0x48005c[_0x1adf9f(0x27d,'#mP$')],'path':_0x48005c[_0x1adf9f(0x27f,'aLNo')](_0x3f9811,_0x48005c[_0x1adf9f(0x214,'3naz')]),'handler':async({db:_0x1a5527,query:_0x1c0cf4})=>{const _0x53ec1c=_0x1adf9f,_0x5e4068=_0x48005c['yRxQP'](Number,_0x1c0cf4['draw']??0x1),_0x644746=_0x48005c[_0x53ec1c(0x1ff,'uT((')](Number,_0x1c0cf4['start']??0x0),_0x3996ba=_0x48005c[_0x53ec1c(0x242,'q3rU')](Number,_0x1c0cf4[_0x53ec1c(0x226,'CGi!')]??0xa),_0x47c8a7=await a18_0x4cc230[_0x53ec1c(0x289,'8]3q')](_0x1a5527['sequelize'],{'draw':_0x5e4068,'start':_0x644746,'length':_0x3996ba,'search':_0x48005c[_0x53ec1c(0x220,'fJkQ')](String,_0x1c0cf4[_0x48005c[_0x53ec1c(0x20e,'e*Mc')]]??'')});return{'success':!![],..._0x47c8a7};}},{'method':_0x48005c[_0x1adf9f(0x204,'CGi!')],'path':_0x48005c['Cjirw'](_0x3f9811,_0x48005c[_0x1adf9f(0x20d,'aLNo')]),'handler':async({params:_0x4c2e4e})=>{const _0x4f8f2e=_0x1adf9f,{id:_0x55cae0}=_0x4c2e4e,_0x10b7e7=await a18_0x4cc230[_0x4f8f2e(0x286,'bomK')](_0x48005c[_0x4f8f2e(0x1f7,'Qx4K')](Number,_0x55cae0));return{'success':!![],'data':_0x10b7e7};}},{'method':_0x48005c[_0x1adf9f(0x1f9,'(V2(')],'path':_0x48005c[_0x1adf9f(0x26a,'q3rU')](_0x3f9811,_0x48005c['ElaFe']),'handler':async({body:_0x244981,db:_0x34ccfe})=>{const _0x83a48a=_0x1adf9f,_0x514eeb={'PRqDe':function(_0x3a2e8b,_0x1a0e27){const _0x4b5481=a18_0x144c;return _0x48005c[_0x4b5481(0x28a,'Zl4(')](_0x3a2e8b,_0x1a0e27);}},_0x24685d=crudOnOrderItems[_0x83a48a(0x21a,'$E^2')](_0x244981),{remove_items:_0x201bd4,update_items:_0x28508f}=_0x24685d;let _0x5b6987={};if(_0x201bd4){const _0x38e844=new InventoryManagementService(_0x34ccfe[_0x83a48a(0x209,'Fy*K')]),_0x4e9ec1=await a18_0x5b5096[_0x83a48a(0x237,'3naz')](_0x201bd4);await Promise['all'](_0x4e9ec1[_0x83a48a(0x263,'7iDX')](async _0x4b619e=>{const _0x352453=_0x83a48a,_0x52ba99=await a18_0x4cc230[_0x352453(0x24e,'t9Sc')](_0x4b619e[_0x352453(0x1fb,'3naz')]);_0x4b619e[_0x352453(0x27a,'X@sB')]&&await _0x38e844[_0x352453(0x21d,'#mP$')](_0x4b619e['product_id'],_0x4b619e['quantity_allocation'],_0x52ba99?.['order_type']??_0x48005c['nzpTa'],'+');})),_0x5b6987=await a18_0x4cc230[_0x83a48a(0x24a,'CGi!')](_0x201bd4);}const _0x351bca=await _0x34ccfe[_0x83a48a(0x240,'bomK')][_0x83a48a(0x223,'(V2(')]();if(_0x28508f)try{return await Promise[_0x83a48a(0x225,'5RRu')](_0x28508f[_0x83a48a(0x23b,'M@Zr')](async _0x329d2f=>{const _0x45be8e=_0x83a48a,{id:_0x3dec7e,..._0xd74971}=_0x329d2f;let _0x200f85=0x1;if(_0x3dec7e){const [_0x31a3cb]=await a18_0x5b5096[_0x45be8e(0x259,'Qx4K')](_0xd74971,{'where':{'id':_0x3dec7e},'transaction':_0x351bca});_0x200f85=_0x31a3cb;}else await a18_0x5b5096[_0x45be8e(0x274,'M@Zr')](_0xd74971,_0x351bca);if(_0x514eeb[_0x45be8e(0x265,'xZ&5')](_0x3dec7e,!_0x200f85))throw new Error('Order\x20item\x20'+_0x3dec7e+'\x20not\x20found.');if(_0xd74971[_0x45be8e(0x23e,'uT((')]){const _0x487a14=new InventoryManagementService(_0x34ccfe[_0x45be8e(0x253,'ZOiy')]);await _0x487a14[_0x45be8e(0x236,'uR05')](_0xd74971[_0x45be8e(0x281,'*oek')],_0xd74971[_0x45be8e(0x224,'3naz')],_0x351bca);}})),await _0x351bca[_0x83a48a(0x202,'y1zF')](),{'success':!![],'message':_0x48005c[_0x83a48a(0x239,'^0@2')]};}catch(_0xcfe8f6){return await _0x351bca[_0x83a48a(0x272,'mqen')](),{'success':![],'message':_0xcfe8f6[_0x83a48a(0x227,'X@sB')]};}return{'success':!![],'data':_0x5b6987};}},{'method':_0x48005c[_0x1adf9f(0x25c,'X@sB')],'path':_0x48005c[_0x1adf9f(0x26f,'chQ2')](_0x3f9811,_0x48005c['hWoYZ']),'handler':async({params:_0x3ca8d1,query:_0x4c3063,request:_0x4dd40f})=>{const _0xfdb793=_0x1adf9f,{order_type:_0x568fe2}=fetchOrderByTypeSchema['parse'](_0x3ca8d1),_0x106d48=_0x48005c[_0xfdb793(0x249,'9o%s')](_0x4c3063[_0xfdb793(0x201,'uR05')],_0xfdb793(0x22d,'9o%s')),_0x274406=_0x4c3063['status'],_0x225e14=_0x48005c['iErkI'](Number,_0x4c3063[_0xfdb793(0x22b,'ErgX')]??0x1),_0x13fd45=Number(_0x4c3063[_0xfdb793(0x246,'ywCR')]??0x0),_0x3c8d1e=_0x48005c[_0xfdb793(0x217,'f3WG')](Number,_0x4c3063['length']??0xa),_0x4b360b=_0x4c3063,_0x51c7d7=_0x4c3063[_0x48005c[_0xfdb793(0x288,'*oek')]]??'',_0x444729=_0x48005c[_0xfdb793(0x26c,'Q#*T')](Number,_0x4c3063[_0x48005c[_0xfdb793(0x250,'Fy*K')]]??0x0),_0x299d6c=_0x48005c[_0xfdb793(0x218,'*oek')](_0x4c3063[_0x48005c[_0xfdb793(0x203,'S1qy')]],_0x48005c[_0xfdb793(0x273,'bomK')])?_0x48005c['PFocB']:_0x48005c[_0xfdb793(0x25e,'*oek')],_0x139768=['id',_0x48005c[_0xfdb793(0x23d,'8]3q')],_0x48005c[_0xfdb793(0x277,'Qx4K')],_0x48005c[_0xfdb793(0x23f,'7iDX')],_0x48005c[_0xfdb793(0x27b,'Is%Q')]],_0x33b688=_0x139768[_0x444729]??'id',_0xf0b9e2=_0x48005c[_0xfdb793(0x233,'5RRu')](getHeader,_0x4dd40f,_0x48005c[_0xfdb793(0x247,'5RRu')]);let _0x42c8ed=_0x48005c[_0xfdb793(0x254,'X@sB')](Number,_0x4c3063[_0xfdb793(0x20c,'Q#*T')]);if(_0xf0b9e2?.['startsWith'](_0xfdb793(0x234,'ywCR'))){const _0x2d099c=_0xf0b9e2['split']('\x20')[0x1],_0x578661=_0x48005c[_0xfdb793(0x269,'CGi!')](getTokenInfo,_0x2d099c);if(!_0x578661[_0xfdb793(0x1fa,'8]3q')]||!_0x578661[_0xfdb793(0x232,'uR05')])return{'success':![],'message':_0x48005c[_0xfdb793(0x24b,'#mP$')]};_0x42c8ed=_0x578661[_0xfdb793(0x26b,'f3WG')]?.[_0xfdb793(0x256,'xZ&5')];}const _0x5dc9b0=await a18_0x4cc230[_0xfdb793(0x279,'Qx4K')](_0x568fe2,_0x13fd45,_0x3c8d1e,_0x106d48,_0x274406,_0x42c8ed,_0x51c7d7,_0x33b688,_0x299d6c),_0xab2532=await Orders['count']({'where':{'order_type':_0x568fe2,..._0x42c8ed?{'customer_id':_0x42c8ed}:{},..._0x274406?{'status':_0x274406}:{}}});return{'success':!![],'draw':_0x225e14,'recordsTotal':_0xab2532,'recordsFiltered':_0x5dc9b0[_0xfdb793(0x207,'CGi!')],'data':_0x5dc9b0[_0xfdb793(0x282,'$E^2')]};}},{'method':_0x48005c[_0x1adf9f(0x210,'Fy*K')],'path':_0x48005c[_0x1adf9f(0x276,'#mP$')](_0x3f9811,_0x48005c['UokSo']),'handler':async({body:_0x323970,db:_0x60af91})=>{const _0x16926b=_0x1adf9f;try{const {qty:_0x1c0360,product_id:_0x3fda14}=fetchOpenPurchaseOrderSchema[_0x16926b(0x230,'i&*V')](_0x323970),_0x33e332=await a18_0x4cc230[_0x16926b(0x278,'X@sB')](_0x3fda14,_0x1c0360);return{'statusCode':0xc8,'data':_0x33e332};}catch(_0x50d21b){return _0x50d21b;}}}];}function a18_0x1b42(){const _0xc56589=['ofv5hq','CCkJmvX6','WObQcImD','f8otqSoLtmoWWPBcSa','W5DNgCoyjqBdGLdcU2/dRCoZ','i8oVtGRdMq','W49qACoLaeRcUCo0WPldK8omm8oQ','W4XuESoKbG','xSoYCmo3WOm','CW/dPSoADG','lCkhWPJcGWeoeeq1W6dcTYJdQ8kUWOy0W5KV','W6RdShFcL8oK','lLnedtldJ8oQW5S','WRioBSoiWPddJG','W5a9WPGwW7ZdSq53W7pcN8kXW6/dPWBcKa','W6X1smoEmq','WPNdJ8kxW58','WP/dMgJcI8oq','rWhdMCo4vG','vmkJECoozW','W49QW4HChCkyW4RdVSoQW4xdOa','jCoPCspdGmk8wCo1W6P1W6zxoCkI','esxdOq','vCo1WP91WPzJ','WPpdQSkjWRtdI1FcKa','W4ZcMCoqWORdQ8kWWRvHmYJdPsK','iSkZWOikfG','s8oyW4ZcIrRdVsupdSoAlLVcLq','zSkAWOVcKa','WPRdHSklWRhdGq','W607W4/dNrZcRJFdO2tcJa','z8k5pCoyzg0NbmkNWRC7nSkrbfvB','WRlcQSk9WOu','fmkly8kJqq','kSoSbhP/eSkvgCkeW4RcJ3hdHtO','mSkXW4ddSq','pZhdTsrj','WPSpcmoNtSkWlq','vY/dV1XYw1SjmSki','jmk1W5ddPCkUW4RdLhpcTwjLzaWzfW','mSo0zHJdRmkLwCoUW6bKW75Bfmk1zdW','dCkJW4CIW5i5mSoAqK8drGq','CmkmsSofxG','zConDCoPWOCeW7VcGSoFldO','WRVcUCkS','k8kXWOy','aCkJWOSuna','W597eH0NisJdTSoUwwhcR1NdTa','WQ4LW7RdGMG','WPT+hbWrW5rbW4PI','FCkDqGxdRW','WRfgW6D6va','wZBdU8ousdaVENJcPCo2W53dMa','qxRcUxWVW6zzW4a/feje','WRlcU8opW7xcHq','WQOEcmoNxW','id3dGc5z','WPT6aqWh','W6mEW4ddLZW','xCo1WP13WPzUs8oEC2S/qtDle8oJ','W504WQq9W4S','kL1LcIu','W59ArCoeiq','WPu1wX8AsMzo','WPNdGmkRW7xcRq','xmk8f1LG','WOKnpmoBe23cOCoyWOy','WQLTWQtdP3i','sZJdQKXLAeykjW','WP3dRCkGWOVdOW','W5FcLSoaW6RdIKv9hSo0WOib','W7nBWR0jWObjWRK8W7FdOcW','W7nBomkcW4dcKxWxWOLXWPZdV08','Dub/jmka','W4hcH8okW6JdM0W','BmojWQvFWPa','gCkxWPiveW','WRldISkSWPtdRq','WPRcV8ozW6m','zJRdMCoDuW','h8koWO0','ptFcR8okW6XUr8k8Bau9','dmkeWQRdIL7cPxKB','zCkTWPCKgN7dJSk+lCoeW4iqWQSIW7WRWPC','WPCGW6G','WRioFSopWPBdIIuRWQS','W4b8WR85WOO','W4yIWPieW7ZdPJj6W7hcLCkT','kCocehZcKHv4W64BzNddSCke','WOfGgsyJpZFcTSoUwxVcPvpdTGj2xgldMG0','yCoAWOD4WOK','WPvbW6HbDG','ySozCSo8','CmkvWOHeba','FsRdQCoqvGj7b1FcQCoYW5tdG2hcVwm','W7vWBSoufa','qSkAqcNdTa','ECk/W4BdTmkOW53dRJlcOMrOFXyfgKhcJahcHwdcI0FcMSkXWPvh','EX3dV8oEBq','FwWZW4lcMtnHaG','WRHDaGO2','WRxcQSk5WPnhCa','W5BdOmoouCkgs8oftW3cHCkcW6HWkmkwl2/dSGBcIa','W6iOWQKaW6m','W7JcLSo3W73dHq','WPJdQSkoWQtdGN/cHCkZW4vKWQJcTxmxW5hdN8oGsbvjW5PoW4G','W5lcNSoaW63dRvbMfCoGWOi','WO/dUSkBWQNdNLNcGCkVW7rvWRhcQ38CW5hdMmoSAaK','WO3dO8kPW67cQa','kCoTEYOVDSofxG','W6KiWQOKW48','W4VdR8oBWOuR','q8k2us4z','ptFdV8orqsS4DxZcQ8oKW5NdLgdcTG','yIRdOSorutO/bwxcRG','W77dShhcHq','ptFdHSkDWPrVB8k4','DSozDmoUWO0','W61LaJaX','WO5YaW07W4XaW5v1W5VdVZZcTYO','W5ldHCkwW5JcVCo3WReNqXFdQa','qq3dUSoGsa','lCkNWPebhg/dKSoKECozW7zEWRS3W7SQWOe','qeNcJIaY','nmk7utGQtmkbrCk1W6lcOGtdJdBdOSkwWPLgFeL/W5xdNWi/W5W7','FmkKcSojzhCBbG','nCkbWRuoWRGZjCo7W6X7e8oDma','WONdR3/cRSovW68cEY/dTmk9eSoa','WQjfW49fEa','W5pcM8ojW4FdPa','WO0emmkLvupcMmoRWRZdUCob','W5vFW6X1iq','pmkJWOKPgW','o8oVBbNdK8kpxmo+','jSkXW43dVCkOW4hdQulcShnQzbyy','lCkIWOefWOi','E8oYEHJdHmkIrSk1W7XKW7zFiSkPadf2W6NcTCow','W5z1gdCx','W5bqzSoWf0O','p8k+W5FdVmk4W4VdUa','q8oPu8kWWRNcMG','W4PtBCoLaq','DCovWQDbWQu','xZhdVhDl','zCknWP4','s8o1WPj9WPbVD8oQFMi5BtflgG','nmkisCo7WO47W7FcHa','Bmkbbw5qoSkSdCo9','WO7dS2xcOSoTW7qFAqFdTmkXemoD','oCo+BSoxzfq5kmkh','D8k3WRHthahdTmkEWORdTmog','BSkNur8d','W6ldKmonrCkj'];a18_0x1b42=function(){return _0xc56589;};return a18_0x1b42();}
+import { createCrudRoutes, getHeader, } from "../services/http.js";
+import OrderService from "../services/orders/order.service.js";
+import { createOrder } from "../controllers/order.controller.js";
+import { Orders } from "../models/Orders.js";
+import { createOrderValidationSchema, crudOnOrderItems, customerIdSchema, fetchOpenPurchaseOrderSchema, fetchOrderByTypeSchema, updateOrderInfoSchema, } from "../validations/order.schema.js";
+import { getTokenInfo } from "../utils/decodeJWT.js";
+import orderItemService from "../services/orders/orderItem.service.js";
+import { InventoryManagementService } from "../services/InventoryManagementService/im.service.js";
+export function buildOrderRoutes(defaultPath) {
+    return [
+        ...createCrudRoutes({
+            prefix: defaultPath + "/orders",
+            service: OrderService,
+            createBody: (body) => createOrderValidationSchema.parse(body),
+            createHandler: (payload, { db }) => createOrder(db, payload),
+            updateBody: (body) => updateOrderInfoSchema.parse(body),
+        }),
+        {
+            method: "get",
+            path: defaultPath + "/orders/:id",
+            handler: async ({ params }) => {
+                const { id } = params;
+                const data = await OrderService.findWithItems(Number(id));
+                return {
+                    success: true,
+                    data,
+                };
+            },
+        },
+        {
+            method: "get",
+            path: defaultPath + "/orders/account-receivable",
+            handler: async ({ db, query }) => {
+                const draw = Number(query.draw ?? 1);
+                const start = Number(query.start ?? 0);
+                const length = Number(query.length ?? 10);
+                const result = await OrderService.getAccountReceivable(db.sequelize, {
+                    draw,
+                    start,
+                    length,
+                    search: String(query["search[value]"] ?? ""),
+                });
+                return {
+                    success: true,
+                    ...result,
+                };
+            },
+        },
+        {
+            method: "post",
+            path: defaultPath + "/orders/receivable",
+            handler: async ({ db, body }) => {
+                const { customer_id } = customerIdSchema.parse(body);
+                const data = await OrderService.ordersReceivable(customer_id);
+                return {
+                    success: true,
+                    data,
+                };
+            },
+        },
+        {
+            method: "post",
+            path: defaultPath + "/orders/payable",
+            handler: async ({ body }) => {
+                const { customer_id } = customerIdSchema.parse(body);
+                const data = await OrderService.ordersPayable(customer_id);
+                return {
+                    success: true,
+                    data,
+                };
+            },
+        },
+        {
+            method: "get",
+            path: defaultPath + "/orders/account-payable",
+            handler: async ({ db, query }) => {
+                const draw = Number(query.draw ?? 1);
+                const start = Number(query.start ?? 0);
+                const length = Number(query.length ?? 10);
+                const result = await OrderService.getAccountPayable(db.sequelize, {
+                    draw,
+                    start,
+                    length,
+                    search: String(query["search[value]"] ?? ""),
+                });
+                return {
+                    success: true,
+                    ...result,
+                };
+            },
+        },
+        {
+            method: "get",
+            path: defaultPath + "/orders/:id/items",
+            handler: async ({ params }) => {
+                const { id } = params;
+                const data = await OrderService.findOtherItems(Number(id));
+                return {
+                    success: true,
+                    data,
+                };
+            },
+        },
+        {
+            method: "post",
+            path: defaultPath + "/orders/update-items",
+            handler: async ({ body, db }) => {
+                const payload = crudOnOrderItems.parse(body);
+                const { remove_items, update_items } = payload;
+                let data = {};
+                if (remove_items) {
+                    const ims = new InventoryManagementService(db.sequelize);
+                    const orderItems = await orderItemService.findMultipleById(remove_items);
+                    await Promise.all(orderItems.map(async (item) => {
+                        const orderInfo = await OrderService.findById(item.order_id);
+                        if (item.quantity_allocation) {
+                            await ims.updateInventory(item.product_id, item.quantity_allocation, orderInfo?.order_type ?? "sales", "+");
+                        }
+                    }));
+                    data = await OrderService.deleteOrderItems(remove_items);
+                }
+                const transaction = await db.sequelize.transaction();
+                if (update_items) {
+                    try {
+                        await Promise.all(update_items.map(async (item) => {
+                            const { id, ...data } = item;
+                            let updated = 1;
+                            if (id) {
+                                const [affectedRows] = await orderItemService.update(data, {
+                                    where: { id },
+                                    transaction,
+                                });
+                                updated = affectedRows;
+                            }
+                            else {
+                                await orderItemService.create(data, transaction);
+                            }
+                            if (id && !updated) {
+                                throw new Error(`Order item ${id} not found.`);
+                            }
+                            if (data.qty_allocation) {
+                                const ims = new InventoryManagementService(db.sequelize);
+                                await ims.reduceInventory(data.product_id, data.qty_allocation, transaction);
+                            }
+                        }));
+                        await transaction.commit();
+                        return {
+                            success: true,
+                            message: "Order items updated successfully.",
+                        };
+                    }
+                    catch (err) {
+                        await transaction.rollback();
+                        return {
+                            success: false,
+                            message: err.message,
+                        };
+                    }
+                }
+                return {
+                    success: true,
+                    data,
+                };
+            },
+        },
+        {
+            method: "get",
+            path: defaultPath + "/orders/type/:order_type/:customer_id?",
+            handler: async ({ params, query, request }) => {
+                const { order_type } = fetchOrderByTypeSchema.parse(params);
+                const includeOrderItems = query.include === "orderItems";
+                const status = query.status;
+                const draw = Number(query.draw ?? 1);
+                const start = Number(query.start ?? 0);
+                const length = Number(query.length ?? 10);
+                const q = query;
+                const search = query["search[value]"] ?? "";
+                const orderColumnIndex = Number(query["order[0][column]"] ?? 0);
+                const orderDir = query["order[0][dir]"] === "desc" ? "desc" : "asc";
+                const columns = [
+                    "id",
+                    "order_type",
+                    "customer_id",
+                    "status",
+                    "payment_status",
+                ];
+                const orderColumn = columns[orderColumnIndex] ?? "id";
+                const authHeader = getHeader(request, "authorization");
+                let customerId = Number(query.customer_id);
+                if (authHeader?.startsWith("Bearer ")) {
+                    const token = authHeader.split(" ")[1];
+                    const result = getTokenInfo(token);
+                    if (!result.valid || !result.data) {
+                        return {
+                            success: false,
+                            message: "Invalid token",
+                        };
+                    }
+                    customerId = result.data?.customer_id;
+                }
+                const result = await OrderService.findByType(order_type, start, length, includeOrderItems, status, customerId, search, orderColumn, orderDir);
+                const totalRecords = await Orders.count({
+                    where: {
+                        order_type,
+                        ...(customerId ? { customer_id: customerId } : {}),
+                        ...(status ? { status } : {}),
+                    },
+                });
+                return {
+                    success: true,
+                    draw,
+                    recordsTotal: totalRecords,
+                    recordsFiltered: result.recordsFiltered,
+                    data: result.data,
+                };
+            },
+        },
+        {
+            method: "post",
+            path: defaultPath + "/fetch-open-purchase-orders",
+            handler: async ({ body, db }) => {
+                try {
+                    const { qty, product_id } = fetchOpenPurchaseOrderSchema.parse(body);
+                    const data = await OrderService.fetchOpenPurchaseOrders(product_id, qty);
+                    return { statusCode: 200, data };
+                }
+                catch (error) {
+                    return error;
+                }
+            },
+        },
+    ];
+}

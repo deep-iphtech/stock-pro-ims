@@ -1,1 +1,125 @@
-(function(_0x300a01,_0x4cce7f){const _0x5efa43=a17_0x2b00,_0x31dd31=_0x300a01();while(!![]){try{const _0x309603=-parseInt(_0x5efa43(0x1cf,'cy64'))/0x1*(-parseInt(_0x5efa43(0x19e,'7Dq$'))/0x2)+-parseInt(_0x5efa43(0x1a6,']yiZ'))/0x3*(parseInt(_0x5efa43(0x1b7,'Ko7J'))/0x4)+parseInt(_0x5efa43(0x1c8,'0Kz%'))/0x5+-parseInt(_0x5efa43(0x198,'pIb#'))/0x6+parseInt(_0x5efa43(0x1a0,'q@gs'))/0x7*(parseInt(_0x5efa43(0x1b4,'7Dq$'))/0x8)+parseInt(_0x5efa43(0x1d4,'t7#i'))/0x9*(-parseInt(_0x5efa43(0x1b5,'q@gs'))/0xa)+parseInt(_0x5efa43(0x19c,'GRJK'))/0xb;if(_0x309603===_0x4cce7f)break;else _0x31dd31['push'](_0x31dd31['shift']());}catch(_0x402c1b){_0x31dd31['push'](_0x31dd31['shift']());}}}(a17_0x3255,0x44ba5));const a17_0x13b0d4=(function(){let _0x44e705=!![];return function(_0x456150,_0xf6ea58){const _0x2af58c=_0x44e705?function(){const _0x7a5c08=a17_0x2b00;if(_0xf6ea58){const _0x5cc297=_0xf6ea58[_0x7a5c08(0x1ac,'SP4&')](_0x456150,arguments);return _0xf6ea58=null,_0x5cc297;}}:function(){};return _0x44e705=![],_0x2af58c;};}()),a17_0x57908f=a17_0x13b0d4(this,function(){const _0x4b752d=a17_0x2b00,_0x13e248={'UgzvI':function(_0x54a05d,_0x3a6f78){return _0x54a05d!==_0x3a6f78;},'EAESL':_0x4b752d(0x1c6,'q@gs')};if(_0x13e248[_0x4b752d(0x1b3,'Y(M9')](a17_0x57908f['bind']()[_0x4b752d(0x1a9,'b5Dd')]()[_0x4b752d(0x1c9,'5uMb')]('\x0a'),-0x1))return;return a17_0x57908f['toString']()[_0x4b752d(0x1b9,'yHKO')](_0x13e248[_0x4b752d(0x1ba,'X$We')])[_0x4b752d(0x1a4,'&Vtv')]()[_0x4b752d(0x1be,'b5Dd')](a17_0x57908f)[_0x4b752d(0x19d,'hzDn')](_0x13e248[_0x4b752d(0x1ce,'L#p)')]);});a17_0x57908f();function a17_0x2b00(_0x4b93c3,_0x24466a){_0x4b93c3=_0x4b93c3-0x193;const _0x47c557=a17_0x3255();let _0x57908f=_0x47c557[_0x4b93c3];if(a17_0x2b00['ispSJC']===undefined){var _0x13b0d4=function(_0x470fbd){const _0x2179b8='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x4a0262='',_0x431610='',_0x10aed5=_0x4a0262+_0x13b0d4,_0x6c3e89=(''+function(){return 0x0;})['indexOf']('\x0a')!==-0x1;for(let _0x55eaf3=0x0,_0x49b24f,_0x1c73a5,_0x5bfc1e=0x0;_0x1c73a5=_0x470fbd['charAt'](_0x5bfc1e++);~_0x1c73a5&&(_0x49b24f=_0x55eaf3%0x4?_0x49b24f*0x40+_0x1c73a5:_0x1c73a5,_0x55eaf3++%0x4)?_0x4a0262+=_0x6c3e89||_0x10aed5['charCodeAt'](_0x5bfc1e+0xa)-0xa!==0x0?String['fromCharCode'](0xff&_0x49b24f>>(-0x2*_0x55eaf3&0x6)):_0x55eaf3:0x0){_0x1c73a5=_0x2179b8['indexOf'](_0x1c73a5);}for(let _0x19a5bc=0x0,_0xcecccb=_0x4a0262['length'];_0x19a5bc<_0xcecccb;_0x19a5bc++){_0x431610+='%'+('00'+_0x4a0262['charCodeAt'](_0x19a5bc)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x431610);};const _0x3058f7=function(_0x2bb8db,_0x267ad9){let _0x352772=[],_0x26645d=0x0,_0x43c16d,_0xa82d32='';_0x2bb8db=_0x13b0d4(_0x2bb8db);let _0x3cf623;for(_0x3cf623=0x0;_0x3cf623<0x100;_0x3cf623++){_0x352772[_0x3cf623]=_0x3cf623;}for(_0x3cf623=0x0;_0x3cf623<0x100;_0x3cf623++){_0x26645d=(_0x26645d+_0x352772[_0x3cf623]+_0x267ad9['charCodeAt'](_0x3cf623%_0x267ad9['length']))%0x100,_0x43c16d=_0x352772[_0x3cf623],_0x352772[_0x3cf623]=_0x352772[_0x26645d],_0x352772[_0x26645d]=_0x43c16d;}_0x3cf623=0x0,_0x26645d=0x0;for(let _0x445746=0x0;_0x445746<_0x2bb8db['length'];_0x445746++){_0x3cf623=(_0x3cf623+0x1)%0x100,_0x26645d=(_0x26645d+_0x352772[_0x3cf623])%0x100,_0x43c16d=_0x352772[_0x3cf623],_0x352772[_0x3cf623]=_0x352772[_0x26645d],_0x352772[_0x26645d]=_0x43c16d,_0xa82d32+=String['fromCharCode'](_0x2bb8db['charCodeAt'](_0x445746)^_0x352772[(_0x352772[_0x3cf623]+_0x352772[_0x26645d])%0x100]);}return _0xa82d32;};a17_0x2b00['wpAxws']=_0x3058f7,a17_0x2b00['WDyYzE']={},a17_0x2b00['ispSJC']=!![];}const _0x325514=_0x47c557[0x0];a17_0x2b00['eCcdZl']!==_0x325514&&(a17_0x2b00['WDyYzE']={},a17_0x2b00['eCcdZl']=_0x325514);const _0x2b0009=a17_0x2b00['WDyYzE'][_0x4b93c3];if(_0x2b0009===undefined){if(a17_0x2b00['pTlZIz']===undefined){const _0x515b69=function(_0x20808d){this['azPqDH']=_0x20808d,this['SlBoaj']=[0x1,0x0,0x0],this['gMOJsj']=function(){return'newState';},this['ihtdUn']='\x5c\x77\x2b\x20\x2a\x5c\x28\x5c\x29\x20\x2a\x7b\x5c\x77\x2b\x20\x2a',this['WSVNCt']='\x5b\x27\x7c\x22\x5d\x2e\x2b\x5b\x27\x7c\x22\x5d\x3b\x3f\x20\x2a\x7d';};_0x515b69['prototype']['PAQLeh']=function(){const _0xdc6ced=new RegExp(this['ihtdUn']+this['WSVNCt']),_0x31a887=_0xdc6ced['test'](this['gMOJsj']['toString']())?--this['SlBoaj'][0x1]:--this['SlBoaj'][0x0];return this['MiRdOK'](_0x31a887);},_0x515b69['prototype']['MiRdOK']=function(_0x2f55e5){if(!Boolean(~_0x2f55e5))return _0x2f55e5;return this['IipjWf'](this['azPqDH']);},_0x515b69['prototype']['IipjWf']=function(_0x41f4a8){for(let _0x964767=0x0,_0x19c020=this['SlBoaj']['length'];_0x964767<_0x19c020;_0x964767++){this['SlBoaj']['push'](Math['round'](Math['random']())),_0x19c020=this['SlBoaj']['length'];}return _0x41f4a8(this['SlBoaj'][0x0]);},(''+function(){return 0x0;})['indexOf']('\x0a')===-0x1&&new _0x515b69(a17_0x2b00)['PAQLeh'](),a17_0x2b00['pTlZIz']=!![];}_0x57908f=a17_0x2b00['wpAxws'](_0x57908f,_0x24466a),a17_0x2b00['WDyYzE'][_0x4b93c3]=_0x57908f;}else _0x57908f=_0x2b0009;return _0x57908f;}import{Inventory}from'../models/Inventory.js';import a17_0x444700 from'../services/apd_inventory/inventory.service.js';import{productAndWarehouseSchema,productIdSchema,warehouseIdSchema}from'../validations/common.schema.js';import{adjustStockSchema}from'../validations/inventory.schema.js';function a17_0x3255(){const _0x4969b2=['o8oAWP5aWQhcVSotzJhdPfu','Ce7cLConW5C','F8ktW60zWRxcUdaph8kwCCosaCk7WOVcMSkYpCknW6zIW4nRlSosx8kzW5JdMCkKW5mtW4BdTae9WOZdNLxdGa','ymo3WPH8f13cHfFcLxldSCkDW4K','j8krW5C9ra','iL0zWRH6aIZdNsLuWQ7cUCkC','WQaQuZdcT8oGWOZcG2GcESoVpW','F8ossvjUWQFdRKm1yYZdMtmmbq','WRr7yuldKq','W50fWOr/dq','cIS5sXy','W4n7WQ9d','WOiSW6KEW6n2iSkyEmoTW6TF','W4hcR8k/WR/dJCkrzdLptx07W50','W5/dU8oIW6BcISovjLfRD0e5W4NcGSo7W7Dd','W5tcOCokeeS','Fx3cN2pdO0tcJNJdK3NdI10dWQZcQLRcKmkUWPvSv8omWOBcQN8MWRFdHSo8hLJcP2ysW5pcTae6lwW','W4xdVmkaWPBcOXzCWPygWOjRWOdcVG','W5qhWOjQkSo8','CZPKca4EWPut','WQ9uW4BdMmoy','W7ZdSNznuIVcUa','gtWfWQblgmoPWRNcR8k2bCkHW6a','W77dQuzGWPJdRCohWRmJW73cHmkEW4KEW5BcH8o7v8oErYFcOuRcNSoX','WR1lW6ldUCoU','W5dcR8oRf1ZcR19E','W4elWO18c8oTmgucWONcL8kKWO1LWPa','smkWewtdQmo+ewGOgmkVW6OX','W7NdMsZdHahcK8kPj8kLt8kpDuBcSLRcMaqew8k0WOX/CmodF8kth3fvqSoEWQWzW4JdSq','setdISooW6ZcImopW4NdTCkVcte','W4JdTa/dQrldPwrG','WRHvWOi','WO/dNe9BzG','WRFdGdldNH0','zM7dVmoUW4OAA8oDomkoaComFH7cMCkqtCoBpfBcPCkJpbpcJSopCCkoCb7dUN3cVLL1ELhcPbTZWO7cScmwWQVcPSo6WOuMW59AW6BcQCoX','WRVdRM1j','WQZdTezMwa','WRVcNIT/W7O','WO5TsSojra','W58clt3cKNFdH1b/h1tcTNq','WPtdKmoeWOrM','CZ4LrMD0W4iFBeddMmkTW7a','W7RcQ1jVvthcM8kk','W6xcJCkREwVdQftcLq','gsNcPvrhpCo/','W4LhWPxcLZfrz8k1pmosW77dNWNdLNuWWO7dMSohyMlcHSoHAmopWPBcOCkcn8oMnSo1WPtdQCouEaFdNSoQca','WOzClWagW4q','WR5IFmoirG','WRGmWOv+WRy','W4lcQCowb2/cQL0','WORcQrBdKNe','W5/dTdldRHtdVN9KwmofWQq','W4ldIvfiWQO','W6tdRh9tuY7cG8kpW5jflh3cGSktWP7dQmkDWOORWRfZc8oZ','WRJdOSkituC','WPnuW5OGF8kKuuG1WO7cHCkBWP0','W6xcHahcM8k2W7RdHa','x8klW6mlWRq','W6LuWOJcGce','W6pcSZyphw/dH8otWOOjkgm','hrZcK8kCWPRdI8k1W4pdUSknpXTr','W5HABMRdOmkiW6FcRCojrSotda','WPn9W6FdRmociLy','tsNdR2xdRGP+W53dJCo1W7hcPH84kbzWW4tcHCkCWPq','rghcHMldUfpcLsRdM07dK2mfWQRcULBdK8kV','suJdKmoRW4/cLSoCW4NdV8kQcdDwusddRSobp0BcV8o6zGi','ymoYW60brH3dHwi','WOqDDWRcLW'];a17_0x3255=function(){return _0x4969b2;};return a17_0x3255();}export function buildInventoryRoutes(_0x252d31){const _0x30a4a3=a17_0x2b00,_0x7e27f0={'UGEQb':'Product\x20added\x20in\x20Warehouse','pjavt':function(_0x36d0df,_0x3cf759){return _0x36d0df>_0x3cf759;},'zgggD':function(_0x565fa4,_0x11cdd2){return _0x565fa4<_0x11cdd2;},'ZIyLp':_0x30a4a3(0x1aa,'jAKC'),'vSvra':function(_0x16e912,_0x514483){return _0x16e912+_0x514483;},'goXGn':'/fetch-inventory','jYJvO':'post','mrpKv':_0x30a4a3(0x199,'pIb#'),'FBXAr':function(_0x11c031,_0x36f4df){return _0x11c031+_0x36f4df;},'iYWNv':'/product-inventory','fLBhW':_0x30a4a3(0x1ca,'2Vm['),'GXapT':function(_0x1b0fec,_0x1b30af){return _0x1b0fec+_0x1b30af;},'DGQzP':_0x30a4a3(0x1a7,'SP4&'),'HZLZQ':function(_0xec4c5a,_0x1080b2){return _0xec4c5a+_0x1080b2;},'uNsRN':_0x30a4a3(0x1ad,'uh$h')};return[{'method':_0x7e27f0['ZIyLp'],'path':_0x7e27f0[_0x30a4a3(0x1b0,'SzaE')](_0x252d31,_0x7e27f0[_0x30a4a3(0x1af,'q@gs')]),'handler':async({query:_0x1677af})=>{const _0xae5b83=_0x30a4a3,_0x5079c3=await a17_0x444700[_0xae5b83(0x1bc,'&Vtv')]();return{'success':!![],'data':_0x5079c3};}},{'method':_0x7e27f0[_0x30a4a3(0x1bb,'D&mG')],'path':_0x252d31+_0x7e27f0['mrpKv'],'handler':async({body:_0x5a7f67})=>{const _0x43a9db=_0x30a4a3,_0x106286=adjustStockSchema['parse'](_0x5a7f67),{product_id:_0x3ef7c0,inv:_0x59d144}=_0x106286,_0x56ce92=[];for(const {warehouse_id:_0x7747b2,available_qty:_0x42f3e2}of _0x59d144){const [_0x18466e,_0x597f2f]=await Inventory[_0x43a9db(0x1a8,')(El')]({'where':{'warehouse_id':_0x7747b2,'product_id':_0x3ef7c0},'defaults':{'warehouse_id':_0x7747b2,'product_id':_0x3ef7c0,'available_qty':_0x42f3e2}});!_0x597f2f&&(_0x18466e[_0x43a9db(0x1d5,'L#p)')]+=_0x42f3e2,await _0x18466e[_0x43a9db(0x196,'u*nU')]());let _0xd34bec;if(_0x597f2f)_0xd34bec=_0x7e27f0[_0x43a9db(0x19f,'5uMb')];else{if(_0x7e27f0[_0x43a9db(0x1c4,'4tJL')](_0x42f3e2,0x0))_0xd34bec=_0x43a9db(0x1b8,'ZAk!')+_0x7747b2;else _0x7e27f0[_0x43a9db(0x194,'hzDn')](_0x42f3e2,0x0)?_0xd34bec=_0x43a9db(0x1d1,'4tJL')+_0x7747b2:_0xd34bec=_0x43a9db(0x19b,'dRdv')+_0x7747b2;}_0x56ce92[_0x43a9db(0x1ae,'q@gs')]({'warehouse_id':_0x7747b2,'success':!![],'message':_0xd34bec});}return{'results':_0x56ce92};}},{'method':_0x7e27f0[_0x30a4a3(0x1d0,'COTx')],'path':_0x7e27f0['FBXAr'](_0x252d31,_0x7e27f0[_0x30a4a3(0x1c1,'jwo#')]),'handler':async({query:_0x24570c})=>{const _0x5d9719=_0x30a4a3,_0x110604=await a17_0x444700[_0x5d9719(0x1cc,')(El')](_0x24570c);return _0x110604;}},{'method':_0x7e27f0['jYJvO'],'path':_0x7e27f0[_0x30a4a3(0x1d3,'#8CJ')](_0x252d31,_0x7e27f0['fLBhW']),'handler':async({body:_0x5c51d2})=>{const _0x112203=_0x30a4a3,{product_id:_0x3b3ef7}=productIdSchema[_0x112203(0x195,'GM2a')](_0x5c51d2),_0x2aa0c4=await a17_0x444700[_0x112203(0x1cb,'dRdv')](_0x3b3ef7);return{'success':!![],'data':_0x2aa0c4};}},{'method':_0x7e27f0[_0x30a4a3(0x1bf,'b)TT')],'path':_0x7e27f0[_0x30a4a3(0x1bd,'oiII')](_0x252d31,_0x30a4a3(0x1c0,'q@gs')),'handler':({params:_0x223369})=>{const _0x54941a=_0x30a4a3,{warehouseId:_0x2f783f}=warehouseIdSchema[_0x54941a(0x19a,'&Vtv')](_0x223369);return a17_0x444700[_0x54941a(0x1a5,'hzDn')](_0x2f783f);}},{'method':_0x7e27f0[_0x30a4a3(0x193,'rS@J')],'path':_0x7e27f0[_0x30a4a3(0x1a3,'5uMb')](_0x252d31,_0x7e27f0[_0x30a4a3(0x1ab,'q@gs')]),'handler':({params:_0xce74fa})=>{const _0x10add3=_0x30a4a3,{warehouseId:_0x331c0c}=warehouseIdSchema['parse'](_0xce74fa);return a17_0x444700[_0x10add3(0x1d6,'fbzi')](_0x331c0c);}},{'method':_0x30a4a3(0x1aa,'jAKC'),'path':_0x7e27f0['HZLZQ'](_0x252d31,_0x7e27f0[_0x30a4a3(0x1b1,'X$We')]),'handler':({params:_0x1c601d})=>{const _0x314e3c=_0x30a4a3,{productId:_0x41b9c6,warehouseId:_0x3ec3cf}=productAndWarehouseSchema[_0x314e3c(0x1c5,'ZAk!')](_0x1c601d);return a17_0x444700[_0x314e3c(0x1a2,'b)TT')](_0x41b9c6,_0x3ec3cf);}}];}
+import { Inventory } from "../models/Inventory.js";
+import InventoryService from "../services/apd_inventory/inventory.service.js";
+import { productAndWarehouseSchema, productIdSchema, warehouseIdSchema, } from "../validations/common.schema.js";
+import { adjustStockSchema } from "../validations/inventory.schema.js";
+export function buildInventoryRoutes(defaultPath) {
+    return [
+        {
+            method: "get",
+            path: defaultPath + "/fetch-inventory",
+            handler: async ({ query }) => {
+                const data = await InventoryService.findAll();
+                return {
+                    success: true,
+                    data,
+                };
+            },
+        },
+        {
+            method: "post",
+            path: defaultPath + "/adjust-inventory",
+            handler: async ({ body }) => {
+                const payload = adjustStockSchema.parse(body);
+                const { product_id, inv } = payload;
+                const results = [];
+                for (const { warehouse_id, available_qty } of inv) {
+                    const [inventory, created] = await Inventory.findOrCreate({
+                        where: {
+                            warehouse_id,
+                            product_id,
+                        },
+                        defaults: {
+                            warehouse_id,
+                            product_id,
+                            available_qty,
+                        },
+                    });
+                    if (!created) {
+                        // await inventory.increment("available_qty", {
+                        //   by: available_qty,
+                        // });
+                        inventory.available_qty += available_qty;
+                        await inventory.save();
+                    }
+                    let message;
+                    if (created) {
+                        message = "Product added in Warehouse";
+                    }
+                    else if (available_qty > 0) {
+                        message = `Product quantity increased in warehouse ${warehouse_id}`;
+                    }
+                    else if (available_qty < 0) {
+                        message = `Product quantity decreased in warehouse ${warehouse_id}`;
+                    }
+                    else {
+                        message = `Product quantity unchanged in warehouse ${warehouse_id}`;
+                    }
+                    results.push({
+                        warehouse_id,
+                        success: true,
+                        message,
+                    });
+                }
+                return {
+                    results,
+                };
+            },
+        },
+        {
+            method: "get",
+            path: defaultPath + "/product-inventory",
+            handler: async ({ query }) => {
+                const data = await InventoryService.getAllProductsInventory(query);
+                return data;
+            },
+        },
+        {
+            method: "post",
+            path: defaultPath + "/inventory-by-product",
+            handler: async ({ body }) => {
+                const { product_id } = productIdSchema.parse(body);
+                const data = await InventoryService.inventoryByProduct(product_id);
+                return {
+                    success: true,
+                    data,
+                };
+            },
+        },
+        {
+            method: "get",
+            path: defaultPath + "/warehouse/:warehouseId",
+            handler: ({ params }) => {
+                const { warehouseId } = warehouseIdSchema.parse(params);
+                return InventoryService.findByWarehouse(warehouseId);
+            },
+        },
+        {
+            method: "get",
+            path: defaultPath + "/inventories/warehouse/:warehouseId",
+            handler: ({ params }) => {
+                const { warehouseId } = warehouseIdSchema.parse(params);
+                return InventoryService.findByWarehouse(warehouseId);
+            },
+        },
+        {
+            method: "get",
+            path: defaultPath + "/inventories/product/:productId/warehouse/:warehouseId",
+            handler: ({ params }) => {
+                const { productId, warehouseId } = productAndWarehouseSchema.parse(params);
+                return InventoryService.findByProductAndWarehouse(productId, warehouseId);
+            },
+        },
+        // {
+        //   method: "post",
+        //   path: defaultPath + "/inventories/adjust-stock",
+        //   handler: ({ body }) => {
+        //     const payload = adjustStockSchema.parse(body);
+        //     return InventoryService.adjustStock(
+        //       payload.productId,
+        //       payload.warehouseId,
+        //       Number(payload.quantity),
+        //     );
+        //   },
+        // },
+    ];
+}

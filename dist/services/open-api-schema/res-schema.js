@@ -1,1 +1,747 @@
-const a32_0x26b5fe=a32_0x6dd8;(function(_0x5d20a9,_0x475154){const _0x5111f4=a32_0x6dd8,_0x3f2f74=_0x5d20a9();while(!![]){try{const _0x2d8fd4=parseInt(_0x5111f4(0x16e,'MdBB'))/0x1+-parseInt(_0x5111f4(0x18c,'B8JC'))/0x2*(parseInt(_0x5111f4(0x176,'Z)7o'))/0x3)+parseInt(_0x5111f4(0x17f,'#@eY'))/0x4*(parseInt(_0x5111f4(0x121,'&FxC'))/0x5)+parseInt(_0x5111f4(0x11f,'3Oa7'))/0x6*(-parseInt(_0x5111f4(0x183,'sEY%'))/0x7)+parseInt(_0x5111f4(0x140,'nTCu'))/0x8*(parseInt(_0x5111f4(0x153,'MdBB'))/0x9)+-parseInt(_0x5111f4(0x12b,'7$Tu'))/0xa*(parseInt(_0x5111f4(0x18d,'3Oa7'))/0xb)+parseInt(_0x5111f4(0x15c,'[^@x'))/0xc*(-parseInt(_0x5111f4(0x159,'sEY%'))/0xd);if(_0x2d8fd4===_0x475154)break;else _0x3f2f74['push'](_0x3f2f74['shift']());}catch(_0x18f2f6){_0x3f2f74['push'](_0x3f2f74['shift']());}}}(a32_0x2e52,0xa8c18));function a32_0x6dd8(_0x442083,_0x2ff91f){_0x442083=_0x442083-0x11f;const _0x7734fe=a32_0x2e52();let _0x4425b4=_0x7734fe[_0x442083];if(a32_0x6dd8['nHhHhu']===undefined){var _0x1ac7be=function(_0x5f55f7){const _0x274962='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x587b95='',_0x3fd98d='',_0x4e1439=_0x587b95+_0x1ac7be,_0x1d69d1=(''+function(){return 0x0;})['indexOf']('\x0a')!==-0x1;for(let _0x5cd6a4=0x0,_0x57ce36,_0x1d2eec,_0x25e470=0x0;_0x1d2eec=_0x5f55f7['charAt'](_0x25e470++);~_0x1d2eec&&(_0x57ce36=_0x5cd6a4%0x4?_0x57ce36*0x40+_0x1d2eec:_0x1d2eec,_0x5cd6a4++%0x4)?_0x587b95+=_0x1d69d1||_0x4e1439['charCodeAt'](_0x25e470+0xa)-0xa!==0x0?String['fromCharCode'](0xff&_0x57ce36>>(-0x2*_0x5cd6a4&0x6)):_0x5cd6a4:0x0){_0x1d2eec=_0x274962['indexOf'](_0x1d2eec);}for(let _0x4fcafb=0x0,_0xa6c922=_0x587b95['length'];_0x4fcafb<_0xa6c922;_0x4fcafb++){_0x3fd98d+='%'+('00'+_0x587b95['charCodeAt'](_0x4fcafb)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x3fd98d);};const _0x87fd05=function(_0x2b1c99,_0x1019e0){let _0x3ad726=[],_0x452f1a=0x0,_0x41b58b,_0xc50ec3='';_0x2b1c99=_0x1ac7be(_0x2b1c99);let _0x46f22e;for(_0x46f22e=0x0;_0x46f22e<0x100;_0x46f22e++){_0x3ad726[_0x46f22e]=_0x46f22e;}for(_0x46f22e=0x0;_0x46f22e<0x100;_0x46f22e++){_0x452f1a=(_0x452f1a+_0x3ad726[_0x46f22e]+_0x1019e0['charCodeAt'](_0x46f22e%_0x1019e0['length']))%0x100,_0x41b58b=_0x3ad726[_0x46f22e],_0x3ad726[_0x46f22e]=_0x3ad726[_0x452f1a],_0x3ad726[_0x452f1a]=_0x41b58b;}_0x46f22e=0x0,_0x452f1a=0x0;for(let _0x14622d=0x0;_0x14622d<_0x2b1c99['length'];_0x14622d++){_0x46f22e=(_0x46f22e+0x1)%0x100,_0x452f1a=(_0x452f1a+_0x3ad726[_0x46f22e])%0x100,_0x41b58b=_0x3ad726[_0x46f22e],_0x3ad726[_0x46f22e]=_0x3ad726[_0x452f1a],_0x3ad726[_0x452f1a]=_0x41b58b,_0xc50ec3+=String['fromCharCode'](_0x2b1c99['charCodeAt'](_0x14622d)^_0x3ad726[(_0x3ad726[_0x46f22e]+_0x3ad726[_0x452f1a])%0x100]);}return _0xc50ec3;};a32_0x6dd8['XOjJWB']=_0x87fd05,a32_0x6dd8['fEjShK']={},a32_0x6dd8['nHhHhu']=!![];}const _0x2e5287=_0x7734fe[0x0];a32_0x6dd8['GiUyrf']!==_0x2e5287&&(a32_0x6dd8['fEjShK']={},a32_0x6dd8['GiUyrf']=_0x2e5287);const _0x6dd8ba=a32_0x6dd8['fEjShK'][_0x442083];if(_0x6dd8ba===undefined){if(a32_0x6dd8['acITpH']===undefined){const _0x45c42b=function(_0x2b6c16){this['tTXuFI']=_0x2b6c16,this['LuzfGD']=[0x1,0x0,0x0],this['kwFkJB']=function(){return'newState';},this['kMHfkb']='\x5c\x77\x2b\x20\x2a\x5c\x28\x5c\x29\x20\x2a\x7b\x5c\x77\x2b\x20\x2a',this['EbQOca']='\x5b\x27\x7c\x22\x5d\x2e\x2b\x5b\x27\x7c\x22\x5d\x3b\x3f\x20\x2a\x7d';};_0x45c42b['prototype']['owPlId']=function(){const _0x22cf32=new RegExp(this['kMHfkb']+this['EbQOca']),_0x5c228b=_0x22cf32['test'](this['kwFkJB']['toString']())?--this['LuzfGD'][0x1]:--this['LuzfGD'][0x0];return this['wdtpna'](_0x5c228b);},_0x45c42b['prototype']['wdtpna']=function(_0x480421){if(!Boolean(~_0x480421))return _0x480421;return this['xkfyNH'](this['tTXuFI']);},_0x45c42b['prototype']['xkfyNH']=function(_0x311154){for(let _0x3b149d=0x0,_0x57a28e=this['LuzfGD']['length'];_0x3b149d<_0x57a28e;_0x3b149d++){this['LuzfGD']['push'](Math['round'](Math['random']())),_0x57a28e=this['LuzfGD']['length'];}return _0x311154(this['LuzfGD'][0x0]);},(''+function(){return 0x0;})['indexOf']('\x0a')===-0x1&&new _0x45c42b(a32_0x6dd8)['owPlId'](),a32_0x6dd8['acITpH']=!![];}_0x4425b4=a32_0x6dd8['XOjJWB'](_0x4425b4,_0x2ff91f),a32_0x6dd8['fEjShK'][_0x442083]=_0x4425b4;}else _0x4425b4=_0x6dd8ba;return _0x4425b4;}const a32_0x1ac7be=(function(){let _0x2d3de0=!![];return function(_0x1d66df,_0x30a18b){const _0x5eab0a=_0x2d3de0?function(){if(_0x30a18b){const _0x5874f3=_0x30a18b['apply'](_0x1d66df,arguments);return _0x30a18b=null,_0x5874f3;}}:function(){};return _0x2d3de0=![],_0x5eab0a;};}()),a32_0x4425b4=a32_0x1ac7be(this,function(){const _0x27fc8f=a32_0x6dd8,_0x8e18d7={'AVSQe':function(_0x5dc34f,_0x36ccac){return _0x5dc34f!==_0x36ccac;},'VpTvF':_0x27fc8f(0x12d,'j2oE')};if(_0x8e18d7[_0x27fc8f(0x12e,'504!')](a32_0x4425b4['bind']()[_0x27fc8f(0x14a,'#eDr')]()[_0x27fc8f(0x123,'pk9l')]('\x0a'),-0x1))return;return a32_0x4425b4[_0x27fc8f(0x132,')AgY')]()[_0x27fc8f(0x17e,'FK^t')](_0x8e18d7[_0x27fc8f(0x13d,'UliV')])[_0x27fc8f(0x14b,'Z)7o')]()[_0x27fc8f(0x13f,'#eDr')](a32_0x4425b4)[_0x27fc8f(0x188,'pk9l')]('(((.+)+)+)+$');});a32_0x4425b4();function a32_0x2e52(){const _0x2acb4a=['cc/cKJpcLSoQW6e','W6nwW7rPwMfgW4BcJq','bZXZWRrrW4OQW4q','DSo1WO3cTCoMW5JdIq','WPhcKCouDray','W7xcTKuRW6W2p0mgvSoXibNdUK7dK8oDWPbDWQVdImkT','cJmpW7e2WOnpW4HPrMBdL8ko','W5tcPCkjWQOfxSoG','gSkMFCkoWPxdOctcVq','W4bEemo/WRP9','WQurovrlW4ZcKG','EWzggCozWQ3cP8o7W7HyW7qz','ySkoWRZcKsVcGmoyWOJdVW','WOZdRCoOWOG0jG','pCkKsg3dSmkUW6biwCkuW58+EmkIW6O7W7q','zmocWQLbmSodd8oQ','v3eNjSkgBG','qCoXuCkkWQxdSa','hK4kAuZcJ8kMWQ7dGCkBsSom','a8oqW7RdNSk+eq09jq','W7tcMYSGj21EW4iaW6W+WPi','y28WW6hdLq','q8onWPpcQ8oJW6VcS8k/','ESkeWRNcMc3cHW','qx3cT8o+hmoxka','WRldRmoQWOblfmkbWRi','uu0rW5NdNSkL','w2FcSCoYfCov','vmooW58Im8ksc1jW','W4FcSKCWW60N','bK7dJfXeWRS','WRxdT8olWP1xgG','gSkGuNZcR8k7W6ufAW','imkjWOJcRSopmCkqW4C','j0ODra','ifeftCkhW7RcKW','W5hdImkaW53cNq','gLJdLfbjWQG','WQ3cPG3dJmkMsSklWQldHe3dPq','i8klW7JcNCo7mSkhW7RdHq','qHfgor7dMSko','fmofW7ZdKSo9aG','W4jjc8o6WQzYWOZcV34z','WP3dTrBcUMWzW4a','q8oBW5KUCmkb','gxbCgCoqWQ/dKCke','rxCNlSkr','WO3dVmoUWOaZlq','nmoDt8o8W49r','WRRcPJddI8kGuCkqWQy','W4zun8oQWQf4WPBcHW','DCooWRZcRSoL','s8o2eYZcSSo7W40HACkwW6Cv','s8otWPFcVmoRW7JcPa','u3hdLgddNmk/WQxdUmkfBHb4W7neWQCga3ldKCoj','W49uWPRdQmopWPi','W5jvWOxdO8oeWOC','rLGxW5xcNCk2WRpdUg0','W47cQCkUW5DPDqlcL8odWPSBW44','W57cUCkyWQ4wxSo2W6uVua','WRSbWRrgvLzF','bmkJwW3cOCo4bG','raRcIGmzW6JdICkbg8k7WPOG','W4fpfSo3WR12','WOmJW5bYWPhdSXG2dW','feRdJKDfWQRdTmkZ','W53cQee8W6qLka','rWpcIqqtW67dL8kzamkWWRyD','WO3cH8omEr0l','W55HWOTX','W5NcQSkjWQPpt8o7W5CO','WR8ll1HDW6q','FCosWRRcQSo7mmku','yGmSxhFcUq','W7ddMCkMW47cSWBcMqxcNdldUmkn','WQ7cOmoTWRVcUSoLWRe','zrG1w3xcRSk1','vMaHlSkbzq','r8o9t8kkWQhdOsa','W5rrm1L5Ba','jSkaW79amSoHfCohWQ4','pmkhW4GtW4ldTSo2tXNcRa','txfeWQLPW5C','WRBdT8oZWPuZidBdOCo7WOaWW4qtW7XgWRz6dwJcML/dKYipvJhdTG','cmoQs0tcGNzNvCkM','W4RcRSkVW5rQDrVcImoVWPCvW6K','twSHkSkpBmoc','j8owW6hdI2pdG8kpW4NcQLlcH0j6W5nmWRldSZlcHwq','W4LqlfjYEq','wghcQSo4eSoCptJdP2fBW4m','WOVcI8osErKAWQ0','W4bMWOH5WPddMWir','W5VcTfe8W7eFlL5wvq','WOacvSkRWQf8WPhcTgqz','W7nXWOLPWPFdMrPccmkEWQ4PWR/cNNxdJt0','vCoOlZe','W7/cNgbHytqAWOvoWQTHW4vuW5OveCkYWOxcSmkrEh3cIMi6W5aLWPiZW5PBW5jVfZ3cJLvqcZmfW5zZW6TcpGtdVgrnDW','dSkZsx3dT8kSW7G3z8kr','z8oqWO5dW5FdVSoT','WOVcKCodCq0','vSkZcxpcGNr0','sCkDWPdcUJrf','sSo3ecRcTCo9W6OPt8ksW58u','D8ktWQdcLcdcLSokWPFdHq7cTW','ymkfxt7cNs3cNq','k8kTW4/dO8k2WO/dNsDGW5P5W7u','WOD9WQLmWONdJqW','omoshrhcKrRcHd8o','W5voWPZdPmogWPddJq','CCoEWRTBnmodgCoMWOOcqa','W55HWOP/WOddIG','WR8ApenqW6S','hSk5xqhcQmo6','s1CxW5xdL8kNWQG'];a32_0x2e52=function(){return _0x2acb4a;};return a32_0x2e52();}import{objectSchema}from'../../utils/open-api.js';const resSchemas={'Warehouse':{'type':a32_0x26b5fe(0x15d,'Ye2&'),'properties':{'id':{'type':a32_0x26b5fe(0x144,'0E3&')},'name':{'type':a32_0x26b5fe(0x136,'pW&M')},'created_at':{'type':a32_0x26b5fe(0x189,'HQv#'),'format':a32_0x26b5fe(0x139,'#@eY')},'updated_at':{'type':a32_0x26b5fe(0x149,'36k2'),'format':a32_0x26b5fe(0x15f,'1TGf')}}},'WarehouseCreateRequest':objectSchema({'name':{'type':a32_0x26b5fe(0x129,'WHQQ'),'example':a32_0x26b5fe(0x177,'sEY%')}},['name'],{'name':a32_0x26b5fe(0x127,'#@eY')}),'WarehouseUpdateRequest':objectSchema({'name':{'type':a32_0x26b5fe(0x137,'[^@x'),'example':'Central\x20Warehouse'}},[],{'name':a32_0x26b5fe(0x127,'#@eY')}),'Inventory':{'type':a32_0x26b5fe(0x12a,'&FxC'),'properties':{'id':{'type':a32_0x26b5fe(0x18a,'504!')},'product_id':{'type':a32_0x26b5fe(0x164,'rtD@')},'warehouse_id':{'type':'integer'},'available':{'type':'integer'},'reserved':{'type':a32_0x26b5fe(0x141,'7$Tu')},'created_at':{'type':a32_0x26b5fe(0x158,'Z)7o'),'format':a32_0x26b5fe(0x152,'504!')},'updated_at':{'type':a32_0x26b5fe(0x18f,'Ye2&'),'format':a32_0x26b5fe(0x139,'#@eY')}}},'InventoryCreateRequest':objectSchema({'product_id':{'type':a32_0x26b5fe(0x167,'&FxC'),'minimum':0x1,'example':0x65},'warehouse_id':{'type':a32_0x26b5fe(0x155,'B8JC'),'minimum':0x1,'example':0x1},'available':{'type':'integer','example':0xfa},'reserved':{'type':a32_0x26b5fe(0x165,'*9Fb'),'example':0xa}},[a32_0x26b5fe(0x143,'Z)7o'),'warehouse_id'],{'product_id':0x65,'warehouse_id':0x1,'available':0xfa,'reserved':0xa}),'InventoryUpdateRequest':objectSchema({'product_id':{'type':a32_0x26b5fe(0x173,'Ye2&'),'minimum':0x1,'example':0x65},'warehouse_id':{'type':a32_0x26b5fe(0x18e,'c2qZ'),'minimum':0x1,'example':0x1},'available':{'type':a32_0x26b5fe(0x131,'LORi'),'example':0xf0},'reserved':{'type':a32_0x26b5fe(0x17d,'aQwC'),'example':0xc}},[],{'available':0xf0,'reserved':0xc}),'Orders':{'type':a32_0x26b5fe(0x13e,'[^@x'),'properties':{'customer_id':{'type':'integer'},'order_type':{'type':a32_0x26b5fe(0x16b,'3Oa7'),'example':'sales'},'products':{'type':a32_0x26b5fe(0x147,'WHQQ'),'items':{'type':a32_0x26b5fe(0x130,'Vfo@'),'properties':{'product_id':{'type':a32_0x26b5fe(0x185,'2)!N')},'quantity':{'type':'integer'},'quantity_allocation':{'type':a32_0x26b5fe(0x138,')AgY'),'example':'1:5'}}}}},'required':['customer_id',a32_0x26b5fe(0x175,'pW&M'),a32_0x26b5fe(0x174,'sEY%')]},'PurchaseOrderCreateItemRequest':objectSchema({'product_id':{'type':a32_0x26b5fe(0x17b,'KU0t'),'minimum':0x1,'example':0x7d5},'quantity':{'type':a32_0x26b5fe(0x18b,'PoSO'),'example':0x32},'pricing_tier':{'type':a32_0x26b5fe(0x150,'2)!N'),'enum':['retail',a32_0x26b5fe(0x125,'Vfo@'),a32_0x26b5fe(0x186,'TrUd')],'example':a32_0x26b5fe(0x122,'Z)7o')},'price':{'type':a32_0x26b5fe(0x187,'sEY%'),'example':0x0},'warehouse_id':{'type':a32_0x26b5fe(0x13c,'4#ZU'),'minimum':0x1,'example':0x1}},[a32_0x26b5fe(0x17a,'#@eY'),a32_0x26b5fe(0x128,'TrUd'),a32_0x26b5fe(0x172,'LORi'),'price',a32_0x26b5fe(0x163,'UliV')],{'product_id':0x7d5,'quantity':0x32,'pricing_tier':a32_0x26b5fe(0x148,'MdBB'),'price':0x0,'warehouse_id':0x1}),'PurchaseOrderCreateRequest':objectSchema({'order_number':{'type':a32_0x26b5fe(0x133,'504!'),'example':a32_0x26b5fe(0x146,'4#ZU')},'business_id':{'type':a32_0x26b5fe(0x16f,'WHQQ'),'minimum':0x1,'example':0xc},'status':{'type':a32_0x26b5fe(0x126,'MdBB'),'enum':['0','1','2','3','4','5','6','7'],'example':'1'},'shipping_charges':{'type':a32_0x26b5fe(0x151,'2)!N'),'example':0x19},'notes':{'type':[a32_0x26b5fe(0x129,'WHQQ'),a32_0x26b5fe(0x15e,'sEY%')],'example':a32_0x26b5fe(0x16c,'MdBB')},'created_by':{'type':a32_0x26b5fe(0x181,'zB]^'),'minimum':0x1,'example':0x3},'payment_status':{'type':a32_0x26b5fe(0x158,'Z)7o'),'enum':['0','1','2'],'example':'0'},'paid_at':{'type':['string',a32_0x26b5fe(0x13b,'4#ZU')],'format':a32_0x26b5fe(0x135,'!#Hg'),'example':null},'items':{'type':a32_0x26b5fe(0x14c,'nTCu'),'minItems':0x1,'items':{'$ref':a32_0x26b5fe(0x179,'j2oE')}}},[a32_0x26b5fe(0x180,'Vfo@'),a32_0x26b5fe(0x154,'1TGf'),a32_0x26b5fe(0x17c,'Ye2&')],{'business_id':0xc,'created_by':0x3,'items':[{'product_id':0x7d5,'quantity':0x32,'pricing_tier':a32_0x26b5fe(0x166,'WHQQ'),'price':0x0,'warehouse_id':0x1}]}),'PurchaseOrderUpdateRequest':objectSchema({'order_number':{'type':'string','example':'PO-10001'},'business_id':{'type':a32_0x26b5fe(0x156,'HQv#'),'minimum':0x1,'example':0xc},'status':{'type':a32_0x26b5fe(0x160,'pk9l'),'enum':['0','1','2','3','4','5','6','7'],'example':a32_0x26b5fe(0x15a,'[^@x')},'shipping_charges':{'type':a32_0x26b5fe(0x168,'88d*'),'example':0x19},'notes':{'type':[a32_0x26b5fe(0x171,'88d*'),'null'],'example':a32_0x26b5fe(0x190,'pW&M')},'created_by':{'type':a32_0x26b5fe(0x14e,'4ks8'),'minimum':0x1,'example':0x3},'payment_status':{'type':'string','enum':['0','1','2'],'example':'2'},'paid_at':{'type':[a32_0x26b5fe(0x134,'LORi'),a32_0x26b5fe(0x178,'6BJc')],'format':'date-time','example':a32_0x26b5fe(0x14f,'PoSO')}},[],{'status':a32_0x26b5fe(0x12f,'4ks8'),'payment_status':'2','paid_at':a32_0x26b5fe(0x170,'Vfo@')}),'OrderItems':{'type':'object','properties':{'id':{'type':a32_0x26b5fe(0x161,'nTCu')},'purchase_order_id':{'type':a32_0x26b5fe(0x15b,'pW&M')},'product_id':{'type':a32_0x26b5fe(0x181,'zB]^')},'quantity':{'type':a32_0x26b5fe(0x120,'1TGf')},'pricing_tier':{'type':a32_0x26b5fe(0x142,'[(zM')},'price':{'type':a32_0x26b5fe(0x162,'*9Fb')},'warehouse_id':{'type':'integer'},'created_at':{'type':a32_0x26b5fe(0x145,'!#Hg'),'format':a32_0x26b5fe(0x12c,'[(zM')},'updated_at':{'type':'string','format':'date-time'}}}};export default resSchemas;
+import { objectSchema } from "../../utils/open-api.js";
+const resSchemas = {
+    Warehouse: {
+        type: "object",
+        properties: {
+            id: { type: "integer" },
+            name: { type: "string" },
+            isDeletable: {
+                type: "boolean",
+                description: "Returned by the list endpoint. False if the warehouse is linked to any inventory or order item.",
+            },
+            created_at: { type: "string", format: "date-time" },
+            updated_at: { type: "string", format: "date-time" },
+        },
+    },
+    WarehouseCreateRequest: objectSchema({
+        name: {
+            type: "string",
+            example: "Central Warehouse",
+        },
+    }, ["name"], {
+        name: "Central Warehouse",
+    }),
+    WarehouseUpdateRequest: objectSchema({
+        name: {
+            type: "string",
+            example: "Central Warehouse",
+        },
+    }, [], {
+        name: "Central Warehouse",
+    }),
+    Inventory: {
+        type: "object",
+        properties: {
+            id: { type: "integer" },
+            product_id: { type: "integer" },
+            warehouse_id: { type: "integer" },
+            available: { type: "integer" },
+            reserved: { type: "integer" },
+            created_at: { type: "string", format: "date-time" },
+            updated_at: { type: "string", format: "date-time" },
+        },
+    },
+    InventoryCreateRequest: objectSchema({
+        product_id: {
+            type: "integer",
+            minimum: 1,
+            example: 101,
+        },
+        warehouse_id: {
+            type: "integer",
+            minimum: 1,
+            example: 1,
+        },
+        available: {
+            type: "integer",
+            example: 250,
+        },
+        reserved: {
+            type: "integer",
+            example: 10,
+        },
+    }, ["product_id", "warehouse_id"], {
+        product_id: 101,
+        warehouse_id: 1,
+        available: 250,
+        reserved: 10,
+    }),
+    InventoryUpdateRequest: objectSchema({
+        product_id: {
+            type: "integer",
+            minimum: 1,
+            example: 101,
+        },
+        warehouse_id: {
+            type: "integer",
+            minimum: 1,
+            example: 1,
+        },
+        available: {
+            type: "integer",
+            example: 240,
+        },
+        reserved: {
+            type: "integer",
+            example: 12,
+        },
+    }, [], {
+        available: 240,
+        reserved: 12,
+    }),
+    Orders: {
+        type: "object",
+        properties: {
+            customer_id: {
+                type: "integer",
+            },
+            order_type: {
+                type: "string",
+                example: "sales",
+            },
+            products: {
+                type: "array",
+                items: {
+                    type: "object",
+                    properties: {
+                        product_id: {
+                            type: "integer",
+                        },
+                        quantity: {
+                            type: "integer",
+                        },
+                        quantity_allocation: {
+                            type: "string",
+                            example: "1:5",
+                        },
+                    },
+                },
+            },
+        },
+        required: ["customer_id", "order_type", "products"],
+    },
+    PurchaseOrderCreateItemRequest: objectSchema({
+        product_id: {
+            type: "integer",
+            minimum: 1,
+            example: 2005,
+        },
+        quantity: {
+            type: "integer",
+            example: 50,
+        },
+        pricing_tier: {
+            type: "string",
+            enum: ["retail", "wholesale", "distributor"],
+            example: "retail",
+        },
+        price: {
+            type: "number",
+            example: 0,
+        },
+        warehouse_id: {
+            type: "integer",
+            minimum: 1,
+            example: 1,
+        },
+    }, ["product_id", "quantity", "pricing_tier", "price", "warehouse_id"], {
+        product_id: 2005,
+        quantity: 50,
+        pricing_tier: "retail",
+        price: 0,
+        warehouse_id: 1,
+    }),
+    PurchaseOrderCreateRequest: objectSchema({
+        order_number: {
+            type: "string",
+            example: "PO-10001",
+        },
+        business_id: {
+            type: "integer",
+            minimum: 1,
+            example: 12,
+        },
+        status: {
+            type: "string",
+            enum: ["0", "1", "2", "3", "4", "5", "6", "7"],
+            example: "1",
+        },
+        shipping_charges: {
+            type: "number",
+            example: 25,
+        },
+        notes: {
+            type: ["string", "null"],
+            example: "Initial stock replenishment",
+        },
+        created_by: {
+            type: "integer",
+            minimum: 1,
+            example: 3,
+        },
+        payment_status: {
+            type: "string",
+            enum: ["0", "1", "2"],
+            example: "0",
+        },
+        paid_at: {
+            type: ["string", "null"],
+            format: "date-time",
+            example: null,
+        },
+        items: {
+            type: "array",
+            minItems: 1,
+            items: {
+                $ref: "#/components/schemas/PurchaseOrderCreateItemRequest",
+            },
+        },
+    }, ["business_id", "created_by", "items"], {
+        business_id: 12,
+        created_by: 3,
+        items: [
+            {
+                product_id: 2005,
+                quantity: 50,
+                pricing_tier: "retail",
+                price: 0,
+                warehouse_id: 1,
+            },
+        ],
+    }),
+    PurchaseOrderUpdateRequest: objectSchema({
+        order_number: {
+            type: "string",
+            example: "PO-10001",
+        },
+        business_id: {
+            type: "integer",
+            minimum: 1,
+            example: 12,
+        },
+        status: {
+            type: "string",
+            enum: ["0", "1", "2", "3", "4", "5", "6", "7"],
+            example: "approved",
+        },
+        shipping_charges: {
+            type: "number",
+            example: 25,
+        },
+        notes: {
+            type: ["string", "null"],
+            example: "Approved for receiving",
+        },
+        created_by: {
+            type: "integer",
+            minimum: 1,
+            example: 3,
+        },
+        payment_status: {
+            type: "string",
+            enum: ["0", "1", "2"],
+            example: "2",
+        },
+        paid_at: {
+            type: ["string", "null"],
+            format: "date-time",
+            example: "2026-06-05T10:30:00Z",
+        },
+    }, [], {
+        status: "approved",
+        payment_status: "2",
+        paid_at: "2026-06-05T10:30:00Z",
+    }),
+    OrderItems: {
+        type: "object",
+        properties: {
+            id: { type: "integer" },
+            purchase_order_id: { type: "integer" },
+            product_id: { type: "integer" },
+            quantity: { type: "integer" },
+            pricing_tier: { type: "string" },
+            price: { type: "number" },
+            warehouse_id: { type: "integer" },
+            created_at: { type: "string", format: "date-time" },
+            updated_at: { type: "string", format: "date-time" },
+        },
+    },
+    // PurchaseOrderItemCreateRequest: objectSchema(
+    //   {
+    //     purchase_order_id: {
+    //       type: "integer",
+    //       minimum: 1,
+    //       example: 1001,
+    //     },
+    //     product_id: {
+    //       type: "integer",
+    //       minimum: 1,
+    //       example: 2005,
+    //     },
+    //     quantity: {
+    //       type: "integer",
+    //       example: 50,
+    //     },
+    //     pricing_tier: {
+    //       type: "string",
+    //       enum: ["retail", "wholesale", "distributor"],
+    //       example: "wholesale",
+    //     },
+    //     price: {
+    //       type: "number",
+    //       example: 12.5,
+    //     },
+    //     warehouse_id: {
+    //       type: "integer",
+    //       minimum: 1,
+    //       example: 1,
+    //     },
+    //   },
+    //   [
+    //     "purchase_order_id",
+    //     "product_id",
+    //     "quantity",
+    //     "pricing_tier",
+    //     "price",
+    //     "warehouse_id",
+    //   ],
+    //   {
+    //     purchase_order_id: 1001,
+    //     product_id: 2005,
+    //     quantity: 50,
+    //     pricing_tier: "wholesale",
+    //     price: 12.5,
+    //     warehouse_id: 1,
+    //   },
+    // ),
+    // PurchaseOrderItemUpdateRequest: objectSchema(
+    //   {
+    //     purchase_order_id: {
+    //       type: "integer",
+    //       minimum: 1,
+    //       example: 1001,
+    //     },
+    //     product_id: {
+    //       type: "integer",
+    //       minimum: 1,
+    //       example: 2005,
+    //     },
+    //     quantity: {
+    //       type: "integer",
+    //       example: 48,
+    //     },
+    //     pricing_tier: {
+    //       type: "string",
+    //       enum: ["retail", "wholesale", "distributor"],
+    //       example: "wholesale",
+    //     },
+    //     price: {
+    //       type: "number",
+    //       example: 12.5,
+    //     },
+    //     warehouse_id: {
+    //       type: "integer",
+    //       minimum: 1,
+    //       example: 1,
+    //     },
+    //   },
+    //   [],
+    //   {
+    //     quantity: 48,
+    //     price: 12.5,
+    //   },
+    // ),
+    // SalesOrderCreateRequest: objectSchema(
+    //   {
+    //     order_number: {
+    //       type: "string",
+    //       example: "SO-20001",
+    //     },
+    //     business_id: {
+    //       type: "integer",
+    //       minimum: 1,
+    //       example: 12,
+    //     },
+    //     status: {
+    //       type: "string",
+    //       enum: [
+    //         "draft",
+    //         "pending",
+    //         "confirmed",
+    //         "processing",
+    //         "shipped",
+    //         "completed",
+    //         "cancelled",
+    //       ],
+    //       example: "draft",
+    //     },
+    //     invoice_date: {
+    //       type: "string",
+    //       format: "date",
+    //       example: "2026-06-05",
+    //     },
+    //     shipping_charges: {
+    //       type: "number",
+    //       example: 15,
+    //     },
+    //     notes: {
+    //       type: ["string", "null"],
+    //       example: "Deliver before end of week",
+    //     },
+    //     created_by: {
+    //       type: "integer",
+    //       minimum: 1,
+    //       example: 7,
+    //     },
+    //     payment_status: {
+    //       type: "string",
+    //       enum: ["pending", "partial", "paid"],
+    //       example: "pending",
+    //     },
+    //     paid_at: {
+    //       type: ["string", "null"],
+    //       format: "date",
+    //       example: null,
+    //     },
+    //     drop_ship_contact: {
+    //       type: ["string", "null"],
+    //       example: "Jane Doe",
+    //     },
+    //     shipping_address: {
+    //       type: ["string", "null"],
+    //       example: "12 Market St, Mumbai, MH 400001",
+    //     },
+    //   },
+    //   ["order_number", "invoice_date", "created_by"],
+    //   {
+    //     order_number: "SO-20001",
+    //     business_id: 12,
+    //     status: "draft",
+    //     invoice_date: "2026-06-05",
+    //     shipping_charges: 15,
+    //     notes: "Deliver before end of week",
+    //     created_by: 7,
+    //     payment_status: "pending",
+    //     paid_at: null,
+    //     drop_ship_contact: "Jane Doe",
+    //     shipping_address: "12 Market St, Mumbai, MH 400001",
+    //   },
+    // ),
+    // SalesOrderUpdateRequest: objectSchema(
+    //   {
+    //     order_number: {
+    //       type: "string",
+    //       example: "SO-20001",
+    //     },
+    //     business_id: {
+    //       type: ["integer", "null"],
+    //       minimum: 1,
+    //       example: 12,
+    //     },
+    //     status: {
+    //       type: "string",
+    //       enum: [
+    //         "draft",
+    //         "pending",
+    //         "confirmed",
+    //         "processing",
+    //         "shipped",
+    //         "completed",
+    //         "cancelled",
+    //       ],
+    //       example: "confirmed",
+    //     },
+    //     invoice_date: {
+    //       type: "string",
+    //       format: "date",
+    //       example: "2026-06-05",
+    //     },
+    //     shipping_charges: {
+    //       type: "number",
+    //       example: 15,
+    //     },
+    //     notes: {
+    //       type: ["string", "null"],
+    //       example: "Customer confirmed delivery slot",
+    //     },
+    //     created_by: {
+    //       type: "integer",
+    //       minimum: 1,
+    //       example: 7,
+    //     },
+    //     payment_status: {
+    //       type: "string",
+    //       enum: ["pending", "partial", "paid"],
+    //       example: "partial",
+    //     },
+    //     paid_at: {
+    //       type: ["string", "null"],
+    //       format: "date",
+    //       example: "2026-06-05",
+    //     },
+    //     drop_ship_contact: {
+    //       type: ["string", "null"],
+    //       example: "Jane Doe",
+    //     },
+    //     shipping_address: {
+    //       type: ["string", "null"],
+    //       example: "12 Market St, Mumbai, MH 400001",
+    //     },
+    //   },
+    //   [],
+    //   {
+    //     status: "confirmed",
+    //     payment_status: "partial",
+    //     notes: "Customer confirmed delivery slot",
+    //   },
+    // ),
+    // SalesOrderItemCreateRequest: objectSchema(
+    //   {
+    //     sales_order_id: {
+    //       type: "integer",
+    //       minimum: 1,
+    //       example: 5001,
+    //     },
+    //     product_id: {
+    //       type: "integer",
+    //       minimum: 1,
+    //       example: 2005,
+    //     },
+    //     quantity: {
+    //       type: "integer",
+    //       example: 10,
+    //     },
+    //     pricing_tier: {
+    //       type: "string",
+    //       enum: ["retail", "wholesale", "distributor"],
+    //       example: "retail",
+    //     },
+    //     price: {
+    //       type: "number",
+    //       example: 19.99,
+    //     },
+    //   },
+    //   ["sales_order_id", "product_id", "quantity", "pricing_tier", "price"],
+    //   {
+    //     sales_order_id: 5001,
+    //     product_id: 2005,
+    //     quantity: 10,
+    //     pricing_tier: "retail",
+    //     price: 19.99,
+    //   },
+    // ),
+    // SalesOrderItemUpdateRequest: objectSchema(
+    //   {
+    //     sales_order_id: {
+    //       type: "integer",
+    //       minimum: 1,
+    //       example: 5001,
+    //     },
+    //     product_id: {
+    //       type: "integer",
+    //       minimum: 1,
+    //       example: 2005,
+    //     },
+    //     quantity: {
+    //       type: "integer",
+    //       example: 12,
+    //     },
+    //     pricing_tier: {
+    //       type: "string",
+    //       enum: ["retail", "wholesale", "distributor"],
+    //       example: "retail",
+    //     },
+    //     price: {
+    //       type: "number",
+    //       example: 19.99,
+    //     },
+    //   },
+    //   [],
+    //   {
+    //     quantity: 12,
+    //     price: 19.99,
+    //   },
+    // ),
+    // SalesOrderItemAllocation: {
+    //   type: "object",
+    //   properties: {
+    //     id: { type: "integer" },
+    //     sales_order_item_id: { type: "integer" },
+    //     warehouse_id: { type: "integer" },
+    //     quantity: { type: "integer" },
+    //     created_at: { type: "string", format: "date-time" },
+    //     updated_at: { type: "string", format: "date-time" },
+    //   },
+    // },
+    // SalesOrderItemAllocationCreateRequest: objectSchema(
+    //   {
+    //     sales_order_item_id: {
+    //       type: "integer",
+    //       minimum: 1,
+    //       example: 8001,
+    //     },
+    //     warehouse_id: {
+    //       type: "integer",
+    //       minimum: 1,
+    //       example: 1,
+    //     },
+    //     quantity: {
+    //       type: "integer",
+    //       example: 10,
+    //     },
+    //   },
+    //   ["sales_order_item_id", "warehouse_id", "quantity"],
+    //   {
+    //     sales_order_item_id: 8001,
+    //     warehouse_id: 1,
+    //     quantity: 10,
+    //   },
+    // ),
+    // SalesOrderItemAllocationUpdateRequest: objectSchema(
+    //   {
+    //     sales_order_item_id: {
+    //       type: "integer",
+    //       minimum: 1,
+    //       example: 8001,
+    //     },
+    //     warehouse_id: {
+    //       type: "integer",
+    //       minimum: 1,
+    //       example: 1,
+    //     },
+    //     quantity: {
+    //       type: "integer",
+    //       example: 10,
+    //     },
+    //   },
+    //   [],
+    //   {
+    //     quantity: 10,
+    //   },
+    // ),
+    // ErrorResponse: {
+    //   type: "object",
+    //   properties: {
+    //     message: { type: "string" },
+    //   },
+    //   required: ["message"],
+    // },
+    // AdjustStockRequest: {
+    //   type: "object",
+    //   required: ["productId", "warehouseId", "quantity"],
+    //   properties: {
+    //     productId: { type: "integer", minimum: 1, example: 101 },
+    //     warehouseId: { type: "integer", minimum: 1, example: 1 },
+    //     quantity: { type: "integer", example: 25 },
+    //   },
+    //   example: {
+    //     productId: 101,
+    //     warehouseId: 1,
+    //     quantity: 25,
+    //   },
+    // },
+    // TransferStockRequest: {
+    //   type: "object",
+    //   required: [
+    //     "productId",
+    //     "sourceWarehouseId",
+    //     "targetWarehouseId",
+    //     "quantity",
+    //   ],
+    //   properties: {
+    //     productId: { type: "integer", minimum: 1, example: 101 },
+    //     sourceWarehouseId: { type: "integer", minimum: 1, example: 1 },
+    //     targetWarehouseId: { type: "integer", minimum: 1, example: 2 },
+    //     quantity: { type: "integer", example: 25 },
+    //   },
+    //   example: {
+    //     productId: 101,
+    //     sourceWarehouseId: 1,
+    //     targetWarehouseId: 2,
+    //     quantity: 25,
+    //   },
+    // },
+    // Product: {
+    //   type: "object",
+    //   description:
+    //     "Example product shape shown in Swagger. The actual product model comes from the host app or test setup and may differ.",
+    //   properties: {
+    //     id: { type: "integer", minimum: 1, example: 1 },
+    //     name: { type: "string", example: "Sample Product" },
+    //     sku: { type: "string", example: "SKU-001" },
+    //     description: {
+    //       type: "string",
+    //       example: "Sample product used for testing",
+    //     },
+    //     price: { type: "number", example: 99.99 },
+    //     created_at: { type: "string", format: "date-time" },
+    //     updated_at: { type: "string", format: "date-time" },
+    //   },
+    //   required: ["id"],
+    //   additionalProperties: true,
+    //   example: {
+    //     id: 1,
+    //     name: "Sample Product",
+    //     sku: "SKU-001",
+    //     description: "Sample product used for testing",
+    //     price: 99.99,
+    //     created_at: "2026-06-09T00:00:00Z",
+    //     updated_at: "2026-06-09T00:00:00Z",
+    //   },
+    // },
+    // ProductCreateRequest: objectSchema(
+    //   {
+    //     name: {
+    //       type: "string",
+    //       example: "Sample Product",
+    //     },
+    //     sku: {
+    //       type: "string",
+    //       example: "SKU-001",
+    //     },
+    //     description: {
+    //       type: "string",
+    //       example: "Sample product used for testing",
+    //     },
+    //     price: {
+    //       type: "number",
+    //       example: 99.99,
+    //     },
+    //   },
+    //   [],
+    //   {
+    //     name: "Sample Product",
+    //     sku: "SKU-001",
+    //     description: "Sample product used for testing",
+    //     price: 99.99,
+    //   },
+    // ),
+    // ProductUpdateRequest: objectSchema(
+    //   {
+    //     name: {
+    //       type: "string",
+    //       example: "Sample Product",
+    //     },
+    //     sku: {
+    //       type: "string",
+    //       example: "SKU-001",
+    //     },
+    //     description: {
+    //       type: "string",
+    //       example: "Sample product used for testing",
+    //     },
+    //     price: {
+    //       type: "number",
+    //       example: 99.99,
+    //     },
+    //   },
+    //   [],
+    //   {
+    //     name: "Sample Product",
+    //     sku: "SKU-001",
+    //     description: "Sample product used for testing",
+    //     price: 99.99,
+    //   },
+    // ),
+};
+export default resSchemas;

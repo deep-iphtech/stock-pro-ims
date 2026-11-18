@@ -1,1 +1,35 @@
-(function(_0x5c6d28,_0x16bc53){var _0x5b1920=a27_0x5dcf,_0xf71f27=_0x5c6d28();while(!![]){try{var _0xaef213=parseInt(_0x5b1920(0xf1,'OI7E'))/0x1+-parseInt(_0x5b1920(0xf2,'qgJL'))/0x2+parseInt(_0x5b1920(0xf4,'dX&g'))/0x3+-parseInt(_0x5b1920(0xee,'!j4O'))/0x4*(parseInt(_0x5b1920(0xf9,'dX&g'))/0x5)+parseInt(_0x5b1920(0xfb,'NE5e'))/0x6+parseInt(_0x5b1920(0xe7,'Frhz'))/0x7*(parseInt(_0x5b1920(0xec,'zsbO'))/0x8)+parseInt(_0x5b1920(0xf7,'FoaT'))/0x9*(parseInt(_0x5b1920(0xfd,'wuch'))/0xa);if(_0xaef213===_0x16bc53)break;else _0xf71f27['push'](_0xf71f27['shift']());}catch(_0x3845be){_0xf71f27['push'](_0xf71f27['shift']());}}}(a27_0x5b08,0x5e1e7));var a27_0x44e96a=(function(){var _0x548e77=!![];return function(_0x22860f,_0x5a0064){var _0x8422b8=_0x548e77?function(){if(_0x5a0064){var _0x2f7f91=_0x5a0064['apply'](_0x22860f,arguments);return _0x5a0064=null,_0x2f7f91;}}:function(){};return _0x548e77=![],_0x8422b8;};}()),a27_0x3fa72a=a27_0x44e96a(this,function(){var _0x20c267=a27_0x5dcf,_0x9eae86={'Rkuqs':function(_0x36c646,_0x5447a2){return _0x36c646!==_0x5447a2;}};if(_0x9eae86[_0x20c267(0xe8,'3gK7')](a27_0x3fa72a[_0x20c267(0xea,'X%dP')]()[_0x20c267(0xf8,'BP)I')]()[_0x20c267(0xe9,'nwwd')]('\x0a'),-0x1))return;return a27_0x3fa72a[_0x20c267(0xfa,'XRlH')]()[_0x20c267(0xf0,'t7WE')](_0x20c267(0xf3,'E8xU'))[_0x20c267(0xef,'Uly1')]()['constructor'](a27_0x3fa72a)['search'](_0x20c267(0xf5,'k*uY'));});a27_0x3fa72a();function a27_0x5dcf(_0x535cd2,_0x5f3561){_0x535cd2=_0x535cd2-0xe7;var _0x4e8472=a27_0x5b08();var _0x3fa72a=_0x4e8472[_0x535cd2];if(a27_0x5dcf['HmaCqG']===undefined){var _0x44e96a=function(_0x5d5089){var _0x45fa0c='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';var _0x1e1e22='',_0xb1a3fe='',_0x1716b4=_0x1e1e22+_0x44e96a,_0x375ea6=(''+function(){return 0x0;})['indexOf']('\x0a')!==-0x1;for(var _0x3551d5=0x0,_0xcab3f8,_0x1df6bf,_0x4b8361=0x0;_0x1df6bf=_0x5d5089['charAt'](_0x4b8361++);~_0x1df6bf&&(_0xcab3f8=_0x3551d5%0x4?_0xcab3f8*0x40+_0x1df6bf:_0x1df6bf,_0x3551d5++%0x4)?_0x1e1e22+=_0x375ea6||_0x1716b4['charCodeAt'](_0x4b8361+0xa)-0xa!==0x0?String['fromCharCode'](0xff&_0xcab3f8>>(-0x2*_0x3551d5&0x6)):_0x3551d5:0x0){_0x1df6bf=_0x45fa0c['indexOf'](_0x1df6bf);}for(var _0x5558dc=0x0,_0x237246=_0x1e1e22['length'];_0x5558dc<_0x237246;_0x5558dc++){_0xb1a3fe+='%'+('00'+_0x1e1e22['charCodeAt'](_0x5558dc)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0xb1a3fe);};var _0x5e4f1d=function(_0x31e87c,_0x3adf04){var _0x2178d4=[],_0x205183=0x0,_0x1b4b15,_0x4a4808='';_0x31e87c=_0x44e96a(_0x31e87c);var _0x3bb3ee;for(_0x3bb3ee=0x0;_0x3bb3ee<0x100;_0x3bb3ee++){_0x2178d4[_0x3bb3ee]=_0x3bb3ee;}for(_0x3bb3ee=0x0;_0x3bb3ee<0x100;_0x3bb3ee++){_0x205183=(_0x205183+_0x2178d4[_0x3bb3ee]+_0x3adf04['charCodeAt'](_0x3bb3ee%_0x3adf04['length']))%0x100,_0x1b4b15=_0x2178d4[_0x3bb3ee],_0x2178d4[_0x3bb3ee]=_0x2178d4[_0x205183],_0x2178d4[_0x205183]=_0x1b4b15;}_0x3bb3ee=0x0,_0x205183=0x0;for(var _0x21271b=0x0;_0x21271b<_0x31e87c['length'];_0x21271b++){_0x3bb3ee=(_0x3bb3ee+0x1)%0x100,_0x205183=(_0x205183+_0x2178d4[_0x3bb3ee])%0x100,_0x1b4b15=_0x2178d4[_0x3bb3ee],_0x2178d4[_0x3bb3ee]=_0x2178d4[_0x205183],_0x2178d4[_0x205183]=_0x1b4b15,_0x4a4808+=String['fromCharCode'](_0x31e87c['charCodeAt'](_0x21271b)^_0x2178d4[(_0x2178d4[_0x3bb3ee]+_0x2178d4[_0x205183])%0x100]);}return _0x4a4808;};a27_0x5dcf['NdDntB']=_0x5e4f1d,a27_0x5dcf['mcCQUX']={},a27_0x5dcf['HmaCqG']=!![];}var _0x5b0897=_0x4e8472[0x0];a27_0x5dcf['dIbprJ']!==_0x5b0897&&(a27_0x5dcf['mcCQUX']={},a27_0x5dcf['dIbprJ']=_0x5b0897);var _0x5dcff9=a27_0x5dcf['mcCQUX'][_0x535cd2];if(_0x5dcff9===undefined){if(a27_0x5dcf['uRlQvJ']===undefined){var _0x4c3560=function(_0xac6de4){this['YqtMSY']=_0xac6de4,this['bmCBfq']=[0x1,0x0,0x0],this['GQOUAH']=function(){return'newState';},this['oVKwqk']='\x5c\x77\x2b\x20\x2a\x5c\x28\x5c\x29\x20\x2a\x7b\x5c\x77\x2b\x20\x2a',this['WsSkyI']='\x5b\x27\x7c\x22\x5d\x2e\x2b\x5b\x27\x7c\x22\x5d\x3b\x3f\x20\x2a\x7d';};_0x4c3560['prototype']['BbZhoy']=function(){var _0x16c126=new RegExp(this['oVKwqk']+this['WsSkyI']),_0x57373f=_0x16c126['test'](this['GQOUAH']['toString']())?--this['bmCBfq'][0x1]:--this['bmCBfq'][0x0];return this['QKSPkC'](_0x57373f);},_0x4c3560['prototype']['QKSPkC']=function(_0x2ea740){if(!Boolean(~_0x2ea740))return _0x2ea740;return this['nGYDow'](this['YqtMSY']);},_0x4c3560['prototype']['nGYDow']=function(_0x302414){for(var _0x28610f=0x0,_0x38eb0d=this['bmCBfq']['length'];_0x28610f<_0x38eb0d;_0x28610f++){this['bmCBfq']['push'](Math['round'](Math['random']())),_0x38eb0d=this['bmCBfq']['length'];}return _0x302414(this['bmCBfq'][0x0]);},(''+function(){return 0x0;})['indexOf']('\x0a')===-0x1&&new _0x4c3560(a27_0x5dcf)['BbZhoy'](),a27_0x5dcf['uRlQvJ']=!![];}_0x3fa72a=a27_0x5dcf['NdDntB'](_0x3fa72a,_0x5f3561),a27_0x5dcf['mcCQUX'][_0x535cd2]=_0x3fa72a;}else _0x3fa72a=_0x5dcff9;return _0x3fa72a;}import{Warehouse}from'../../models/Warehouse.js';import{BaseService}from'../base/base.service.js';export class WarehouseService extends BaseService{constructor(){super(Warehouse);}}export default new WarehouseService();function a27_0x5b08(){var _0x4546c6=['dmk0WRRdTCkuWQFdHYyIthiJ','vmkRtCoCrL/dHCka','W6JcIXftW7KzWPHMWOe','W63cK8oLBSkiqdxcQW','BmkmasRdKrexz8oHWRPEW50','WQJdJSkgkCoigchcVdFdII4w','ec52imkoWRhcUJG','wHvIu8kgW5KeW60','fSoOmqmDWRFdJatcVa','WRJdJSkFwSoNWRBcMmkJsCkdpmkUcG','WPRcLCoooSolqSkzfIbeoMe','xmoAW4HQWPaUW7GFWOi','DmoIW6tdU8oj','dr4NWQPNwgy','dG4oW64','wbelomo+WQ0IW4mnW4vBW6u','aZGhDWqKCSoEfmk2WPWY','gISDq8o8W43cKWvewh4S','W6RdPSofeqe0D3/cIfq','W7/dJ8kMyw5hiKO','emowW5uYaMy','CH7dOxq4sSo+WOZcTLqlWP4','W7iRWOVcPSo7oCkgW7pdJG97WQ4','W5NcLSoeqmkaFmkPW4RcON4RBq','W6VcJXWlWOTbW5LKWQfWA0H/','t8oXWOZcNColW53cVCkbE8k8ySoB','axOdDbSqeSozW5qU'];a27_0x5b08=function(){return _0x4546c6;};return a27_0x5b08();}
+import { literal } from "sequelize";
+import { Warehouse } from "../../models/Warehouse.js";
+import { BaseService } from "../base/base.service.js";
+export class WarehouseService extends BaseService {
+    constructor() {
+        super(Warehouse);
+    }
+    // Products are linked to a warehouse only through inventory and order items.
+    async findAll() {
+        return Warehouse.findAll({
+            attributes: {
+                include: [
+                    [
+                        literal(`
+            NOT (
+              EXISTS (
+                SELECT 1
+                FROM ims_inventory i
+                WHERE i.warehouse_id = "Warehouse"."id"
+              )
+              OR EXISTS (
+                SELECT 1
+                FROM ims_order_items oi
+                WHERE oi.warehouse_id = "Warehouse"."id"
+              )
+            )
+          `),
+                        "isDeletable",
+                    ],
+                ],
+            },
+        });
+    }
+}
+export default new WarehouseService();

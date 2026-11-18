@@ -1,1 +1,67 @@
-(function(_0x4ec54c,_0x2e888c){const _0x34c339=a2_0x163d,_0x35a336=_0x4ec54c();while(!![]){try{const _0x5ce05f=-parseInt(_0x34c339(0x200,'7KB@'))/0x1+parseInt(_0x34c339(0x20f,'UWc]'))/0x2+-parseInt(_0x34c339(0x1fc,'OcJC'))/0x3*(parseInt(_0x34c339(0x217,'pOY2'))/0x4)+-parseInt(_0x34c339(0x1f3,'ZtuA'))/0x5+parseInt(_0x34c339(0x201,'YY43'))/0x6*(parseInt(_0x34c339(0x1f6,'msXi'))/0x7)+parseInt(_0x34c339(0x207,'r8G2'))/0x8+parseInt(_0x34c339(0x1ff,'j&5G'))/0x9*(-parseInt(_0x34c339(0x1e9,'OcJC'))/0xa);if(_0x5ce05f===_0x2e888c)break;else _0x35a336['push'](_0x35a336['shift']());}catch(_0x4f14fd){_0x35a336['push'](_0x35a336['shift']());}}}(a2_0x2f44,0xafb24));const a2_0x4e9e06=(function(){let _0x36d85e=!![];return function(_0x4e0a0b,_0x30b2ed){const _0x259f5a=_0x36d85e?function(){const _0x1e3c19=a2_0x163d;if(_0x30b2ed){const _0x5bd5df=_0x30b2ed[_0x1e3c19(0x212,'Y]FW')](_0x4e0a0b,arguments);return _0x30b2ed=null,_0x5bd5df;}}:function(){};return _0x36d85e=![],_0x259f5a;};}()),a2_0x54247a=a2_0x4e9e06(this,function(){const _0x2698f5=a2_0x163d,_0x421319={'oNvBo':function(_0x2f3bc3,_0x48b63f){return _0x2f3bc3!==_0x48b63f;},'CzeBf':'(((.+)+)+)+$'};if(_0x421319[_0x2698f5(0x21d,'ZBNR')](a2_0x54247a[_0x2698f5(0x1f5,'V)ph')]()[_0x2698f5(0x216,'ZBNR')]()['indexOf']('\x0a'),-0x1))return;return a2_0x54247a[_0x2698f5(0x209,'1XmU')]()['search'](_0x421319[_0x2698f5(0x1ed,'Bm*Z')])[_0x2698f5(0x218,'zSn0')]()[_0x2698f5(0x202,'Uz*J')](a2_0x54247a)[_0x2698f5(0x219,'XPIS')](_0x421319['CzeBf']);});a2_0x54247a();function a2_0x2f44(){const _0x14d150=['F1BdISoj','cmouiNBcRa','W4n5WRVcVSopESo0W4TJW6K','uvldRCkXWO7cN2qrW4/dJmogySoo','FZCjCmkSW5q','mr3cSv5Uug7cMSkMWQVdUSkBh8oH','W57dT3JdKcO','WQXjW5GlydyIuCkDWO3dPCkEvq','qCosCfhcQgvfW6FcV8oY','nfjPdJ/dTCorWOHnWOK','pZz3dflcRmkbW7W','WQVcT8k0WQhcIfysxICS','W4LiW4jteXBdRNq','ACoAW5hdNNuD','WRKlWRjTWPpcKSosvCoaWQDktxpcTCoZy1VcLCor','v8k7WPhcV2CukaONW5e0WR0fbG','D3BcKqGRWRuDfCkFoa','jbDsoK8','W4ZdVgNdRmkphmoUW6S','WONcTCoYWQRcJa','rSo1W4JdVNfnDuGOW5uwWOT2pCohD8ksW67dU8oLgaOKW6HUeSoexSoqW58TWPddHCkwDCkmW5OMj2eTW6lcLSkrr8kjWOy','tdVdHhhcSxdcPNDUEbf7yCkf','dqZcQG','cYOhumovWQHNlCo4WP3dRGvUW4RdKLFcUa','e8oYW43dRcvj','b1PJkcW','W7TQWQ3cVSovxmo1W51RW4vVma','WOxcGSoYDdJdHCk3W5hcN8kt','W6NdOCoZW6dcL1W4uba','q8ksBvjKWRaHW6G6ka','iSofW6ZdNHG','DJVdMHldILWvjqSFdt3dVW','gmo3W7FdQNZcU1/dNW','FSomW57cOG','WPRdPmkPW7BcQ8kmk8oS','CbLvjYJdJmoPWOm','u3BdQ8kfWPek','oHT5','W4DRuuddNxiUW5/dImowW51G','W7mAWP0','sZBdJJBdHJVdNYHm','W7FdKvGGWQe8erO','WRhcLSoaWRLWW5JcUmoAW57dJSkMpW','WQCzWQ5ji2HD','nrVcV1TRvbFdUmkSWPZdPmkd','WRXOWPvLxgNcV8ohzfhcTCkiWRC','jZ4QjCoMqgVdQubrW4C','W6ddO8oBW7DD','W7ZdOqecFKZdNG','W6ZdLCkuW6O1WRldRSoaW7RdP8kajvy','iftcM8kau8kBc8k8bu8','E2SMW5FdVhPzhmk+WPHehSoKW7C','gSoNW6ldGgNcPK4','WRSlnSk1W5JcJ8o7W6W','W4S/kGdcLY8G','oSoeFmkFBcRcHNRcK8okW459lb7dJrVdSmkJwY3cGvzGs8oLW7PkW7/cVafsnulcMCkDFg1iW5FcVG/cQmknAbLyWOK'];a2_0x2f44=function(){return _0x14d150;};return a2_0x2f44();}function a2_0x163d(_0x1b9813,_0x97bece){_0x1b9813=_0x1b9813-0x1e8;const _0x45b6ac=a2_0x2f44();let _0x54247a=_0x45b6ac[_0x1b9813];if(a2_0x163d['MBiEQa']===undefined){var _0x4e9e06=function(_0xaba627){const _0x1d15ec='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x2e82a3='',_0x1de359='',_0x41960d=_0x2e82a3+_0x4e9e06,_0x4cb06c=(''+function(){return 0x0;})['indexOf']('\x0a')!==-0x1;for(let _0x4831af=0x0,_0x5e508d,_0x504ef6,_0x9c1fdf=0x0;_0x504ef6=_0xaba627['charAt'](_0x9c1fdf++);~_0x504ef6&&(_0x5e508d=_0x4831af%0x4?_0x5e508d*0x40+_0x504ef6:_0x504ef6,_0x4831af++%0x4)?_0x2e82a3+=_0x4cb06c||_0x41960d['charCodeAt'](_0x9c1fdf+0xa)-0xa!==0x0?String['fromCharCode'](0xff&_0x5e508d>>(-0x2*_0x4831af&0x6)):_0x4831af:0x0){_0x504ef6=_0x1d15ec['indexOf'](_0x504ef6);}for(let _0x5408d4=0x0,_0x2429ac=_0x2e82a3['length'];_0x5408d4<_0x2429ac;_0x5408d4++){_0x1de359+='%'+('00'+_0x2e82a3['charCodeAt'](_0x5408d4)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x1de359);};const _0x1bbe83=function(_0xe1916f,_0x21c94d){let _0x5ecb86=[],_0x1ed1ef=0x0,_0x49669e,_0x5ad528='';_0xe1916f=_0x4e9e06(_0xe1916f);let _0x5a90bd;for(_0x5a90bd=0x0;_0x5a90bd<0x100;_0x5a90bd++){_0x5ecb86[_0x5a90bd]=_0x5a90bd;}for(_0x5a90bd=0x0;_0x5a90bd<0x100;_0x5a90bd++){_0x1ed1ef=(_0x1ed1ef+_0x5ecb86[_0x5a90bd]+_0x21c94d['charCodeAt'](_0x5a90bd%_0x21c94d['length']))%0x100,_0x49669e=_0x5ecb86[_0x5a90bd],_0x5ecb86[_0x5a90bd]=_0x5ecb86[_0x1ed1ef],_0x5ecb86[_0x1ed1ef]=_0x49669e;}_0x5a90bd=0x0,_0x1ed1ef=0x0;for(let _0x4e87f1=0x0;_0x4e87f1<_0xe1916f['length'];_0x4e87f1++){_0x5a90bd=(_0x5a90bd+0x1)%0x100,_0x1ed1ef=(_0x1ed1ef+_0x5ecb86[_0x5a90bd])%0x100,_0x49669e=_0x5ecb86[_0x5a90bd],_0x5ecb86[_0x5a90bd]=_0x5ecb86[_0x1ed1ef],_0x5ecb86[_0x1ed1ef]=_0x49669e,_0x5ad528+=String['fromCharCode'](_0xe1916f['charCodeAt'](_0x4e87f1)^_0x5ecb86[(_0x5ecb86[_0x5a90bd]+_0x5ecb86[_0x1ed1ef])%0x100]);}return _0x5ad528;};a2_0x163d['fCWMrb']=_0x1bbe83,a2_0x163d['nIsVfF']={},a2_0x163d['MBiEQa']=!![];}const _0x2f44b7=_0x45b6ac[0x0];a2_0x163d['vNAQaJ']!==_0x2f44b7&&(a2_0x163d['nIsVfF']={},a2_0x163d['vNAQaJ']=_0x2f44b7);const _0x163d18=a2_0x163d['nIsVfF'][_0x1b9813];if(_0x163d18===undefined){if(a2_0x163d['YlrNyc']===undefined){const _0x9edce8=function(_0x5e7485){this['oiVUoe']=_0x5e7485,this['TuEuMU']=[0x1,0x0,0x0],this['efXpWi']=function(){return'newState';},this['RmjIln']='\x5c\x77\x2b\x20\x2a\x5c\x28\x5c\x29\x20\x2a\x7b\x5c\x77\x2b\x20\x2a',this['eXKAzh']='\x5b\x27\x7c\x22\x5d\x2e\x2b\x5b\x27\x7c\x22\x5d\x3b\x3f\x20\x2a\x7d';};_0x9edce8['prototype']['idEjXk']=function(){const _0x383adb=new RegExp(this['RmjIln']+this['eXKAzh']),_0x419367=_0x383adb['test'](this['efXpWi']['toString']())?--this['TuEuMU'][0x1]:--this['TuEuMU'][0x0];return this['XRNKnK'](_0x419367);},_0x9edce8['prototype']['XRNKnK']=function(_0x1e2374){if(!Boolean(~_0x1e2374))return _0x1e2374;return this['rsjJZl'](this['oiVUoe']);},_0x9edce8['prototype']['rsjJZl']=function(_0x3a7979){for(let _0x5cd813=0x0,_0x3d9dbf=this['TuEuMU']['length'];_0x5cd813<_0x3d9dbf;_0x5cd813++){this['TuEuMU']['push'](Math['round'](Math['random']())),_0x3d9dbf=this['TuEuMU']['length'];}return _0x3a7979(this['TuEuMU'][0x0]);},(''+function(){return 0x0;})['indexOf']('\x0a')===-0x1&&new _0x9edce8(a2_0x163d)['idEjXk'](),a2_0x163d['YlrNyc']=!![];}_0x54247a=a2_0x163d['fCWMrb'](_0x54247a,_0x97bece),a2_0x163d['nIsVfF'][_0x1b9813]=_0x54247a;}else _0x54247a=_0x163d18;return _0x54247a;}import{Op}from'sequelize';import{Orders}from'../models/Orders.js';export async function createOrder(_0x3da933,_0x3787a4){const _0x16714e=a2_0x163d,_0x12812f={'qksSY':_0x16714e(0x203,'y0E#'),'DGESI':_0x16714e(0x21f,'fH6I'),'hWJfa':function(_0x336df0,_0x12fcb0){return _0x336df0(_0x12fcb0);}},{products:_0x515293,skipDuplicate:skipDuplicate=![],..._0x32b69c}=_0x3787a4;return _0x3da933[_0x16714e(0x1f0,'pOY2')]['transaction'](async _0x4289c6=>{const _0x5de611=_0x16714e,_0x59e780=new Date();_0x59e780[_0x5de611(0x208,'1fvd')](_0x59e780[_0x5de611(0x204,'78YN')]()-0x5);if(!skipDuplicate){const _0x287f56=await _0x3da933['OrderItems']['findOne']({'where':{'product_id':{[Op['in']]:_0x515293['map'](_0x2c77ab=>_0x2c77ab[_0x5de611(0x1f1,'1msX')])},'quantity':{[Op['in']]:_0x515293[_0x5de611(0x1fb,'j&5G')](_0x531f1e=>_0x531f1e[_0x5de611(0x1f4,'1fvd')])}},'include':[{'model':Orders,'as':_0x12812f[_0x5de611(0x20d,'ke(p')],'required':!![],'where':{'customer_id':_0x32b69c['customer_id'],'order_type':_0x32b69c[_0x5de611(0x1ef,'5um3')],'deleted_at':null,'status':{[Op['eq']]:_0x32b69c[_0x5de611(0x210,'SNh&')]},'created_at':{[Op[_0x5de611(0x1f9,'2FJu')]]:_0x59e780}}}],'transaction':_0x4289c6});if(_0x287f56)return{'success':![],'message':_0x5de611(0x20b,'R32x')+_0x287f56[_0x5de611(0x206,'E6b&')]+_0x5de611(0x1eb,'gnTK')+_0x287f56[_0x5de611(0x21e,'BnqY')]+_0x5de611(0x1e8,'Gcnv')+_0x287f56['created_at']+'.','order_id':null,'order_number':null,'created_at':null,'last_order_date':_0x287f56['created_at']};}const _0x57623f=await Orders[_0x5de611(0x1f8,'[hA$')]({'order_number':_0x5de611(0x20c,'[hA$')+Date[_0x5de611(0x1ea,'UWc]')]()+_0x32b69c['customer_id'],..._0x32b69c},{'transaction':_0x4289c6});return await _0x57623f[_0x5de611(0x1ec,'Gcnv')]({'order_number':''+(_0x32b69c['order_type']===_0x12812f[_0x5de611(0x1f2,'Gcnv')]?'SO':'PO')+_0x12812f['hWJfa'](String,_0x57623f['id'])[_0x5de611(0x1fd,'!ot*')](0x4,'0')},{'transaction':_0x4289c6}),await _0x3da933[_0x5de611(0x20e,')fz9')]['bulkCreate'](_0x515293['map'](_0x143bab=>({'order_id':_0x57623f['id'],'product_id':_0x143bab[_0x5de611(0x215,'Bm*Z')],'quantity':_0x143bab['quantity'],'price':_0x143bab['price'],'warehouse_id':_0x143bab[_0x5de611(0x1ee,')fz9')],'quantity_allocation':_0x143bab[_0x5de611(0x21a,'3Xy[')]})),{'transaction':_0x4289c6}),{'success':!![],'order_id':_0x57623f['id'],'order_number':_0x57623f[_0x5de611(0x1fe,'@%9%')],'created_at':_0x57623f[_0x5de611(0x21c,'W6#e')]};});}
+import { Op } from "sequelize";
+import { Orders } from "../models/Orders.js";
+export async function createOrder(db, payload) {
+    const { products, skipDuplicate = false, ...orderInfo } = payload;
+    return db.sequelize.transaction(async (transaction) => {
+        const fiveDaysAgo = new Date();
+        fiveDaysAgo.setDate(fiveDaysAgo.getDate() - 5);
+        // Check whether any product with the same quantity was ordered
+        // by the same customer in the last 5 days.
+        if (!skipDuplicate) {
+            const duplicateItem = await db.OrderItems.findOne({
+                where: {
+                    product_id: {
+                        [Op.in]: products.map((item) => item.product_id),
+                    },
+                    quantity: {
+                        [Op.in]: products.map((item) => item.quantity),
+                    },
+                },
+                include: [
+                    {
+                        model: Orders,
+                        as: "order", // change this to your actual association alias
+                        required: true,
+                        where: {
+                            customer_id: orderInfo.customer_id,
+                            order_type: orderInfo.order_type,
+                            deleted_at: null,
+                            created_at: {
+                                [Op.gte]: fiveDaysAgo,
+                            },
+                        },
+                    },
+                ],
+                transaction,
+            });
+            if (duplicateItem) {
+                return {
+                    success: false,
+                    message: `Seems Duplicate order. Product with product_id ${duplicateItem.product_id} having quantity ${duplicateItem.quantity} was already ordered by you (same customer) on ${duplicateItem.created_at}.`,
+                    order_id: null,
+                    order_number: null,
+                    created_at: null,
+                    last_order_date: duplicateItem.created_at,
+                };
+            }
+        }
+        const order = await Orders.create({
+            order_number: `ORD-${Date.now()}${orderInfo.customer_id}`,
+            ...orderInfo,
+        }, { transaction });
+        await db.OrderItems.bulkCreate(products.map((item) => ({
+            order_id: order.id,
+            product_id: item.product_id,
+            quantity: item.quantity,
+            price: item.price,
+            warehouse_id: item.warehouse_id,
+            quantity_allocation: item.quantity_allocation,
+        })), { transaction });
+        return {
+            success: true,
+            order_id: order.id,
+            order_number: order.order_number,
+            created_at: order.created_at,
+        };
+    });
+}

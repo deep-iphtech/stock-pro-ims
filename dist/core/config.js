@@ -1,1 +1,84 @@
-const a3_0x53182b=a3_0x49fc;(function(_0x23ce53,_0xc28f2){const _0x2c76b3=a3_0x49fc,_0x4fb7fc=_0x23ce53();while(!![]){try{const _0x41c5a0=-parseInt(_0x2c76b3(0x180,'H^k@'))/0x1+-parseInt(_0x2c76b3(0x149,'vypb'))/0x2+parseInt(_0x2c76b3(0x189,'cAx^'))/0x3*(parseInt(_0x2c76b3(0x145,'14Q('))/0x4)+-parseInt(_0x2c76b3(0x164,'%sPh'))/0x5+-parseInt(_0x2c76b3(0x17d,'1[1W'))/0x6+parseInt(_0x2c76b3(0x171,'5ZVf'))/0x7*(parseInt(_0x2c76b3(0x17f,'vypb'))/0x8)+parseInt(_0x2c76b3(0x184,'%LOH'))/0x9*(parseInt(_0x2c76b3(0x16e,'6Kr5'))/0xa);if(_0x41c5a0===_0xc28f2)break;else _0x4fb7fc['push'](_0x4fb7fc['shift']());}catch(_0xcf8213){_0x4fb7fc['push'](_0x4fb7fc['shift']());}}}(a3_0x1bfc,0x78a76));function a3_0x49fc(_0x44afba,_0x41ec3c){_0x44afba=_0x44afba-0x145;const _0x23f47f=a3_0x1bfc();let _0x301cb9=_0x23f47f[_0x44afba];if(a3_0x49fc['zGtRwN']===undefined){var _0x19ae2c=function(_0x2102c4){const _0x2696e3='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x38946a='',_0x2e3a09='',_0x463f1d=_0x38946a+_0x19ae2c,_0x1a657e=(''+function(){return 0x0;})['indexOf']('\x0a')!==-0x1;for(let _0x553b60=0x0,_0x3aec7f,_0x5a5aa6,_0x2bc2f6=0x0;_0x5a5aa6=_0x2102c4['charAt'](_0x2bc2f6++);~_0x5a5aa6&&(_0x3aec7f=_0x553b60%0x4?_0x3aec7f*0x40+_0x5a5aa6:_0x5a5aa6,_0x553b60++%0x4)?_0x38946a+=_0x1a657e||_0x463f1d['charCodeAt'](_0x2bc2f6+0xa)-0xa!==0x0?String['fromCharCode'](0xff&_0x3aec7f>>(-0x2*_0x553b60&0x6)):_0x553b60:0x0){_0x5a5aa6=_0x2696e3['indexOf'](_0x5a5aa6);}for(let _0x14425f=0x0,_0x1211da=_0x38946a['length'];_0x14425f<_0x1211da;_0x14425f++){_0x2e3a09+='%'+('00'+_0x38946a['charCodeAt'](_0x14425f)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x2e3a09);};const _0x324178=function(_0x364c01,_0x563617){let _0x539a2e=[],_0x4818b8=0x0,_0x235325,_0x223ada='';_0x364c01=_0x19ae2c(_0x364c01);let _0x16f959;for(_0x16f959=0x0;_0x16f959<0x100;_0x16f959++){_0x539a2e[_0x16f959]=_0x16f959;}for(_0x16f959=0x0;_0x16f959<0x100;_0x16f959++){_0x4818b8=(_0x4818b8+_0x539a2e[_0x16f959]+_0x563617['charCodeAt'](_0x16f959%_0x563617['length']))%0x100,_0x235325=_0x539a2e[_0x16f959],_0x539a2e[_0x16f959]=_0x539a2e[_0x4818b8],_0x539a2e[_0x4818b8]=_0x235325;}_0x16f959=0x0,_0x4818b8=0x0;for(let _0x341d72=0x0;_0x341d72<_0x364c01['length'];_0x341d72++){_0x16f959=(_0x16f959+0x1)%0x100,_0x4818b8=(_0x4818b8+_0x539a2e[_0x16f959])%0x100,_0x235325=_0x539a2e[_0x16f959],_0x539a2e[_0x16f959]=_0x539a2e[_0x4818b8],_0x539a2e[_0x4818b8]=_0x235325,_0x223ada+=String['fromCharCode'](_0x364c01['charCodeAt'](_0x341d72)^_0x539a2e[(_0x539a2e[_0x16f959]+_0x539a2e[_0x4818b8])%0x100]);}return _0x223ada;};a3_0x49fc['wVNOcY']=_0x324178,a3_0x49fc['TUIfrp']={},a3_0x49fc['zGtRwN']=!![];}const _0x1bfcb7=_0x23f47f[0x0];a3_0x49fc['gwkgXG']!==_0x1bfcb7&&(a3_0x49fc['TUIfrp']={},a3_0x49fc['gwkgXG']=_0x1bfcb7);const _0x49fc0c=a3_0x49fc['TUIfrp'][_0x44afba];if(_0x49fc0c===undefined){if(a3_0x49fc['TDFNqa']===undefined){const _0x472335=function(_0x1f974e){this['TMppRh']=_0x1f974e,this['QJHTdv']=[0x1,0x0,0x0],this['kEFeaF']=function(){return'newState';},this['YWvYMl']='\x5c\x77\x2b\x20\x2a\x5c\x28\x5c\x29\x20\x2a\x7b\x5c\x77\x2b\x20\x2a',this['wuJsQV']='\x5b\x27\x7c\x22\x5d\x2e\x2b\x5b\x27\x7c\x22\x5d\x3b\x3f\x20\x2a\x7d';};_0x472335['prototype']['jkgcMZ']=function(){const _0x5210bd=new RegExp(this['YWvYMl']+this['wuJsQV']),_0x28dd91=_0x5210bd['test'](this['kEFeaF']['toString']())?--this['QJHTdv'][0x1]:--this['QJHTdv'][0x0];return this['QbbJLV'](_0x28dd91);},_0x472335['prototype']['QbbJLV']=function(_0x590dfd){if(!Boolean(~_0x590dfd))return _0x590dfd;return this['pjSYxh'](this['TMppRh']);},_0x472335['prototype']['pjSYxh']=function(_0x4013ef){for(let _0x500eb3=0x0,_0x121d11=this['QJHTdv']['length'];_0x500eb3<_0x121d11;_0x500eb3++){this['QJHTdv']['push'](Math['round'](Math['random']())),_0x121d11=this['QJHTdv']['length'];}return _0x4013ef(this['QJHTdv'][0x0]);},(''+function(){return 0x0;})['indexOf']('\x0a')===-0x1&&new _0x472335(a3_0x49fc)['jkgcMZ'](),a3_0x49fc['TDFNqa']=!![];}_0x301cb9=a3_0x49fc['wVNOcY'](_0x301cb9,_0x41ec3c),a3_0x49fc['TUIfrp'][_0x44afba]=_0x301cb9;}else _0x301cb9=_0x49fc0c;return _0x301cb9;}const a3_0x19ae2c=(function(){let _0x234b71=!![];return function(_0x21e54c,_0x3f2a1f){const _0x5ce308=_0x234b71?function(){if(_0x3f2a1f){const _0x14e67e=_0x3f2a1f['apply'](_0x21e54c,arguments);return _0x3f2a1f=null,_0x14e67e;}}:function(){};return _0x234b71=![],_0x5ce308;};}()),a3_0x301cb9=a3_0x19ae2c(this,function(){const _0x5de91d=a3_0x49fc,_0x3a5779={'nIsPy':function(_0x41533d,_0x5b17ce){return _0x41533d!==_0x5b17ce;},'mvqjF':_0x5de91d(0x151,'C#dA')};if(_0x3a5779['nIsPy'](a3_0x301cb9[_0x5de91d(0x174,'Dekx')]()[_0x5de91d(0x15a,']$Vs')]()['indexOf']('\x0a'),-0x1))return;return a3_0x301cb9[_0x5de91d(0x176,'[IFx')]()[_0x5de91d(0x155,'7I(6')](_0x3a5779[_0x5de91d(0x14f,'321U')])[_0x5de91d(0x150,'g)K5')]()[_0x5de91d(0x165,']]q(')](a3_0x301cb9)[_0x5de91d(0x14b,'I(Ii')](_0x3a5779[_0x5de91d(0x161,'ujt[')]);});a3_0x301cb9();import a3_0x5919e9 from'fs';import a3_0x1171c3 from'path';import{createRequire}from'module';const DEFAULT_CONFIG_PATH=a3_0x1171c3['join'](a3_0x53182b(0x168,'Qdcy'),'config.json'),requireModule=createRequire(import.meta.url);function a3_0x1bfc(){const _0x358055=['WRVcJaS0WQVcR8kdW4XBWOaPWRy','WR4gW7ddGCo0W6PCWO3dK8kNxbi','W6qiWRTUW6PTWOu','WPXrW6ddNY99W5BcL8k9W7S','WRpcLM10WPm6W7O9m8kueHW','j3Wt','W6tcLNZcNCkM','pSkoamkOAW','WPemWOj9cCoZWRBcTKW','WPunW7ndra4','W40qW54gW7e','W4HDWQXFAJldTqxdVG','ssRdKNe0','WPpdTCoatmk/CCkXW6ustW','WQbFW7baW4DiWO1eFW','vZjc','AmovWOZcNSkFWQ9KW5jgW5agW57dJW','jmo9W5qIW501W45aWQtdOa','WPPrW6tdM3SQW4JcT8kFW5uIrq','mSoOivWJbJG','W6/dRZfcqSku','W7ZcOqddGrtcQKLdW5CR','W7iiWQ5GW7n3WPq','W7/cSgxdJKS','l2quWQBdHa','qcP1WQRdH3hdT24','WPygWQ5xW7ucb8kahCo3pMi','W7RcRG0','WQBcHbdcSCo3','q0tdKXVcPa','W7S9nCoLrIG','WP4YF8kqWOJcHNfaW6/dJhG','WOO2E8kgWOe','W7KaWOJdSCkVumoOF8k4W6K','gNtcIWy','tNTMWOeGlI3cVG','W6JdGdiLW4XU','WRVdKmk2ucW','WRXUyCkHrIhcOrJcIhS','WPulWO42C8klWRNcH3hdMZJcKa','FfvqaXS','W7CDWPJdSq','W6xdJe5NW5q','W5OzWOJdRSk+r8kBCSk5WQOpjN/cKrpdK3JdQgzfWO9iWPTJWQzpW4i','WOlcHCkmeJmsW7NdN8kqWRvrWOS','xJpdMG8ohSoKW4VcNq5ZwCoR','qs/dT08qWQldLmkatKvS','W4zgW553mmoiWQdcNw3dJa','qqj6WQZcNq','B8oiCqK+WOm','W40vWRa','W48plmoErG','amkcjYHK','W7NdSIrEqmkrW6i','W5RdK8k+AIZcKsBdQCoMW7HHW58','yCkgWQxcKdJdUayGmmoZWQVcKq','WRxcSNLmW5yKgSk6oCkV','W6ibW6CuW5K','W4hcGsRcMLDKW4u+qYW','oZJcSSoeW70','W47dQSoZW7BcGmkTWOXLbmkI','WPGgW7Dc','WOldLh7dIxnEW6qpCXhdGmoX','zvdcOeRdJCoXW4pdOa','W7OiWQzMW7jZ','W6VcVbRdNqZcR38','kmksW73dGmo6','zKVdU8oZaq','ucbaWR/dGhtdRq'];a3_0x1bfc=function(){return _0x358055;};return a3_0x1bfc();}function normalizeModuleExport(_0x4f90cf){const _0x3208ae=a3_0x53182b,_0x358be9={'gKnVJ':function(_0x319b32,_0x153978){return _0x319b32!==_0x153978;},'Wyddu':_0x3208ae(0x185,'Dekx'),'DlOCT':function(_0x536f1f,_0x3dfdd0){return _0x536f1f in _0x3dfdd0;},'WkHuR':'default','oFELO':function(_0x423e66,_0x3397c1){return _0x423e66===_0x3397c1;}};if(!_0x4f90cf||_0x358be9['gKnVJ'](typeof _0x4f90cf,_0x358be9[_0x3208ae(0x153,'DyXd')])||!_0x358be9[_0x3208ae(0x183,'o19V')](_0x358be9[_0x3208ae(0x170,'5Pu3')],_0x4f90cf))return _0x4f90cf;const _0xb64ea4=_0x4f90cf,_0x479d32=_0x358be9[_0x3208ae(0x154,'IVsq')](Object[_0x3208ae(0x160,'Azn$')](_0xb64ea4)[_0x3208ae(0x177,'14Q(')],0x1)&&_0x358be9[_0x3208ae(0x172,'2VfN')](_0xb64ea4[_0x3208ae(0x14d,'14Q(')],undefined);if(_0xb64ea4['__esModule']||_0x479d32)return _0xb64ea4[_0x3208ae(0x17b,'g)K5')];return _0x4f90cf;}function loadTsxRequire(){const _0x869018=a3_0x53182b,_0x211c43={'SSnWp':function(_0x2ca3ab,_0x437428){return _0x2ca3ab(_0x437428);},'xsySt':'tsx/cjs/api'};try{const _0x29cb22=_0x211c43[_0x869018(0x167,'pIbK')](requireModule,_0x211c43['xsySt']);return _0x29cb22['require'];}catch{return undefined;}}function loadConfigFile(_0x33486c){const _0xba0710=a3_0x53182b,_0x567ebe={'tfodK':function(_0x316fbf,_0x38d483){return _0x316fbf===_0x38d483;},'Dlrus':_0xba0710(0x159,'%sPh'),'xzqgz':function(_0x4d689e,_0x2e5ac8){return _0x4d689e(_0x2e5ac8);},'JaCnU':function(_0xba1bca){return _0xba1bca();},'qtFoW':function(_0x2ec926,_0x434de5){return _0x2ec926(_0x434de5);},'OpmKu':function(_0x4ddd80,_0x1f1a01,_0x695a0e){return _0x4ddd80(_0x1f1a01,_0x695a0e);},'Suxuo':function(_0x3d3909,_0x1d901a){return _0x3d3909 instanceof _0x1d901a;}},_0x1d5997=a3_0x1171c3[_0xba0710(0x16c,'I(Ii')](_0x33486c)['toLowerCase']();if(_0x567ebe[_0xba0710(0x15f,'0CUh')](_0x1d5997,_0xba0710(0x182,'hU&&')))return JSON[_0xba0710(0x157,'^H*y')](a3_0x5919e9[_0xba0710(0x175,'5ZVf')](_0x33486c,_0x567ebe['Dlrus']));try{return normalizeModuleExport(_0x567ebe[_0xba0710(0x186,'5Pu3')](requireModule,_0x33486c));}catch(_0x579be5){const _0x4f9c31=_0x567ebe['JaCnU'](loadTsxRequire);if(_0x4f9c31)try{return _0x567ebe[_0xba0710(0x179,'cfjn')](normalizeModuleExport,_0x567ebe[_0xba0710(0x15c,'HYIV')](_0x4f9c31,_0x33486c,import.meta.url));}catch(_0x4de68a){throw _0x567ebe[_0xba0710(0x14e,'1e@a')](_0x4de68a,Error)?_0x4de68a:new Error('Failed\x20to\x20load\x20config\x20file\x20'+_0x33486c+':\x20'+_0x567ebe[_0xba0710(0x17a,'WB]4')](String,_0x4de68a));}throw _0x567ebe[_0xba0710(0x16b,'(W4!')](_0x579be5,Error)?_0x579be5:new Error(_0xba0710(0x162,'Azn$')+_0x33486c+':\x20'+_0x567ebe[_0xba0710(0x17a,'WB]4')](String,_0x579be5));}}function resolveConfigPath(_0x2f7290){const _0x3a1bf6=a3_0x53182b,_0x2dccf8={'JGDwu':_0x3a1bf6(0x16d,'HYIV'),'GWxIc':function(_0x5e0c82,_0x5cc6a6){return _0x5e0c82(_0x5cc6a6);}};if(_0x2f7290)return a3_0x1171c3[_0x3a1bf6(0x178,'xinp')](process['cwd'](),_0x2f7290);const _0x41390a=a3_0x1171c3['resolve'](process[_0x3a1bf6(0x169,'vypb')](),DEFAULT_CONFIG_PATH);if(a3_0x5919e9[_0x3a1bf6(0x158,'Azn$')](_0x41390a))return _0x41390a;const _0x37ef3b=a3_0x1171c3[_0x3a1bf6(0x17e,'14Q(')](process[_0x3a1bf6(0x152,'xinp')](),_0x2dccf8['JGDwu']);if(!a3_0x5919e9[_0x3a1bf6(0x166,'%LOH')](_0x37ef3b))return _0x41390a;const _0x5eb79=_0x2dccf8[_0x3a1bf6(0x16a,'7I(6')](loadConfigFile,_0x37ef3b),_0x217198=_0x5eb79[_0x3a1bf6(0x15b,'H^k@')];if(!_0x217198)return _0x41390a;return a3_0x1171c3[_0x3a1bf6(0x148,'sRn[')](_0x217198)?_0x217198:a3_0x1171c3[_0x3a1bf6(0x14a,'3XBg')](process[_0x3a1bf6(0x146,'g)K5')](),_0x217198);}export function loadConfig(_0x2c729a={}){const _0x41b6d7=a3_0x53182b,_0x15a193={'TyClX':function(_0x161a4d,_0x46955d){return _0x161a4d(_0x46955d);},'kjKMP':_0x41b6d7(0x156,'^H*y')},_0x3bc444=_0x15a193['TyClX'](resolveConfigPath,_0x2c729a['configPath']);if(!a3_0x5919e9[_0x41b6d7(0x14c,'xinp')](_0x3bc444))throw new Error(_0x3bc444+_0x41b6d7(0x173,'E($o'));const _0x56d8ce=_0x15a193['TyClX'](loadConfigFile,_0x3bc444),_0xef301c=_0x2c729a[_0x41b6d7(0x181,'321U')]??process.env.NODE_ENV??_0x15a193[_0x41b6d7(0x188,']]q(')],_0x41b96d=_0x56d8ce[_0xef301c];if(!_0x41b96d)throw new Error('Database\x20config\x20for\x20environment\x20\x22'+_0xef301c+'\x22\x20not\x20found\x20in\x20'+_0x3bc444);return _0x41b96d;}
+import fs from "fs";
+import path from "path";
+import { createRequire } from "module";
+const DEFAULT_CONFIG_PATH = path.join("config", "config.json");
+const requireModule = createRequire(import.meta.url);
+function normalizeModuleExport(value) {
+    if (!value || typeof value !== "object" || !("default" in value)) {
+        return value;
+    }
+    const moduleValue = value;
+    const hasOnlyDefaultExport = Object.keys(moduleValue).length === 1 && moduleValue.default !== undefined;
+    if (moduleValue.__esModule || hasOnlyDefaultExport) {
+        return moduleValue.default;
+    }
+    return value;
+}
+function loadTsxRequire() {
+    try {
+        const tsx = requireModule("tsx/cjs/api");
+        return tsx.require;
+    }
+    catch {
+        return undefined;
+    }
+}
+function loadConfigFile(filePath) {
+    const extension = path.extname(filePath).toLowerCase();
+    if (extension === ".json") {
+        return JSON.parse(fs.readFileSync(filePath, "utf8"));
+    }
+    try {
+        return normalizeModuleExport(requireModule(filePath));
+    }
+    catch (requireError) {
+        const tsxRequire = loadTsxRequire();
+        if (tsxRequire) {
+            try {
+                return normalizeModuleExport(tsxRequire(filePath, import.meta.url));
+            }
+            catch (tsxError) {
+                throw tsxError instanceof Error
+                    ? tsxError
+                    : new Error(`Failed to load config file ${filePath}: ${String(tsxError)}`);
+            }
+        }
+        throw requireError instanceof Error
+            ? requireError
+            : new Error(`Failed to load config file ${filePath}: ${String(requireError)}`);
+    }
+}
+function resolveConfigPath(configPath) {
+    if (configPath) {
+        return path.resolve(process.cwd(), configPath);
+    }
+    const defaultConfigPath = path.resolve(process.cwd(), DEFAULT_CONFIG_PATH);
+    if (fs.existsSync(defaultConfigPath)) {
+        return defaultConfigPath;
+    }
+    const sequelizeRcPath = path.resolve(process.cwd(), ".sequelizerc");
+    if (!fs.existsSync(sequelizeRcPath)) {
+        return defaultConfigPath;
+    }
+    const sequelizeRc = loadConfigFile(sequelizeRcPath);
+    const rcConfigPath = sequelizeRc.config;
+    if (!rcConfigPath) {
+        return defaultConfigPath;
+    }
+    return path.isAbsolute(rcConfigPath)
+        ? rcConfigPath
+        : path.resolve(process.cwd(), rcConfigPath);
+}
+export function loadConfig(options = {}) {
+    const configPath = resolveConfigPath(options.configPath);
+    if (!fs.existsSync(configPath)) {
+        throw new Error(`${configPath} not found`);
+    }
+    const config = loadConfigFile(configPath);
+    const env = options.env ?? process.env.NODE_ENV ?? "development";
+    const envConfig = config[env];
+    if (!envConfig) {
+        throw new Error(`Database config for environment "${env}" not found in ${configPath}`);
+    }
+    return envConfig;
+}

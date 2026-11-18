@@ -1,1 +1,92 @@
-function a37_0x177c(_0x550a2d,_0x22c8e1){_0x550a2d=_0x550a2d-0xd4;const _0x2ca0cb=a37_0x1aa8();let _0x3e5b83=_0x2ca0cb[_0x550a2d];if(a37_0x177c['SHgVCr']===undefined){var _0x463b7f=function(_0x4773b3){const _0xed5729='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x3fba7f='',_0x5c85d9='',_0x5fa0c4=_0x3fba7f+_0x463b7f,_0x7e0341=(''+function(){return 0x0;})['indexOf']('\x0a')!==-0x1;for(let _0x19a8fd=0x0,_0x2c714c,_0x2ceb4b,_0x3a8e3e=0x0;_0x2ceb4b=_0x4773b3['charAt'](_0x3a8e3e++);~_0x2ceb4b&&(_0x2c714c=_0x19a8fd%0x4?_0x2c714c*0x40+_0x2ceb4b:_0x2ceb4b,_0x19a8fd++%0x4)?_0x3fba7f+=_0x7e0341||_0x5fa0c4['charCodeAt'](_0x3a8e3e+0xa)-0xa!==0x0?String['fromCharCode'](0xff&_0x2c714c>>(-0x2*_0x19a8fd&0x6)):_0x19a8fd:0x0){_0x2ceb4b=_0xed5729['indexOf'](_0x2ceb4b);}for(let _0x2b907c=0x0,_0x53d561=_0x3fba7f['length'];_0x2b907c<_0x53d561;_0x2b907c++){_0x5c85d9+='%'+('00'+_0x3fba7f['charCodeAt'](_0x2b907c)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x5c85d9);};const _0x270cb1=function(_0x35b0e1,_0x320dd5){let _0x583039=[],_0xe8ff17=0x0,_0x116422,_0x2d7a00='';_0x35b0e1=_0x463b7f(_0x35b0e1);let _0x17088b;for(_0x17088b=0x0;_0x17088b<0x100;_0x17088b++){_0x583039[_0x17088b]=_0x17088b;}for(_0x17088b=0x0;_0x17088b<0x100;_0x17088b++){_0xe8ff17=(_0xe8ff17+_0x583039[_0x17088b]+_0x320dd5['charCodeAt'](_0x17088b%_0x320dd5['length']))%0x100,_0x116422=_0x583039[_0x17088b],_0x583039[_0x17088b]=_0x583039[_0xe8ff17],_0x583039[_0xe8ff17]=_0x116422;}_0x17088b=0x0,_0xe8ff17=0x0;for(let _0xf21580=0x0;_0xf21580<_0x35b0e1['length'];_0xf21580++){_0x17088b=(_0x17088b+0x1)%0x100,_0xe8ff17=(_0xe8ff17+_0x583039[_0x17088b])%0x100,_0x116422=_0x583039[_0x17088b],_0x583039[_0x17088b]=_0x583039[_0xe8ff17],_0x583039[_0xe8ff17]=_0x116422,_0x2d7a00+=String['fromCharCode'](_0x35b0e1['charCodeAt'](_0xf21580)^_0x583039[(_0x583039[_0x17088b]+_0x583039[_0xe8ff17])%0x100]);}return _0x2d7a00;};a37_0x177c['lfwAbB']=_0x270cb1,a37_0x177c['uQFLvE']={},a37_0x177c['SHgVCr']=!![];}const _0x1aa88d=_0x2ca0cb[0x0];a37_0x177c['XSzXzB']!==_0x1aa88d&&(a37_0x177c['uQFLvE']={},a37_0x177c['XSzXzB']=_0x1aa88d);const _0x177ca8=a37_0x177c['uQFLvE'][_0x550a2d];if(_0x177ca8===undefined){if(a37_0x177c['oeIlEA']===undefined){const _0x1c698c=function(_0x57605d){this['YmYIGO']=_0x57605d,this['YrSLvy']=[0x1,0x0,0x0],this['SNUCUX']=function(){return'newState';},this['xMSTZx']='\x5c\x77\x2b\x20\x2a\x5c\x28\x5c\x29\x20\x2a\x7b\x5c\x77\x2b\x20\x2a',this['mlCGsg']='\x5b\x27\x7c\x22\x5d\x2e\x2b\x5b\x27\x7c\x22\x5d\x3b\x3f\x20\x2a\x7d';};_0x1c698c['prototype']['LLruni']=function(){const _0x3167e2=new RegExp(this['xMSTZx']+this['mlCGsg']),_0x45c06b=_0x3167e2['test'](this['SNUCUX']['toString']())?--this['YrSLvy'][0x1]:--this['YrSLvy'][0x0];return this['ImZLIS'](_0x45c06b);},_0x1c698c['prototype']['ImZLIS']=function(_0x5bfacb){if(!Boolean(~_0x5bfacb))return _0x5bfacb;return this['GLLOAw'](this['YmYIGO']);},_0x1c698c['prototype']['GLLOAw']=function(_0x12a48f){for(let _0x8f3585=0x0,_0x51e339=this['YrSLvy']['length'];_0x8f3585<_0x51e339;_0x8f3585++){this['YrSLvy']['push'](Math['round'](Math['random']())),_0x51e339=this['YrSLvy']['length'];}return _0x12a48f(this['YrSLvy'][0x0]);},(''+function(){return 0x0;})['indexOf']('\x0a')===-0x1&&new _0x1c698c(a37_0x177c)['LLruni'](),a37_0x177c['oeIlEA']=!![];}_0x3e5b83=a37_0x177c['lfwAbB'](_0x3e5b83,_0x22c8e1),a37_0x177c['uQFLvE'][_0x550a2d]=_0x3e5b83;}else _0x3e5b83=_0x177ca8;return _0x3e5b83;}const a37_0x4a32cf=a37_0x177c;(function(_0x31f9a1,_0x4932b0){const _0x523412=a37_0x177c,_0x50a6ca=_0x31f9a1();while(!![]){try{const _0x5c9c0d=-parseInt(_0x523412(0x101,'IY9L'))/0x1*(-parseInt(_0x523412(0xe5,'&FkU'))/0x2)+-parseInt(_0x523412(0xd4,'$njt'))/0x3+-parseInt(_0x523412(0xf4,'UGTX'))/0x4+parseInt(_0x523412(0x103,'&FkU'))/0x5*(-parseInt(_0x523412(0xf2,'$njt'))/0x6)+-parseInt(_0x523412(0xe8,'$pZW'))/0x7*(-parseInt(_0x523412(0x104,'OQ5Y'))/0x8)+-parseInt(_0x523412(0xdd,'&KqH'))/0x9*(parseInt(_0x523412(0xfd,'ewz8'))/0xa)+-parseInt(_0x523412(0xde,'$njt'))/0xb*(-parseInt(_0x523412(0xdc,'PrPD'))/0xc);if(_0x5c9c0d===_0x4932b0)break;else _0x50a6ca['push'](_0x50a6ca['shift']());}catch(_0x556963){_0x50a6ca['push'](_0x50a6ca['shift']());}}}(a37_0x1aa8,0x98acb));const a37_0x463b7f=(function(){let _0x13707a=!![];return function(_0x512b06,_0x416e08){const _0x358daf=_0x13707a?function(){const _0x14e95e=a37_0x177c;if(_0x416e08){const _0x4280ff=_0x416e08[_0x14e95e(0xf1,'enZP')](_0x512b06,arguments);return _0x416e08=null,_0x4280ff;}}:function(){};return _0x13707a=![],_0x358daf;};}()),a37_0x3e5b83=a37_0x463b7f(this,function(){const _0x469a2b=a37_0x177c,_0x24af3d={'cYTcH':function(_0x49822a,_0x38f2b8){return _0x49822a!==_0x38f2b8;},'MazhW':_0x469a2b(0x10d,'7Duw')};if(_0x24af3d['cYTcH'](a37_0x3e5b83['bind']()['toString']()[_0x469a2b(0xf7,'V2rD')]('\x0a'),-0x1))return;return a37_0x3e5b83['toString']()[_0x469a2b(0xdf,'V2rD')](_0x469a2b(0x10e,'l(eR'))['toString']()['constructor'](a37_0x3e5b83)[_0x469a2b(0xee,'(YUh')](_0x24af3d[_0x469a2b(0x111,'OMGq')]);});a37_0x3e5b83();import{InventoryManagementService}from'./InventoryManagementService/im.service.js';function a37_0x1aa8(){const _0x4a44dd=['wNhcK8kXefpcLKBcUxG9ga','oCozW5ddJmkMWPpcI8kV','WOCbpSk/Dq/dUxrm','WOtcNhFcPZPK','pmoyW6FdJmkeWR3cH8kT','W5LOumkuvq','W6SSimoauW','W4uyjSohBdDEB8k/W5JcOmkbW7q','pCougWe6kq','dgWpgmkGW5hcJae','W6hcNhOAqry','tvtcJCkqW4e','WQSaqCk7W41UvJy','rSkZACkGW44oBq','D8oDW5RdPMhcRq','WPtcLNpcPZPP','W6RcT0JcQNC','aSoPW4riWQPBs8kMw8oeW70DyCkIWPBcJ8kbW4ZcUHNdMCocWO/cR8oHW57cImk9ySkOW4HBdu9FWQr4W4z8WQ7dHXBdV8kmnvxdHSoop8o1W7bRCaXabLO','ASonW5BdTMFcTW','W5pcNKRcSvG+','W4/cIJatrWpdICkkW4hdGqOoW63dPrHDDCoBW5aHWPddISkHaKGQWO3dRbeTeSk4W7pdU8kd','x8oTWP15yG','WOLaECkwCIRdGq','xmk/WOZcOCkYW6O','WQfAoColj2VcImkKW5vBbhpcIq','qSoIW4bBWQXb','W40WemoGW7hdS8o0rmo1mSkaWQ4','WP7cL3lcScfdlq','WRxcJCk/wCopW5VcPL7cNSojl8oCgW','tvRdNG5uzG','f1xdG8oLhrSlWOldImowB8kyd09DWR0','uLFcLCkgW4C1','W4/dJIW','da7cIf8im8opumkxWRVcQ20','vupcTslcLCoS','WPlcSx3cLSoogSo9nSkIzZb8WPpdJ8k8W5fnm8ksW7y','W4PfrmkRW4e','WRZdIIrmeqRdVCk6WPldLG0','W7RcMmoEcMZdSW','dwLhzmoBWOhdVtJcUSkjW5rGFW','fmkWWPmiW78nsCkSFConWR8d','gCk7DCkIW4ibDCkmmmoUWPFcT8kRpSkIW5VdTN5hg8o+W6fdWRJcIXFcKqNdP8oZlrL6ytTFWR/cTLVcLKtdGmoYfuldPSk/WRWDi8oSW5zNoCoT','d1iVW6q','pLNdMCokaG','W6tcL8kFd0e8kW','WO1LumkGWQBcQ8oQA8ot','mWfXdG','bmkMg1K0','ALa8tSkQW4xcKw9Iy8oN','WPLcB8khnhGqnmohWOxdPmog','E8kjxK10CHdcTCoHWPZdQY8','lNldISoVna','WRhcISkllK8D','WQW8A8oBva','WOW0FW','WRu5W6q','xfNcK8kmW4CGW4jHW6ddN8kdx8o6WRS1DeP4','osxdGCk8W58','ENxcG8o3WOGxdGldGCoQWOVcHG','uxlcLmo+saBcJLNcNq','jc3dNq','xmo+W67dOe8','gmoDWR4','WO0doSoYlvBcRKDoW7vifmo4','deKUW7KKvG','WO7cOxpcKCochG','fKfkW7VdSa','WQS4W6nbD3dcI0/cRSoGuCogAg4','wK3dGcvR','q8k8WPtcT8k0','DConW5NdO3dcTW'];a37_0x1aa8=function(){return _0x4a44dd;};return a37_0x1aa8();}import*as a37_0x3fdf73 from'zod';const PurchaseId=a37_0x3fdf73[a37_0x4a32cf(0xf3,'TSCS')]({'id':a37_0x3fdf73['coerce'][a37_0x4a32cf(0xe4,'l(eR')]()[a37_0x4a32cf(0x112,'OMGq')](0x1)}),PurchaseOrderId=a37_0x3fdf73[a37_0x4a32cf(0xf5,'OQ5Y')]({'purchaseOrderId':a37_0x3fdf73[a37_0x4a32cf(0x110,'i7)V')]['number']()[a37_0x4a32cf(0x11a,'raNj')](0x1)}),SalesOrderId=a37_0x3fdf73['object']({'salesOrderId':a37_0x3fdf73['coerce'][a37_0x4a32cf(0xd6,'nrif')]()['min'](0x1)}),Id=PurchaseId,StockTransfer=a37_0x3fdf73[a37_0x4a32cf(0xe6,'IY9L')]({'productId':a37_0x3fdf73[a37_0x4a32cf(0xef,'M##0')][a37_0x4a32cf(0xea,'(YUh')]()[a37_0x4a32cf(0x113,'kc1E')](0x1),'sourceWarehouseId':a37_0x3fdf73[a37_0x4a32cf(0xfe,')39@')]['number']()[a37_0x4a32cf(0x118,'GLx(')](0x1),'targetWarehouseId':a37_0x3fdf73[a37_0x4a32cf(0xeb,'V2rD')]['number']()['min'](0x1),'quantity':a37_0x3fdf73[a37_0x4a32cf(0x102,'w#(w')]['number']()[a37_0x4a32cf(0xfc,'1OXm')](0x1)});function updateSchema(_0x40d5af){const _0x36f774=a37_0x4a32cf,_0x50acfc={'HWgbn':_0x36f774(0xf0,'IY9L')};return a37_0x3fdf73[_0x36f774(0xfb,'H7MW')](_0x40d5af)[_0x36f774(0xe9,'2ys6')]()[_0x36f774(0xd5,'dAiu')]()[_0x36f774(0xf9,'ewz8')](_0x2bfd6f=>Object[_0x36f774(0x10a,']SkV')](_0x2bfd6f)[_0x36f774(0xdb,'(YUh')]>0x0,{'message':_0x50acfc['HWgbn']});}function buildInventoryManagementRoutes(_0x3e8c82,_0x4019b0){const _0x2ba3af=a37_0x4a32cf,_0x1d3e94={'ZFgiL':_0x2ba3af(0x106,'dAiu'),'eVNIv':function(_0x3c0b1c,_0xe7832f){return _0x3c0b1c+_0xe7832f;},'ESaNd':'/inventory-management/purchase-orders/:purchaseOrderId/receive','PqFzt':function(_0x4b4e9b,_0x276db0){return _0x4b4e9b+_0x276db0;},'UcXsz':_0x2ba3af(0xed,'OQ5Y'),'EVYdK':function(_0x4a8ff2,_0x3fb7ed){return _0x4a8ff2+_0x3fb7ed;},'fZXQJ':'/inventory-management/sales-orders/:salesOrderId/ship','erxBQ':_0x2ba3af(0x105,'2ys6'),'JmtLz':'/inventory-management/stock/transfer'},_0x3d9f4c=new InventoryManagementService(_0x3e8c82[_0x2ba3af(0x109,'U]F]')]);return[{'method':_0x1d3e94['ZFgiL'],'path':_0x1d3e94['eVNIv'](_0x4019b0,_0x1d3e94['ESaNd']),'handler':({params:_0x43eccc})=>{const _0x60bb5e=_0x2ba3af,{purchaseOrderId:_0x13cde8}=PurchaseOrderId[_0x60bb5e(0xd7,')bB1')](_0x43eccc);return _0x3d9f4c[_0x60bb5e(0xff,'nrif')](_0x13cde8);}},{'method':_0x1d3e94[_0x2ba3af(0x10f,'XUdn')],'path':_0x1d3e94[_0x2ba3af(0x100,'$pZW')](_0x4019b0,_0x1d3e94[_0x2ba3af(0x10b,'p08B')]),'handler':({params:_0x27d99e})=>{const _0x5a29f8=_0x2ba3af,{salesOrderId:_0x3863bc}=SalesOrderId['parse'](_0x27d99e);return _0x3d9f4c[_0x5a29f8(0x114,'H7MW')](_0x3863bc);}},{'method':_0x1d3e94[_0x2ba3af(0xec,'M##0')],'path':_0x1d3e94[_0x2ba3af(0x119,'(YUh')](_0x4019b0,_0x1d3e94[_0x2ba3af(0xe1,'$njt')]),'handler':({params:_0x470fb5})=>{const _0x1eae65=_0x2ba3af,{salesOrderId:_0x33a1fa}=SalesOrderId[_0x1eae65(0xe7,'H7MW')](_0x470fb5);return _0x3d9f4c[_0x1eae65(0xd8,'kc1E')](_0x33a1fa);}},{'method':_0x1d3e94[_0x2ba3af(0xe2,'7Duw')],'path':_0x1d3e94['EVYdK'](_0x4019b0,_0x1d3e94[_0x2ba3af(0xd9,'ewz8')]),'handler':({params:_0x4c61fc})=>{const _0x146171=_0x2ba3af,{salesOrderId:_0xc32c61}=SalesOrderId[_0x146171(0xda,'TSCS')](_0x4c61fc);return _0x3d9f4c[_0x146171(0xfa,'XUdn')](_0xc32c61);}},{'method':_0x1d3e94['ZFgiL'],'path':_0x4019b0+_0x1d3e94[_0x2ba3af(0x107,'XUdn')],'handler':({body:_0x29ec83})=>{const _0x364bea=_0x2ba3af,{productId:_0x51c60a,sourceWarehouseId:_0x3ea953,targetWarehouseId:_0x4b5611,quantity:_0xc08e9e}=StockTransfer[_0x364bea(0x115,'GLx(')](_0x29ec83);return _0x3d9f4c[_0x364bea(0xe3,'7Duw')](_0x51c60a,_0x3ea953,_0x4b5611,_0xc08e9e);}}];}
+import { InventoryManagementService } from "./InventoryManagementService/im.service.js";
+import * as z from "zod";
+const PurchaseId = z.object({
+    id: z.coerce.number().min(1),
+});
+const PurchaseOrderId = z.object({
+    purchaseOrderId: z.coerce.number().min(1),
+});
+const SalesOrderId = z.object({
+    salesOrderId: z.coerce.number().min(1),
+});
+const Id = PurchaseId;
+const StockTransfer = z.object({
+    productId: z.coerce.number().min(1),
+    sourceWarehouseId: z.coerce.number().min(1),
+    targetWarehouseId: z.coerce.number().min(1),
+    quantity: z.coerce.number().min(1),
+});
+function updateSchema(shape) {
+    return z
+        .object(shape)
+        .partial()
+        .strict()
+        .refine((value) => Object.keys(value).length > 0, {
+        message: "At least one field must be provided",
+    });
+}
+// function buildPurchaseOrderItemRoutes(defaultPath: string): RouteDefinition[] {
+//   return [
+//     ...createCrudRoutes({
+//       prefix: defaultPath + "/purchase-order-items",
+//       service: purchaseOrderItemService,
+//       createBody: (body) => PurchaseOrderItemCreateBody.parse(body),
+//       updateBody: (body) => PurchaseOrderItemUpdateBody.parse(body),
+//     }),
+//     {
+//       method: "get",
+//       path: defaultPath + "/purchase-order-items/by-order/:orderId",
+//       handler: ({ params }) => {
+//         const { orderId } = OrderId.parse(params);
+//         return purchaseOrderItemService.findByOrder(orderId);
+//       },
+//     },
+//   ];
+// }
+function buildInventoryManagementRoutes(db, defaultPath) {
+    const service = new InventoryManagementService(db.sequelize);
+    return [
+        {
+            method: "post",
+            path: defaultPath +
+                "/inventory-management/purchase-orders/:purchaseOrderId/receive",
+            handler: ({ params }) => {
+                const { purchaseOrderId } = PurchaseOrderId.parse(params);
+                return service.receivePurchaseOrder(purchaseOrderId);
+            },
+        },
+        {
+            method: "post",
+            path: defaultPath +
+                "/inventory-management/sales-orders/:salesOrderId/allocate",
+            handler: ({ params }) => {
+                const { salesOrderId } = SalesOrderId.parse(params);
+                return service.allocateSalesOrder(salesOrderId);
+            },
+        },
+        {
+            method: "post",
+            path: defaultPath + "/inventory-management/sales-orders/:salesOrderId/ship",
+            handler: ({ params }) => {
+                const { salesOrderId } = SalesOrderId.parse(params);
+                return service.shipSalesOrder(salesOrderId);
+            },
+        },
+        {
+            method: "post",
+            path: defaultPath + "/inventory-management/sales-orders/:salesOrderId/cancel",
+            handler: ({ params }) => {
+                const { salesOrderId } = SalesOrderId.parse(params);
+                return service.cancelSalesOrder(salesOrderId);
+            },
+        },
+        {
+            method: "post",
+            path: defaultPath + "/inventory-management/stock/transfer",
+            handler: ({ body }) => {
+                const { productId, sourceWarehouseId, targetWarehouseId, quantity } = StockTransfer.parse(body);
+                return service.transferStock(productId, sourceWarehouseId, targetWarehouseId, quantity);
+            },
+        },
+    ];
+}

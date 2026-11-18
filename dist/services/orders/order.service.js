@@ -1,1 +1,367 @@
-const a34_0x490546=a34_0x41a5;(function(_0x55f2dd,_0x3a2a23){const _0x2ff648=a34_0x41a5,_0x4c8b90=_0x55f2dd();while(!![]){try{const _0x11c3de=-parseInt(_0x2ff648(0x228,'UeLC'))/0x1+parseInt(_0x2ff648(0x21d,'#9gX'))/0x2*(-parseInt(_0x2ff648(0x237,'!uZb'))/0x3)+-parseInt(_0x2ff648(0x22e,'R5(l'))/0x4+-parseInt(_0x2ff648(0x1ec,'uNc0'))/0x5*(-parseInt(_0x2ff648(0x200,'UB$5'))/0x6)+parseInt(_0x2ff648(0x219,'PzR9'))/0x7*(-parseInt(_0x2ff648(0x203,'%AXz'))/0x8)+-parseInt(_0x2ff648(0x213,'2tcn'))/0x9*(parseInt(_0x2ff648(0x21c,'tWX7'))/0xa)+parseInt(_0x2ff648(0x231,'X]hP'))/0xb*(parseInt(_0x2ff648(0x1fd,']nL%'))/0xc);if(_0x11c3de===_0x3a2a23)break;else _0x4c8b90['push'](_0x4c8b90['shift']());}catch(_0x90fc92){_0x4c8b90['push'](_0x4c8b90['shift']());}}}(a34_0x3269,0xc4205));const a34_0x1bca68=(function(){let _0x1fe2df=!![];return function(_0xe9c5f8,_0x6c9933){const _0x1ddae6=_0x1fe2df?function(){if(_0x6c9933){const _0x4ba91d=_0x6c9933['apply'](_0xe9c5f8,arguments);return _0x6c9933=null,_0x4ba91d;}}:function(){};return _0x1fe2df=![],_0x1ddae6;};}()),a34_0x4b4542=a34_0x1bca68(this,function(){const _0x562a08=a34_0x41a5,_0x14775b={'kLBrr':function(_0x5eefe9,_0x5aa67e){return _0x5eefe9!==_0x5aa67e;},'XckLg':_0x562a08(0x1f5,'CwRX')};if(_0x14775b[_0x562a08(0x226,'v[ep')](a34_0x4b4542[_0x562a08(0x223,'CJ[V')]()['toString']()[_0x562a08(0x208,'UeLC')]('\x0a'),-0x1))return;return a34_0x4b4542[_0x562a08(0x220,'[oIB')]()['search'](_0x14775b[_0x562a08(0x206,'DI$i')])['toString']()[_0x562a08(0x1fa,'1wx$')](a34_0x4b4542)[_0x562a08(0x20c,'!106')](_0x14775b[_0x562a08(0x1e3,'3yIV')]);});a34_0x4b4542();import{Op,QueryTypes}from'sequelize';function a34_0x41a5(_0xc2a42c,_0x2f3f52){_0xc2a42c=_0xc2a42c-0x1e1;const _0x323383=a34_0x3269();let _0x4b4542=_0x323383[_0xc2a42c];if(a34_0x41a5['LbFJht']===undefined){var _0x1bca68=function(_0x852581){const _0x2c9bb5='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x597e8c='',_0x303449='',_0x1ebc73=_0x597e8c+_0x1bca68,_0x35fa9e=(''+function(){return 0x0;})['indexOf']('\x0a')!==-0x1;for(let _0x18595a=0x0,_0x80c911,_0x2acd4e,_0x15cea1=0x0;_0x2acd4e=_0x852581['charAt'](_0x15cea1++);~_0x2acd4e&&(_0x80c911=_0x18595a%0x4?_0x80c911*0x40+_0x2acd4e:_0x2acd4e,_0x18595a++%0x4)?_0x597e8c+=_0x35fa9e||_0x1ebc73['charCodeAt'](_0x15cea1+0xa)-0xa!==0x0?String['fromCharCode'](0xff&_0x80c911>>(-0x2*_0x18595a&0x6)):_0x18595a:0x0){_0x2acd4e=_0x2c9bb5['indexOf'](_0x2acd4e);}for(let _0xdecd48=0x0,_0x3d5345=_0x597e8c['length'];_0xdecd48<_0x3d5345;_0xdecd48++){_0x303449+='%'+('00'+_0x597e8c['charCodeAt'](_0xdecd48)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x303449);};const _0x5000b3=function(_0x212258,_0x1af5e8){let _0x2b22c8=[],_0x1e5c79=0x0,_0xa1a61b,_0x59d632='';_0x212258=_0x1bca68(_0x212258);let _0x16c643;for(_0x16c643=0x0;_0x16c643<0x100;_0x16c643++){_0x2b22c8[_0x16c643]=_0x16c643;}for(_0x16c643=0x0;_0x16c643<0x100;_0x16c643++){_0x1e5c79=(_0x1e5c79+_0x2b22c8[_0x16c643]+_0x1af5e8['charCodeAt'](_0x16c643%_0x1af5e8['length']))%0x100,_0xa1a61b=_0x2b22c8[_0x16c643],_0x2b22c8[_0x16c643]=_0x2b22c8[_0x1e5c79],_0x2b22c8[_0x1e5c79]=_0xa1a61b;}_0x16c643=0x0,_0x1e5c79=0x0;for(let _0x34bd63=0x0;_0x34bd63<_0x212258['length'];_0x34bd63++){_0x16c643=(_0x16c643+0x1)%0x100,_0x1e5c79=(_0x1e5c79+_0x2b22c8[_0x16c643])%0x100,_0xa1a61b=_0x2b22c8[_0x16c643],_0x2b22c8[_0x16c643]=_0x2b22c8[_0x1e5c79],_0x2b22c8[_0x1e5c79]=_0xa1a61b,_0x59d632+=String['fromCharCode'](_0x212258['charCodeAt'](_0x34bd63)^_0x2b22c8[(_0x2b22c8[_0x16c643]+_0x2b22c8[_0x1e5c79])%0x100]);}return _0x59d632;};a34_0x41a5['HBPXJo']=_0x5000b3,a34_0x41a5['zzGDAj']={},a34_0x41a5['LbFJht']=!![];}const _0x32699e=_0x323383[0x0];a34_0x41a5['TusgIE']!==_0x32699e&&(a34_0x41a5['zzGDAj']={},a34_0x41a5['TusgIE']=_0x32699e);const _0x41a501=a34_0x41a5['zzGDAj'][_0xc2a42c];if(_0x41a501===undefined){if(a34_0x41a5['plrGnn']===undefined){const _0x29aaea=function(_0x54742c){this['aPBzGJ']=_0x54742c,this['ZKdxvr']=[0x1,0x0,0x0],this['sjmreo']=function(){return'newState';},this['DRHaLe']='\x5c\x77\x2b\x20\x2a\x5c\x28\x5c\x29\x20\x2a\x7b\x5c\x77\x2b\x20\x2a',this['otLLiY']='\x5b\x27\x7c\x22\x5d\x2e\x2b\x5b\x27\x7c\x22\x5d\x3b\x3f\x20\x2a\x7d';};_0x29aaea['prototype']['JOXhDX']=function(){const _0xe4dca3=new RegExp(this['DRHaLe']+this['otLLiY']),_0x2f1b20=_0xe4dca3['test'](this['sjmreo']['toString']())?--this['ZKdxvr'][0x1]:--this['ZKdxvr'][0x0];return this['wVBhHH'](_0x2f1b20);},_0x29aaea['prototype']['wVBhHH']=function(_0x5e3689){if(!Boolean(~_0x5e3689))return _0x5e3689;return this['mpptKr'](this['aPBzGJ']);},_0x29aaea['prototype']['mpptKr']=function(_0x480dd7){for(let _0x590e59=0x0,_0x5c9443=this['ZKdxvr']['length'];_0x590e59<_0x5c9443;_0x590e59++){this['ZKdxvr']['push'](Math['round'](Math['random']())),_0x5c9443=this['ZKdxvr']['length'];}return _0x480dd7(this['ZKdxvr'][0x0]);},(''+function(){return 0x0;})['indexOf']('\x0a')===-0x1&&new _0x29aaea(a34_0x41a5)['JOXhDX'](),a34_0x41a5['plrGnn']=!![];}_0x4b4542=a34_0x41a5['HBPXJo'](_0x4b4542,_0x2f3f52),a34_0x41a5['zzGDAj'][_0xc2a42c]=_0x4b4542;}else _0x4b4542=_0x41a501;return _0x4b4542;}function a34_0x3269(){const _0x343107=['umk6W6HWW4KHWOyyWQ1+W7xcO2tcONK','b8o6WQT7WPO+vZpdSGHPxXBdTq','c0PPWQhdQCk7WQCXWQBdULS','lCkXlCkNjsddHNa','lmodW6pdVG','WQuFWPNdJSo6W5xdRhtdLJG','W6RdKCo6WQxdSq','xxK8W5ZdSa','W5erWPddM2v0W4FdGSoNi0OWW4riW5m','bSkYcSkIWQG','bmovW7VdMSkQ','rGnsWQVdOq','ywhdOXCH','W6tdK8odWPBdS8k4W64hWQJdSSkYW7uFEW','W7VcSSouW6zt','WQWeWPpdJ8okW6xdJgJdIY4','W5/cUmk+WPhcRGpdMa','W4WSW4e3WQfF','W644BmkQ','cJpcHZZdKmkxCa','W7FcM8oVd8oAka','jSkhsmkqqComv8ozW4eZWRL7WRC4','W4NcIHFdUtxcIHueWOu','hSkShmkdW4a','WPaZWRVdR8o7W7G','jsDuWQyqW7BdKdRcOGtdQGldPCkvqbv1WR3dSSoKWQCZiW','WPjrW4tcJYzLW6ZdHmopnNC','WPRcOmkaWPZcUthdQwdcJ1a','W63dOLj0W5acCmonj8oWgqu','DZH3','W7BdLCozWPpdKa','W6xcHCoWW6DmW5pcOY90WO4f','nCk+WRePpCkGWRNcOa','WRKvWQNdM8oRWQdcTwNcGGq/','whmfW6ZdMdiqW7L7aCo3WR/dJIaYW4TVBCoXWP0','W4KHWR7dVSoWWOZdL3/dGJG7qmojsSowWOeTkSoZgSo2W7NdGfNdPwrBWQ3dUmo3wSkbWQ4aW60ihCkRcKfpkCkcWPGpWRldV8oQW7bEn0qYENhcKa0DBSo+W6C9W5lcHMyhbCkRW5FcPmkLE8kvAmkeyeFdOb5peCkAW5PUrSkSW5ZdKCkjW7vvWPpcJMBdOKxdLmoPW5xdM8oKccxdP8olWRyLELdcPwdcJmkWW7WmWRhdM8kiW4xdSCkAWOpcJaHWWRyRjd7dLaRdQmoGWO0rW4VdQ8ofE8kWw8o/mCoUb8oIW7mpWR8HDrRdM0pcS8kGWP7dVexdUSo+sc/cHvbyh1hcMSkIh0T2W7ZcSbitcxDHghpdGmo2WPKfWOVcSLtcShBdQbb/m8kfCSo2W7TMxmoFieOeWQWsWRdcUCk6pM7cMLBdGgFcUmorW6BcNCkTjvibnqpcQmoNWOFdImk0hvpcHSoDfqfnA8kZFu4CW6qQeImzemk7W6tdNchcUmo8s0OZuCo2Df3cUXVcVa/dNCoHDM9iWP7dSf7dR8o+bmkqW5pcSSojdCk5WOqTlH7dP8oouCkLWPNdKLDiWRGgimkzobKAhNmKW5aGrW4Gc8kjDmo5e19SWPxcG2BdMSkhWPeneLnvFSkUW5lcP8oAEsLsrCoovcJcVwPRWOL7bXbkW68Qa8obtmkGWPPGW7xdPCovqCkFyCoAW4DhWQXcuSolW6SxmeNcSuiYzCo3BrRcJCk/WPddNSoUW4WfWRnTWQuVB8oIWRBcGtaYW7xdIGpcGSk8jeddVmompConWR/dSfDsW5bJWRz8lmoFEtXquSo1W69caaOCprddLJHwW6rlxmkfWQVcPmotymkPtCkkW5RdS8kQWP9oW4Otp8ohtmkxfHdcTaVcJs3cICkFW5NdLSohpCoinKNdQeVcVCk3WQLBW6VdRq3dPCkYimkMomoMxCoxc8oyhaVdUe3dRmksWQuTW5ZcNSoslSo3ngNcTwLAoSoaiqZcH8ouWOpcN8oIWO8HzCk2WOZdPqfAm8ocbvSBW51lAcNdVrTMwZBcNmkijq7cKmoBWORcQHTNW7/dKMHuW4ClWQPsAtbjW69rW6WDAxZdPbuZW7LbW6SFW6byWRfbWQpcUxrUW4juz3/dJSk/xSkCsCkBWO7dQmoeWRFdHCkFW63dO3ldQay7oCklWQKyWR48W7hcGLlcRs3dVCohWQ3dV8oSBcP2WOZcN3VcSSkwsMNcH3ScmSk6rGJdHLzKsd0eW7yDWPZdNxCwc8oPW5K/W7KoicaEW4uMWQtdM8oHW5ldGu1dgYRdIgFdQCk5WRuCW7atWPtdTh3dLWezW5qBWQrncHrUWOLcWRfseCoImmkFWQNdUsKoWPLQoCkvW4zYaCkbWOFcOmoRW6eQeuKJWQD8WPBdSCoGWR1GCSkVwN3dLwpdQc0jWO0my1yLWP4Zs3KaW7NdI2lcNCo9CmorxCkvW7j5WQ7cN8oAuajPemkvWOT5hCo8F3dcLaRcM8kaW43cLCk8WOfOfHeqW4ZcK8kBj8o5W4W/xZhcT24BWP/cIxpcUmoKc8kpAhDlWRFdSufTeCodW6RdPSkhWRhdGSkoEMldKuuuWQ0IW4FcG1WDW7T+a8oIWPJcTKVdRW4AWPpdKmk2dghcVdm/WP9Ko8o5uCk3kW','ESoUC8oWu2ZcOY3cRSkdmdlcP8km','W7dcTCo3W61qFZS','CMtdGXCzWP5Tx2pdQLFdPs0','WRRcGSkBW4hcHmo6W7CXWPZdR8kKW4a','dwhdOqtdHCknvXRdIa','r8k5W746W5C','hmoEp8kVge4WW67dImkJW4C','WQPGACkGW7bLnmkHWRiFda','WQOpWRtdGa','WQJdMeZdJbS','WRn8WOv2W7vTFCoqWQxdHmoFeI3cO0FcN8oqsSkaWP7dOCkIW67cTCkFWR7cNmoKBcHzWQRcI8k0BJeCWPxdU8kru38/WOf5cedcQmo5eX5xWPxcR0NcG8oyW5vtp2SSW5bIDNWlwIvSnmoTWQFcH8odWRVdPtPOatXqW64UWPNdVgFcQauSn8oGjSoapWJcSCoOmf9RW4WDW7bcW7dcQrhcK8kFWQBdHb3cMXhdKCoiWOZdPNrUWQKboXtdObTkqwqMWONcO1H0W7NcUZTFj8ktWRNdRwFcSSoAW6eltYlcU8kfW5XwFmkSW5jvWPdcQ8kEWRLVoCosxWZdVrhdT0FdRSoMzWreCLNdVCk+aSo/W7VcLXPgW6JcHuv4pdZdJmkAW6TLW6tdKmk7nZ3cSCkXzmoOW4BdQrG8pGVcNfVdNCo/ysykpGNdJmotWRqaWRxdICoeWRXWymoFWOvqfgRdTSk+mhb/gSoTWONdNSogWPZcH01cBSorW6JcUKFcRrRcHmo3B8oDehpdPYL8AmoctvOLFmksWOddJmoke155WOhdSsZcMmoTwaaPlI8UEJeuWQmWW5ZcRSogW5VdUmkcWPaMlCo4mej3W4uaz8k6zmoYWOGpWQKoWPLwWPdcGhXLmmkNsSkTBCk+WP9IW6Lnfmo4W5PntSoPEXVdQmkhlK1turWycCoVW4xcJmoQhSkviapdN8ovlZb5eCo9WOldUbJdSCkDhXyWuCoKWONcObeIWONcH8o9W7JdRv9AhLiRW4hcNNSUomopcuHpd8oVxgxdUqjWW6nmhKPTorlcNXFcUxxdLIbjW4GWWORcP8oHWR/cPSoovdZcL8khzq5FeSoiWQhcMvSIw8oFjCkrWQWzCxBdGIpdNCkxWO3cOrpdNLVdVmoRW4ZcJ2DDp8kTimoSqdvcwGBdJSkdDJG+u8k9W4z9WPtcUCkWW4FdOwZcMCooW795i8kYW5JcMSoyW7JcJSkhmXC7Cd4gWRvCWRFdNZpdP2iTW4KebY7cUvdcH8oMBtKJW45+W4RdVCkYFqhdNCk4W4tdLg4geSoEEKtcImo6bCoqW63dNKPmWPxcUfZdTNpcUCkeWOTBWO7dOdqHz1DpwCoMWO87W7CLW7xdR0/cSCoiyu7dVCopWOFcSCkNx8oMWOeBymkxW5OFwMXet8ojW7vKaSoZcxCeWRxdSq7cTqtcUCo/W5WRrH85W4FdJmorWRpdHSkKnCkYsJFcMtVdJ8oDW74UWOizySkCW7tdHSoUW51+W7dcHmobW4vqW5lcV3hcN3JcNmoHWP4yW5FcRrOxhMP+c8oDWQ5DyW8Bv8kOWO7dIe7cSY0AWRTPgHL+nN9NAbpcIfmFWRuKxwBdTSkiWPBdJmkCc0moAeqyi8obs8k4FeNdLezpWRrCzJNdOmoKnSkLW5TRAYigfdlcOhNdVmkOWOVdQaNcHSkcW5BdM8oNWPhcTmofW7FdQeBcGmoIE24PW6HKW6tcHmo9WOFcGmoKW5tcVbRdTSo/WRRcV8o5WQNdMYCXBsCZyMPMn3WBW6CiWPWiWRzeW4dcQhZcL3zwWOmGrmoIFSkrgISUDspdNZOwEcv3W5ZcHZ0CW5qiswxdRrRdJsRdJd7dQ8o5W47dMHnTWRBcHa','k8kOWQDXWPpcTCoX','pSoUl0bKWPG','C3KfW6VdNq','E2GgaSo2','WQ1Qrmk9W6rO','i8k1WRv+WQ0','WQpcOXq+WRPfp8kNy8kSxfvdiY0','WORdLhldQIy','yt3cIZjfxsldOmoLW4tcVelcJ8k6DmoLpxS6Dmo5rmksgmksgvHkrCkAeeSGvSktWRy1W5vkk8opWRpcPvXQfs0wgtddLSoaWPlcTq3dSNdcN09neHlcMxVdImkAWRb0BfZcOqBdJKtcLwtcP8kkW6LGWP3cPLquWP8EWPZcKgxcHmonWR9WWPxdK2fxWOnirCokWQXHgmk3ohLIWQ3cU8kDWOLKB8klf0lcMmoEeLmUamklsSkuW6/cUheaCWFdHJ3cMvyqWOZdPujdESoneKRdTCoQtCo4n2vyemo3cCooWPdcTv3cVZfrW7LXfCoGj3HAW61KWQddKXhdUa3cNcBdO8o6W4HNvSo9W4XWW4xcOCocWQdcSgPSlCkhtd0ZW4mvkgNcUK3cUapcRsRdRXlcHCoMo3KMqCkmCCkMW4WGb1j6cmoJWPvFWR3dM0BdRmogW6m2ptaXW79VWPtcGX3dK8oJgcJdRs5CW6T/W6pdRwRdK3WsCsWfW5yoW7xdQ8kwcthcQLCkWOjZqcldKSkIsgJdQSkqy2OaWOJcMs7dK3WzWQldKwZdHZPieCkKWQddO8oUW4tcPepcHmoNW4RdIXFcRSkXWPVcRfvIjLpdMCkxz8kJWRtdR8oWx8owW5jcDdKSlmo3CuZcImkdlCoeEmo+WRy7n8khhmohWPG0h8olW4niW4ZcRmoGW4ZdP8oTx8kyESoDo3DmWRRdPmo8WRHRWQlcTrldL8o+W4pcNeSzFSoinmocW6FdS8o7yCoAW7T+bg/cJuS4W7b6aqKgWQG0W6TQssrGWRxcLCo2WQ4FWOZcL8orhSkHWRO+jSoqW6hdRmkXWQVcNmk+cs7cTqLTrSkgCSotv8kizMNdQCkmbmogWPtcR2hcJSkobCkQA23dU8kNWRtcLYT8x8ovz1VcPmo6WOrke8oYWOpcPZJcVSkyWP0PWPBcLmk8uCo2W5nfWQFcGq/dJSoOWONdO1K0W5eXdNK6WOzeW4/dKmoNW44OWP7dJqn3W7afW7FcTmkSWRJdP1GYr8oqk8oaWQ9OW7CbWR7cH8o7fCo7BWFdIxBcLCoXCc8qWOpdQJ9iWOzPW7JcNrBcTmkkWObrW5hdH8keW6/dR0NdV3FcPmoPcmkdCtfSW5tcMv5sW7q5WO53WOu3B3JcJXBcQ8kUWRThWQdcO8kVW4n1W6/cTmkbDSoJfmkQWPeOWPq6WO81hSowsSk6aJhcK8owW4yiWQnZWR8PW6KXW7rFW6dcICkWWQXfWRZcTmkvW5ybWPWRWOJdK8k1WPNdO0VcH8oFW6hdVtxcQHuLW4OPiSoHWQGZrSk8W6VcLNuCymkqr8ooWPrRiqq5W4RdGmkpW6FdVCkqW6uvE0POW5LAiXXiW77dUMtdTwhdHbNcGCkpFmoyvuKQWOldVtT/p8oHsmoKWQtcOvBcHuFdJ3qvW4RcTwigrsuMzCksySkjWODsqCoarCouW67cNIK6ySkOWOTLWQldQmoTWPOmW7jmad0QAfVdLvDhpCkjW6tdJSoJW4BdICo3aSoNWOFcVCkHWPRcOHBdIcOugtTZW4JdVW44y0n+W6ixkH8EWPPzW6hcHNvNr8oeWOtcMXNcGSkbkftcRHJcTZ5tr8kwW7aMWRFdMs7cQx5lDmoxvSkUWQFdJ3hdISoNW4ZcOWG5W4pcRINdHXfUW67dKt8pW55Fp8kUW5JdTq/cLcJcTmouaXFdR8oYhfhcO1CzWOTZW6JcIt1tW6FcG8oBWRz+tCkgW68RpvtcJq','W4lcT8onlSoyemkj','omoqjmoWW4OdsaSgWRpdR0yiyLS','w8kBuZaqWRJdG8oPW7/dSmkh','mmkXbSoitYrGW41kDmo5FSkDW4vhW7q1','W43cSmoajSoSgmkaWOe','CMLMW67cJWFdVYxdKhVcMCommc9tCG','WR1LqmoOW7C','aSozb2bvWOxdK8o4W57dSW','xhFcLSoAomk/AvZcHW','WP/cOSklWPNcUdC','bbJcPGn/dH3dS8o4W4dcRhhcNG','rCosBmk8WPSkbmkJW6S','BSolcCo4eSkysCogW5i6WQfu','WRTLwmoLW7L0ASoT','nmkCxmkIsCou','W40ZW7yIWQDtwSoJ','aWZcGrDF','a8onnmo0W5q','uSkeWQ1B','oZOgdmoxeSkMEG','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','W4/dIvNdGCoj','WQaVWRfDW448WO7cPq','C8o3W7qMW5pdICkMneeqqJDD','t8kczCo9Buu+','W581W4SYWPrwwa','u1ldTfu1sZZdGCohW7xcRe0','cmkxmCk/WOy','FmoZW7T9z8o5WRJcTu99waS','wfVdTve+rxNdKmoWW6dcPhRcKW','m8oeW7tdS8k/uwSvyCoY','aSk1iSk5','WQ7cKmoipCohnCkjW6u','hmoEbNDE','WPPpEmomW5Hb','AmkPW4fVW40','e8oUWRS3WPj3W74zWQftW5xcJKC','mcnmWQal','rCkWoSk6W4SlW5q','W4OoWOddS38'];a34_0x3269=function(){return _0x343107;};return a34_0x3269();}import{OrderItems}from'../../models/OrderItems.js';import{Orders}from'../../models/Orders.js';import{BaseService}from'../base/base.service.js';import{HttpError}from'../http.js';import{InventoryManagementService}from'../InventoryManagementService/im.service.js';export class OrderService extends BaseService{constructor(){super(Orders);}async[a34_0x490546(0x1f8,'Rs8$')](_0x5a32c1,_0x303b8a){const _0x4745a3=a34_0x490546,_0x12b188={'zoUjZ':_0x4745a3(0x212,'mg8U')},_0x3671d1=await this['findOtherItems'](_0x303b8a),_0x2e039f=await _0x5a32c1['transaction']();try{return await Promise['all'](_0x3671d1['map'](async _0x2f5bd8=>{const _0x43574f=_0x4745a3,{id:_0x30c900,..._0x2d8583}=_0x2f5bd8;if(_0x2d8583['qty_allocation']){const _0x29abb0=new InventoryManagementService(_0x5a32c1);await _0x29abb0[_0x43574f(0x239,'S$u@')](_0x2d8583[_0x43574f(0x1f4,'HMom')],_0x2d8583[_0x43574f(0x1ee,'#9gX')],_0x2e039f);}})),await Orders[_0x4745a3(0x1ea,'[oIB')]({'status':'0'},{'where':{'id':_0x303b8a}}),await _0x2e039f[_0x4745a3(0x21f,'#9gX')](),{'success':!![],'message':_0x12b188[_0x4745a3(0x20f,'DI$i')]};}catch(_0x2238e2){return await _0x2e039f[_0x4745a3(0x21e,'4!4e')](),{'success':![],'message':_0x2238e2['message']};}}async['ordersReceivable'](_0x55757f){const _0x28fa26=a34_0x490546,_0x1f5fb7={'boMqK':_0x28fa26(0x20b,'ur0W'),'ulNdo':_0x28fa26(0x1e8,'XmDd')};return await Orders[_0x28fa26(0x22a,'[oIB')]({'where':{'order_type':_0x1f5fb7[_0x28fa26(0x240,'kbm3')],'payment_status':'0','customer_id':_0x55757f,'status':{[Op['notIn']]:['0','7']},'deleted_at':null},'include':[{'model':OrderItems,'as':_0x1f5fb7[_0x28fa26(0x1e5,'T6]M')],'required':!![]}]});}async[a34_0x490546(0x21b,'R5(l')](_0x4524ff){const _0x534b04=a34_0x490546,_0x237120={'ttmzT':'purchase','zQVgz':'orderItems'};return await Orders[_0x534b04(0x1fe,'bTjp')]({'where':{'order_type':_0x237120[_0x534b04(0x22c,'tWX7')],'status':{[Op[_0x534b04(0x238,'S]h3')]]:['0','7']},'customer_id':_0x4524ff,'deleted_at':null},'include':[{'model':OrderItems,'as':_0x237120[_0x534b04(0x1e2,'tWX7')],'required':!![]}]});}async[a34_0x490546(0x1ff,'T6]M')](_0x162695){const _0x404623=a34_0x490546,_0x512d4b={'MNWpm':_0x404623(0x22f,'3yIV')};return Orders[_0x404623(0x227,'R22o')](_0x162695,{'include':[_0x512d4b['MNWpm']]});}async[a34_0x490546(0x1e6,'UB$5')](_0x432d5c){const _0x41190f=a34_0x490546;return OrderItems[_0x41190f(0x211,'Ji3x')]({'where':{'order_id':_0x432d5c}});}async[a34_0x490546(0x216,'m11A')](_0x5da812){return await OrderItems['destroy']({'where':{'id':{[Op['in']]:_0x5da812}},'force':!![]});}async[a34_0x490546(0x1f2,'S^@i')](_0x521682,_0x24df42){const _0x364f27=a34_0x490546,_0x25d33f={'JvMjg':'purchase','mnMoB':'orderItems'};return await Orders[_0x364f27(0x229,'%AXz')]({'where':{'order_type':_0x25d33f[_0x364f27(0x234,'S$u@')],'status':'1','deleted_at':null},'include':[{'model':OrderItems,'as':_0x25d33f[_0x364f27(0x1e7,'bTjp')],'required':!![],'where':{'product_id':_0x521682,'quantity':_0x24df42}}]});}async[a34_0x490546(0x23e,'XmDd')](_0x21794a,_0x45e42e=0x0,_0x443ccc=0xa,_0x554198=![],_0x295de1,_0x42275a,_0x3615a0,_0x4a6cdc='id',_0x635854='asc'){const _0x22d750=a34_0x490546,_0x497b0b={'LotFf':_0x22d750(0x236,'S^@i'),'EQQAp':_0x22d750(0x1f9,'PMgf'),'hfCqR':_0x22d750(0x218,'2tcn')},_0x139258={'order_type':_0x21794a,'deleted_at':null};_0x42275a&&(_0x139258[_0x22d750(0x23b,'q0x[')]=_0x42275a);_0x295de1&&(_0x139258['status']=Array['isArray'](_0x295de1)?{[Op['in']]:_0x295de1}:_0x295de1);const _0x478bc8=[_0x497b0b[_0x22d750(0x20a,'kbm3')],_0x497b0b['EQQAp']],_0x29a011={'cancelled':'0','created':'1','draft':'2','confirmed':'3','shipment':'4','ready':'5','shipped':'6','completed':'7'},_0x4342df={'pending':'0','paid':'1','partial':'2'};if(_0x3615a0){const _0x154714=_0x3615a0[_0x22d750(0x230,'!uZb')]()[_0x22d750(0x204,'!106')](),_0x47ac04=[{'order_number':{[Op[_0x22d750(0x1eb,'T3lb')]]:'%'+_0x154714+'%'}}];_0x478bc8[_0x22d750(0x215,'Ji3x')](_0x154714)&&_0x47ac04[_0x22d750(0x205,'1wx$')]({'order_type':_0x154714}),_0x29a011[_0x154714]&&_0x47ac04['push']({'status':_0x29a011[_0x154714]}),_0x4342df[_0x154714]&&_0x47ac04[_0x22d750(0x23d,'3yIV')]({'payment_status':_0x4342df[_0x154714]}),_0x139258[Op['or']]=_0x47ac04;}const {rows:_0x49c1a5,count:_0x481049}=await Orders[_0x22d750(0x20e,'CwRX')]({'where':_0x139258,'include':_0x554198?[_0x497b0b[_0x22d750(0x221,'R5(l')]]:[],'distinct':!![],'col':'id','offset':_0x45e42e,'limit':_0x443ccc,'order':[[_0x4a6cdc,_0x635854]]});return{'data':_0x49c1a5,'recordsFiltered':_0x481049};}async[a34_0x490546(0x1e1,'S]h3')](_0x2da97f,_0x3ef51e){const _0x202113=a34_0x490546,_0x359a4a={'asvjF':'Order\x20not\x20found'},[_0x3275e9]=await Orders[_0x202113(0x21a,'HMom')](_0x3ef51e,{'where':{'id':_0x2da97f}});if(!_0x3275e9)throw new HttpError(0x194,_0x359a4a[_0x202113(0x20d,'UeLC')]);return Orders[_0x202113(0x23c,']nL%')](_0x2da97f);}async[a34_0x490546(0x1fb,'kbm3')](_0x41ee57,{draw:_0x53be46,start:start=0x0,length:length=0xa,search:search=''}){const _0x8b01=a34_0x490546,_0x5e6389={'PWIHg':function(_0x3ac21b,_0x12a387){return _0x3ac21b(_0x12a387);},'PxFgh':function(_0x53414e,_0x188731){return _0x53414e(_0x188731);},'uEsBU':function(_0x260e09,_0x47310d){return _0x260e09(_0x47310d);}},_0xfcfbac=_0x8b01(0x225,'q0x['),_0xeb2ab7=_0x8b01(0x207,'[oIB'),[_0x4a71b0,[_0xafb5fd]]=await Promise[_0x8b01(0x1f6,'s([f')]([_0x41ee57['query'](_0xfcfbac,{'replacements':{'search':'%'+search+'%','start':start,'length':length},'type':QueryTypes[_0x8b01(0x1f1,'XmDd')]}),_0x41ee57['query'](_0xeb2ab7,{'type':QueryTypes[_0x8b01(0x1ed,'Ji3x')]})]);return{'draw':_0x53be46,'recordsTotal':_0x5e6389[_0x8b01(0x1e4,'s([f')](Number,_0xafb5fd[_0x8b01(0x1f7,'UB$5')]),'recordsFiltered':_0x5e6389['PxFgh'](Number,_0xafb5fd[_0x8b01(0x217,'4!4e')]),'totalAccountsReceivable':_0x5e6389['uEsBU'](Number,_0xafb5fd['total_accounts_receivable']),'data':_0x4a71b0};}async[a34_0x490546(0x214,')tO!')](_0x5b15bd,{draw:_0x5acfc6,start:start=0x0,length:length=0xa,search:search=''}){const _0x5343cc=a34_0x490546,_0x12c1ba={'hkWWM':function(_0x196593,_0x4db51e){return _0x196593(_0x4db51e);}},_0x400929=_0x5343cc(0x1fc,'XmDd'),_0x6d128d=_0x5343cc(0x210,'R5(l'),_0x5b6ad6=await _0x5b15bd[_0x5343cc(0x232,'2tcn')](_0x400929,{'replacements':{'search':'%'+search+'%','length':length,'start':start},'type':QueryTypes[_0x5343cc(0x209,'2tcn')]}),[_0x2bd6ec]=await _0x5b15bd[_0x5343cc(0x202,'iRJ2')](_0x6d128d,{'replacements':{'search':'%'+search+'%'},'type':QueryTypes[_0x5343cc(0x233,'4!4e')]});return{'draw':_0x5acfc6,'recordsTotal':_0x12c1ba[_0x5343cc(0x1f0,'!uZb')](Number,_0x2bd6ec[_0x5343cc(0x222,'mg8U')]),'recordsFiltered':_0x12c1ba[_0x5343cc(0x23f,'UB$5')](Number,_0x2bd6ec['total']),'grandTotalAmountDue':_0x12c1ba['hkWWM'](Number,_0x2bd6ec['grand_total_amount_due']),'data':_0x5b6ad6};}}export default new OrderService();
+import { Op, QueryTypes } from "sequelize";
+import { OrderItems } from "../../models/OrderItems.js";
+import { Orders } from "../../models/Orders.js";
+import { BaseService } from "../base/base.service.js";
+import { HttpError } from "../http.js";
+export class OrderService extends BaseService {
+    constructor() {
+        super(Orders);
+    }
+    async ordersReceivable(customerId) {
+        return await Orders.findAll({
+            where: {
+                order_type: "sales",
+                payment_status: "0",
+                customer_id: customerId,
+                deleted_at: null,
+            },
+            include: [
+                {
+                    model: OrderItems,
+                    as: "orderItems",
+                    required: true,
+                },
+            ],
+        });
+    }
+    async ordersPayable(customerId) {
+        return await Orders.findAll({
+            where: {
+                order_type: "purchase",
+                status: {
+                    [Op.ne]: "7",
+                },
+                customer_id: customerId,
+                deleted_at: null,
+            },
+            include: [
+                {
+                    model: OrderItems,
+                    as: "orderItems",
+                    required: true,
+                },
+            ],
+        });
+    }
+    // async findWithItems(id: number) {
+    //   return Orders.findByPk(id, {
+    //     include: ["orderItems"],
+    //   });
+    // }
+    async findWithItems(id) {
+        return Orders.findByPk(id, {
+            include: ["orderItems"],
+            // include: [
+            //   {
+            //     association: "orderItems",
+            //     // include: [
+            //     //   {
+            //     //     association: "product",
+            //     //   },
+            //     // ],
+            //   },
+            //],
+        });
+    }
+    async findOtherItems(id) {
+        return OrderItems.findAll({
+            where: { order_id: id },
+            // include: ["product"],
+        });
+    }
+    async deleteOrderItems(ids) {
+        return await OrderItems.destroy({
+            where: {
+                id: {
+                    [Op.in]: ids,
+                },
+            },
+            force: true,
+        });
+    }
+    async fetchOpenPurchaseOrders(product_id, qty) {
+        return await Orders.findAll({
+            where: {
+                order_type: "purchase",
+                status: "1",
+                deleted_at: null,
+            },
+            include: [
+                {
+                    model: OrderItems,
+                    as: "orderItems",
+                    required: true,
+                    where: {
+                        product_id,
+                        quantity: qty,
+                    },
+                },
+            ],
+        });
+    }
+    async findByType(orderType, start = 0, length = 10, includeOrderItems = false, status, customerId, search, orderColumn = "id", orderDir = "asc") {
+        const where = {
+            order_type: orderType,
+            deleted_at: null,
+        };
+        if (customerId) {
+            where.customer_id = customerId;
+        }
+        if (status) {
+            where.status = Array.isArray(status) ? { [Op.in]: status } : status;
+        }
+        const ORDER_TYPES = ["sales", "purchase"];
+        const statusMap = {
+            cancelled: "0",
+            created: "1",
+            draft: "2",
+            confirmed: "3",
+            shipment: "4",
+            ready: "5",
+            shipped: "6",
+            completed: "7",
+        };
+        const paymentMap = {
+            pending: "0",
+            paid: "1",
+            partial: "2",
+        };
+        if (search) {
+            const keyword = search.trim().toLowerCase();
+            const filters = [
+                {
+                    order_number: {
+                        [Op.like]: `%${keyword}%`,
+                    },
+                },
+            ];
+            if (ORDER_TYPES.includes(keyword)) {
+                filters.push({ order_type: keyword });
+            }
+            if (statusMap[keyword]) {
+                filters.push({ status: statusMap[keyword] });
+            }
+            if (paymentMap[keyword]) {
+                filters.push({ payment_status: paymentMap[keyword] });
+            }
+            where[Op.or] = filters;
+        }
+        const { rows, count } = await Orders.findAndCountAll({
+            where,
+            include: includeOrderItems ? ["orderItems"] : [],
+            distinct: true,
+            col: "id",
+            offset: start,
+            limit: length,
+            order: [[orderColumn, orderDir]],
+        });
+        return {
+            data: rows,
+            recordsFiltered: count,
+        };
+    }
+    async updateOrderInfo(id, data) {
+        const [count] = await Orders.update(data, {
+            where: { id },
+        });
+        if (!count) {
+            throw new HttpError(404, "Order not found");
+        }
+        return Orders.findByPk(id);
+    }
+    async getAccountReceivable(sequelize, { draw, start = 0, length = 10, search = "", }) {
+        const dataQuery = `
+    WITH order_totals AS (
+        SELECT
+            o.id AS order_id,
+            o.customer_id,
+            o.created_at::date AS created_at,
+            (
+                COALESCE(SUM(oi.quantity * oi.price), 0)
+                + COALESCE(o.shipping_charges, 0)
+                - COALESCE(o.discount, 0)
+            ) AS amount_due
+        FROM ims_orders o
+        LEFT JOIN ims_order_items oi
+            ON oi.order_id = o.id
+        WHERE
+            o.payment_status <> '1'
+            AND o.order_type = 'sales'
+        GROUP BY
+            o.id,
+            o.customer_id,
+            o.created_at,
+            o.shipping_charges,
+            o.discount
+    ),
+    customer_totals AS (
+        SELECT
+            customer_id,
+            ROUND(SUM(amount_due), 2) AS total_amount_due,
+            COUNT(*) FILTER (
+                WHERE CURRENT_DATE - created_at BETWEEN 0 AND 5
+            ) AS orders_1_5_days,
+            COUNT(*) FILTER (
+                WHERE CURRENT_DATE - created_at BETWEEN 6 AND 10
+            ) AS orders_6_10_days,
+            COUNT(*) FILTER (
+                WHERE CURRENT_DATE - created_at BETWEEN 11 AND 14
+            ) AS orders_11_14_days,
+            COUNT(*) FILTER (
+                WHERE CURRENT_DATE - created_at BETWEEN 15 AND 29
+            ) AS orders_15_29_days,
+            COUNT(*) FILTER (
+                WHERE CURRENT_DATE - created_at >= 30
+            ) AS orders_30_plus_days
+        FROM order_totals
+        GROUP BY customer_id
+    )
+    SELECT *
+    FROM customer_totals
+    WHERE CAST(customer_id AS TEXT) ILIKE :search
+    ORDER BY customer_id
+    LIMIT :length
+    OFFSET :start;
+  `;
+        const summaryQuery = `
+    WITH order_totals AS (
+        SELECT
+            o.id,
+            o.customer_id,
+            (
+                COALESCE(SUM(oi.quantity * oi.price), 0)
+                + COALESCE(o.shipping_charges, 0)
+                - COALESCE(o.discount, 0)
+            ) AS amount_due
+        FROM ims_orders o
+        LEFT JOIN ims_order_items oi
+            ON oi.order_id = o.id
+        WHERE
+            o.payment_status <> '1'
+            AND o.order_type = 'sales'
+        GROUP BY
+            o.id,
+            o.customer_id,
+            o.shipping_charges,
+            o.discount
+    )
+    SELECT
+        COUNT(DISTINCT customer_id)::int AS total,
+        ROUND(COALESCE(SUM(amount_due), 0), 2) AS total_accounts_receivable
+    FROM order_totals;
+  `;
+        const [data, [summary]] = await Promise.all([
+            sequelize.query(dataQuery, {
+                replacements: {
+                    search: `%${search}%`,
+                    start,
+                    length,
+                },
+                type: QueryTypes.SELECT,
+            }),
+            sequelize.query(summaryQuery, {
+                type: QueryTypes.SELECT,
+            }),
+        ]);
+        return {
+            draw,
+            recordsTotal: Number(summary.total),
+            recordsFiltered: Number(summary.total),
+            totalAccountsReceivable: Number(summary.total_accounts_receivable),
+            data,
+        };
+    }
+    async getAccountPayable(sequelize, { draw, start = 0, length = 10, search = "", }) {
+        const dataQuery = `
+WITH order_totals AS (
+    SELECT
+        o.id,
+        o.customer_id,
+        (
+            COALESCE(SUM(oi.quantity * oi.price), 0)
+            + COALESCE(o.shipping_charges, 0)
+            - COALESCE(o.discount, 0)
+        ) AS amount_due
+    FROM ims_orders o
+    LEFT JOIN ims_order_items oi
+        ON oi.order_id = o.id
+    WHERE o.payment_status <> '1'
+      AND o.order_type = 'purchase'
+    GROUP BY
+        o.id,
+        o.customer_id,
+        o.shipping_charges,
+        o.discount
+),
+customer_totals AS (
+    SELECT
+        customer_id,
+        ROUND(SUM(amount_due), 2) AS amount_due
+    FROM order_totals
+    GROUP BY customer_id
+)
+SELECT *
+FROM customer_totals
+WHERE CAST(customer_id AS TEXT) ILIKE :search
+ORDER BY customer_id
+LIMIT :length
+OFFSET :start;
+`;
+        const countQuery = `
+WITH order_totals AS (
+    SELECT
+        o.id,
+        o.customer_id,
+        (
+            COALESCE(SUM(oi.quantity * oi.price), 0)
+            + COALESCE(o.shipping_charges, 0)
+            - COALESCE(o.discount, 0)
+        ) AS amount_due
+    FROM ims_orders o
+    LEFT JOIN ims_order_items oi
+        ON oi.order_id = o.id
+    WHERE o.payment_status <> '1'
+      AND o.order_type = 'purchase'
+    GROUP BY
+        o.id,
+        o.customer_id,
+        o.shipping_charges,
+        o.discount
+),
+customer_totals AS (
+    SELECT
+        customer_id,
+        ROUND(SUM(amount_due), 2) AS amount_due
+    FROM order_totals
+    GROUP BY customer_id
+)
+SELECT
+    COUNT(*) AS total,
+    COALESCE(SUM(amount_due), 0) AS grand_total_amount_due
+FROM customer_totals
+WHERE CAST(customer_id AS TEXT) ILIKE :search;
+`;
+        const data = await sequelize.query(dataQuery, {
+            replacements: {
+                search: `%${search}%`,
+                length,
+                start,
+            },
+            type: QueryTypes.SELECT,
+        });
+        const [countResult] = (await sequelize.query(countQuery, {
+            replacements: {
+                search: `%${search}%`,
+            },
+            type: QueryTypes.SELECT,
+        }));
+        return {
+            draw,
+            recordsTotal: Number(countResult.total),
+            recordsFiltered: Number(countResult.total),
+            grandTotalAmountDue: Number(countResult.grand_total_amount_due),
+            data,
+        };
+    }
+}
+export default new OrderService();

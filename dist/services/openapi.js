@@ -1,1 +1,766 @@
-const a33_0xb79ed5=a33_0x2fe5;(function(_0x5e9d34,_0x483a29){const _0x2861fa=a33_0x2fe5,_0x11442a=_0x5e9d34();while(!![]){try{const _0x1f32ac=parseInt(_0x2861fa(0xe3,'wkso'))/0x1+-parseInt(_0x2861fa(0xba,'avgB'))/0x2+-parseInt(_0x2861fa(0xb6,'v4B3'))/0x3+-parseInt(_0x2861fa(0x138,'4xQ!'))/0x4*(parseInt(_0x2861fa(0x126,'4jZ('))/0x5)+parseInt(_0x2861fa(0x12d,'NJAI'))/0x6*(-parseInt(_0x2861fa(0xbb,'J1Oq'))/0x7)+parseInt(_0x2861fa(0x110,'wHMd'))/0x8+-parseInt(_0x2861fa(0xdd,'nk&Z'))/0x9*(-parseInt(_0x2861fa(0xfd,'uGdd'))/0xa);if(_0x1f32ac===_0x483a29)break;else _0x11442a['push'](_0x11442a['shift']());}catch(_0x2b9cd5){_0x11442a['push'](_0x11442a['shift']());}}}(a33_0xc690,0x93c94));const a33_0x602947=(function(){let _0x2cd909=!![];return function(_0x4404fe,_0x541681){const _0x31549=_0x2cd909?function(){const _0x282cb8=a33_0x2fe5;if(_0x541681){const _0xda8fe5=_0x541681[_0x282cb8(0xa5,'X2K!')](_0x4404fe,arguments);return _0x541681=null,_0xda8fe5;}}:function(){};return _0x2cd909=![],_0x31549;};}()),a33_0x78ebfb=a33_0x602947(this,function(){const _0x127e6c=a33_0x2fe5,_0x135270={'UPEtO':_0x127e6c(0x134,')WoU')};if(a33_0x78ebfb['bind']()['toString']()[_0x127e6c(0x108,'RQFK')]('\x0a')!==-0x1)return;return a33_0x78ebfb[_0x127e6c(0xa0,'AgwM')]()['search'](_0x135270[_0x127e6c(0x98,'8dZL')])[_0x127e6c(0xa0,'AgwM')]()[_0x127e6c(0xe5,'g4Xm')](a33_0x78ebfb)[_0x127e6c(0x13c,'5NH&')](_0x135270[_0x127e6c(0xd6,'V$Ut')]);});a33_0x78ebfb();import a33_0x29ac1e from'./open-api-schema/req-schema.js';import a33_0x33d267 from'./open-api-schema/res-schema.js';export const queryParam=(_0x377e31,_0x2ca3e7,_0x3b1b2f=![],_0x537a5f={'type':a33_0xb79ed5(0x102,'RQFK')})=>({'name':_0x377e31,'in':'query','required':_0x3b1b2f,'description':_0x2ca3e7,'schema':_0x537a5f});function ok(_0x4f2241){return{'description':'OK','content':{'application/json':{'schema':_0x4f2241}}};}function created(_0x515f1f){const _0x20ff64=a33_0xb79ed5,_0x3c74dc={'yOdTg':_0x20ff64(0x146,'0h0H')};return{'description':_0x3c74dc[_0x20ff64(0xa2,'i0En')],'content':{'application/json':{'schema':_0x515f1f}}};}function noContent(){const _0x27c731=a33_0xb79ed5,_0x544cb6={'TfDfC':_0x27c731(0x10d,'Lx[K')};return{'description':_0x544cb6['TfDfC']};}function errorResponse(_0x131e36){const _0xc3ef3c=a33_0xb79ed5;return{'description':_0x131e36,'content':{'application/json':{'schema':{'$ref':_0xc3ef3c(0xb4,'X2K!')}}}};}export const pathParam=(_0x1b72c9,_0x3bf70a,_0x2e71b1={'type':a33_0xb79ed5(0x15c,'V$Ut')})=>({'name':_0x1b72c9,'in':'path','required':!![],'description':_0x3bf70a,'schema':_0x2e71b1});function normalizeServerUrl(_0x1d437f){const _0x3313cd=a33_0xb79ed5,_0x5bdc63={'lFuvo':function(_0x36c886,_0x261cb1){return _0x36c886===_0x261cb1;}};if(!_0x1d437f)return undefined;const _0x4d29df=_0x1d437f[_0x3313cd(0x11a,'1lGO')]();if(!_0x4d29df)return undefined;if(_0x5bdc63[_0x3313cd(0xf2,'%cwK')](_0x4d29df,'/'))return'/';return _0x4d29df[_0x3313cd(0x124,'blsH')]('/')?_0x4d29df[_0x3313cd(0x12e,'0#z$')](/\/+$/,''):'/'+_0x4d29df[_0x3313cd(0x135,'IvTP')](/\/+$/,'');}function objectSchema(_0x1208f,_0x3e6f44=[],_0x3e88e0){const _0x3c6610=a33_0xb79ed5,_0x4c486e={'cEpFe':'object'};return{'type':_0x4c486e[_0x3c6610(0xcb,')mmV')],'properties':_0x1208f,..._0x3e6f44[_0x3c6610(0x165,'0h0H')]?{'required':_0x3e6f44}:{},..._0x3e88e0?{'example':_0x3e88e0}:{}};}function withProductSchema(_0x4d9abd){const _0x37ed81=a33_0xb79ed5,_0x373d80={'ZdHiJ':_0x37ed81(0x97,'v4B3'),'wMpbx':_0x37ed81(0x14f,'avgB'),'EvRVe':_0x37ed81(0x12b,'avgB')};return{'allOf':[_0x4d9abd,{'type':_0x373d80[_0x37ed81(0xad,'&dcZ')],'properties':{'product':{'anyOf':[{'$ref':_0x373d80['wMpbx']},{'type':_0x373d80[_0x37ed81(0x149,'wkso')]}]}}}]};}function withProductsSchema(_0x44f403){const _0x195721=a33_0xb79ed5,_0x35cf2c={'vJxlm':'object','Bepon':_0x195721(0xc7,'i0En'),'EADdr':function(_0x33365c,_0x36bbad){return _0x33365c(_0x36bbad);}};return{'allOf':[_0x44f403,{'type':_0x35cf2c[_0x195721(0x11e,'V$Ut')],'properties':{'items':{'type':_0x35cf2c[_0x195721(0x9f,'IvTP')],'items':withProductSchema({'type':_0x35cf2c[_0x195721(0xda,'[xMa')],'additionalProperties':!![]})},'products':{'type':_0x35cf2c[_0x195721(0x130,'ryd^')],'items':_0x35cf2c[_0x195721(0x109,'HifG')](withProductSchema,{'type':_0x35cf2c[_0x195721(0x15b,'TLDO')],'additionalProperties':!![]})}}}]};}function crudPaths(_0x3d292f,_0x35510d,_0xb09d6a,_0x38b938){const _0x24960b=a33_0xb79ed5,_0x271284={'aogxj':function(_0x5e64ad,_0x17925b){return _0x5e64ad(_0x17925b);},'pUYwy':_0x24960b(0x16a,'F#A0'),'AEjzF':_0x24960b(0xc8,'AgwM'),'BBCyL':_0x24960b(0xeb,'[RXF'),'GUNZa':function(_0x349c1a,_0x4d38c6,_0x2a0661){return _0x349c1a(_0x4d38c6,_0x2a0661);},'dQvWQ':function(_0x1543a9,_0x14a26d){return _0x1543a9(_0x14a26d);},'dujUf':_0x24960b(0xde,'4xQ!'),'KubvO':_0x24960b(0xf7,'IvTP'),'namOy':function(_0x47d527,_0x594518){return _0x47d527(_0x594518);},'JApBV':function(_0x2bfa1c,_0xf9c8ed,_0x432831,_0x35a570){return _0x2bfa1c(_0xf9c8ed,_0x432831,_0x35a570);},'TVODB':_0x24960b(0x127,'&dcZ'),'klDIK':_0x24960b(0x9e,'1lGO'),'iqhMP':_0x24960b(0x152,'nk&Z'),'xPDcM':function(_0x58eb63,_0x72e571){return _0x58eb63(_0x72e571);},'vqKvk':function(_0x184613){return _0x184613();},'MgQAH':function(_0x4ee6ac,_0x57bdf6){return _0x4ee6ac(_0x57bdf6);}},_0x8434e7={'$ref':_0x24960b(0x16e,'Cqlr')+_0xb09d6a},_0x29c832={'$ref':_0x24960b(0xa8,'TLDO')+_0xb09d6a};return{[_0x3d292f]:{'get':{'tags':_0x38b938,'summary':_0x24960b(0xc0,'#o1j')+_0x35510d,'responses':{0xc8:_0x271284[_0x24960b(0x15f,'NJAI')](ok,{'type':_0x271284[_0x24960b(0xae,'X2K!')]}),0x1f4:_0x271284['aogxj'](errorResponse,_0x271284[_0x24960b(0x15e,'nk&Z')])}},'post':{'tags':_0x38b938,'summary':_0x24960b(0xc9,'#o1j')+_0x35510d,'requestBody':{'required':!![],'content':{'application/json':{'schema':_0x8434e7}}},'responses':{0xc8:_0x271284[_0x24960b(0x171,'mb[P')](created,_0x29c832),0x190:_0x271284[_0x24960b(0x145,'TLDO')](errorResponse,_0x271284[_0x24960b(0xbd,'Zl2I')]),0x1f4:errorResponse(_0x271284[_0x24960b(0xe1,'TLDO')])}}},[_0x3d292f+_0x24960b(0x106,'&dcZ')]:{'get':{'tags':_0x38b938,'summary':_0x24960b(0xd3,'v4B3')+_0x35510d+_0x24960b(0xcd,'DSEn'),'parameters':[_0x271284[_0x24960b(0x140,'J1Oq')](pathParam,'id',_0x35510d+'\x20id')],'responses':{0xc8:_0x271284[_0x24960b(0xd9,'wHMd')](ok,_0x29c832),0x190:_0x271284[_0x24960b(0x13e,'6z!n')](errorResponse,_0x271284['dujUf']),0x194:_0x271284[_0x24960b(0xe4,'402K')](errorResponse,_0x271284[_0x24960b(0xb7,'AgwM')]),0x1f4:_0x271284[_0x24960b(0xce,'6z!n')](errorResponse,_0x271284['AEjzF'])}},'put':{'tags':_0x38b938,'summary':'Update\x20'+_0x35510d+'\x20info','parameters':[_0x271284[_0x24960b(0x99,'RQFK')](pathParam,'id',_0x271284[_0x24960b(0xcc,'RQFK')],{'type':_0x271284[_0x24960b(0x16c,'V)AZ')]})],'requestBody':{'required':!![],'content':{'application/json':{'schema':{'$ref':_0x24960b(0x117,'F#A0')+_0xb09d6a+_0x24960b(0x151,'jMsu')}}}},'responses':{0xc8:_0x271284['iqhMP'],0x190:_0x271284[_0x24960b(0x12a,'Lx[K')](errorResponse,_0x271284[_0x24960b(0xc4,'0h0H')]),0x194:_0x271284[_0x24960b(0xe8,'ryd^')](errorResponse,_0x271284[_0x24960b(0x11b,'&dcZ')]),0x1f4:_0x271284[_0x24960b(0xd2,'HifG')](errorResponse,_0x271284['AEjzF'])}},'delete':{'tags':_0x38b938,'summary':_0x24960b(0x123,'X2K!')+_0x35510d+'\x20by\x20id','parameters':[_0x271284[_0x24960b(0xb1,'i0En')](pathParam,'id',_0x35510d+_0x24960b(0xb5,'#o1j'))],'responses':{0xcc:_0x271284[_0x24960b(0xcf,'Lx[K')](noContent),0x190:_0x271284['aogxj'](errorResponse,_0x24960b(0x155,'avgB')),0x194:_0x271284[_0x24960b(0x157,'blsH')](errorResponse,_0x271284[_0x24960b(0x9b,'D%Y6')]),0x1f4:_0x271284[_0x24960b(0x150,'0h0H')](errorResponse,_0x24960b(0x12f,'[RXF'))}}}};}export function createAutoPoolOpenApiDocument(_0x36107f={}){const _0x5613d4=a33_0xb79ed5,_0x2c79dc={'tEPxb':function(_0x10e479,_0x2f0374){return _0x10e479(_0x2f0374);},'CNArl':_0x5613d4(0x158,'NR!d'),'enKzt':'1.0.0','MSPHS':_0x5613d4(0xbf,'NR!d'),'qXezP':'Orders','JmQKM':'All\x20crud\x20operations\x20for\x20Order\x20management','lqFwM':_0x5613d4(0x10c,'Cqlr'),'oeooK':_0x5613d4(0x119,'wHMd'),'tdkTy':'Inventory','XxCnG':_0x5613d4(0x114,'0h0H'),'ayZaV':_0x5613d4(0xc2,'2)v&'),'mCsbr':_0x5613d4(0x128,'8dZL'),'mEQdt':_0x5613d4(0xa1,'RQFK'),'kfPmH':_0x5613d4(0xdf,'nk&Z'),'CrrwW':function(_0x393e41,_0x5695e6,_0x5aac43,_0x24e37b,_0x5daeb8){return _0x393e41(_0x5695e6,_0x5aac43,_0x24e37b,_0x5daeb8);},'bfdGZ':_0x5613d4(0x122,'HifG'),'idoKi':'List\x20orders\x20by\x20type','yGTdP':function(_0x18994f,_0x1076f3,_0x228556,_0x37ddd7){return _0x18994f(_0x1076f3,_0x228556,_0x37ddd7);},'WhKRR':_0x5613d4(0x95,'[xMa'),'xCyaq':_0x5613d4(0x129,'wHMd'),'CQPps':'purchase','kiWcc':function(_0x449035,_0x44e74f,_0x49194b,_0xb13fb2,_0x4ba25f){return _0x449035(_0x44e74f,_0x49194b,_0xb13fb2,_0x4ba25f);},'vMtUg':_0x5613d4(0x112,'%cwK'),'qqUKF':_0x5613d4(0xf6,'NJAI'),'KsRXb':function(_0x4ec256,_0x2f67ac,_0x3282ef,_0x51f7b5,_0x4c51a6){return _0x4ec256(_0x2f67ac,_0x3282ef,_0x51f7b5,_0x4c51a6);},'CUlrq':_0x5613d4(0x10e,'[RXF'),'oNeAk':_0x5613d4(0x10b,')mmV'),'LBTFY':'array','ArRZP':function(_0x4d7792,_0x1765ab,_0x25acd1,_0x5b7299,_0x4e2fcd){return _0x4d7792(_0x1765ab,_0x25acd1,_0x5b7299,_0x4e2fcd);},'EHcnR':_0x5613d4(0xc6,'IvTP'),'xOdue':_0x5613d4(0xfa,'#o1j'),'GoJZf':function(_0x316cc0,_0x50e27d,_0x2cbe92,_0x3945f5,_0x3c0546){return _0x316cc0(_0x50e27d,_0x2cbe92,_0x3945f5,_0x3c0546);},'AicFK':_0x5613d4(0xe6,'mb[P'),'QzNEA':_0x5613d4(0xf1,'[xMa'),'fcYIK':_0x5613d4(0xf3,'5NH&'),'uDUZn':'start','XYJqv':_0x5613d4(0x101,'[RXF'),'yzpnB':function(_0x48512c,_0x5684f6,_0x26b132,_0x125061,_0x168543){return _0x48512c(_0x5684f6,_0x26b132,_0x125061,_0x168543);},'ntisw':_0x5613d4(0x9c,'i0En'),'oJKFO':_0x5613d4(0xac,')ke2'),'YJLYN':function(_0x46ce0f,_0x525b16){return _0x46ce0f(_0x525b16);},'YIXct':_0x5613d4(0x147,'NR!d'),'gblxO':function(_0x309464,_0x4bc9b6){return _0x309464(_0x4bc9b6);},'awiTI':_0x5613d4(0x142,'X2K!'),'ZNqhg':_0x5613d4(0xb9,'402K'),'YxiTA':function(_0x24b3e2,_0x10028a,_0x2eebdc){return _0x24b3e2(_0x10028a,_0x2eebdc);},'VellZ':_0x5613d4(0x161,'4jZ('),'ptWWd':_0x5613d4(0x118,'V$Ut'),'SuQQB':_0x5613d4(0x103,'0h0H'),'vDEFM':_0x5613d4(0xb2,'0h0H'),'NHPss':_0x5613d4(0xe0,'g4Xm'),'Ksjft':_0x5613d4(0x173,'NR!d'),'XcFst':function(_0x1cb343,_0x201664){return _0x1cb343(_0x201664);},'JLNTe':'Fetch\x20Order\x20Amount\x20Receivable','ghBEb':'This\x20api\x20is\x20used\x20fetch\x20the\x20total\x20due\x20amount\x20on\x20sales\x20orders','FEgGo':function(_0xa6062f,_0x1ef5c8){return _0xa6062f(_0x1ef5c8);},'qdWMb':'Orders\x20Payable\x20Amount','xpAou':_0x5613d4(0xfc,'Lx[K'),'fBrmU':_0x5613d4(0x10a,'i0En'),'QSrZQ':_0x5613d4(0x14e,')WoU'),'xVrHg':function(_0x33617a,_0x1a9aad){return _0x33617a(_0x1a9aad);},'KRPVR':'Fetch\x20All\x20Inventory','OQFhI':_0x5613d4(0xd7,'IvTP'),'Vymim':'Adjust\x20Inventory','ObxSC':_0x5613d4(0x144,'#o1j'),'ALuxC':'#/components/reqSchemas/adjust-inventory','pKzbG':function(_0x37f6e5,_0x46a0dd){return _0x37f6e5(_0x46a0dd);},'zFHsK':_0x5613d4(0x172,'[RXF'),'tuNkC':'This\x20api\x20is\x20used\x20to\x20Fetch\x20product\x20wise/grouped\x20total\x20inventory','UTydb':_0x5613d4(0x9a,'IvTP'),'FHWzg':'This\x20api\x20is\x20used\x20to\x20fetch\x20customer\x27s\x20current\x20month\x20expenses','vtxdu':function(_0xb0bdba,_0x256632){return _0xb0bdba(_0x256632);}},_0x4d635e=_0x2c79dc[_0x5613d4(0xd8,'TLDO')](normalizeServerUrl,_0x36107f[_0x5613d4(0xf9,'ryd^')]);return{'openapi':'3.1.0','info':{'title':_0x36107f[_0x5613d4(0x120,'%cwK')]??_0x2c79dc[_0x5613d4(0x116,')ke2')],'version':_0x36107f['version']??_0x2c79dc[_0x5613d4(0x121,'[RXF')],'description':_0x36107f[_0x5613d4(0xb8,'4xQ!')]??_0x2c79dc[_0x5613d4(0x166,'ryd^')]},'tags':[{'name':_0x2c79dc[_0x5613d4(0xaf,'AgwM')],'description':_0x2c79dc[_0x5613d4(0x10f,'6z!n')]},{'name':_0x2c79dc[_0x5613d4(0xa9,'[xMa')],'description':_0x2c79dc[_0x5613d4(0x137,'wHMd')]},{'name':_0x2c79dc['tdkTy'],'description':_0x2c79dc[_0x5613d4(0xc1,'mb[P')]},{'name':_0x2c79dc[_0x5613d4(0x13a,'6z!n')],'description':_0x2c79dc[_0x5613d4(0x107,'jMsu')]}],'servers':_0x36107f[_0x5613d4(0xf4,'6z!n')]??(_0x4d635e?[{'url':_0x4d635e}]:undefined),'components':{'reqSchemas':a33_0x29ac1e,'resSchemas':a33_0x33d267},'paths':{...crudPaths(_0x2c79dc[_0x5613d4(0x9d,'avgB')],_0x2c79dc[_0x5613d4(0x13d,'Cqlr')],_0x2c79dc['kfPmH'],[_0x2c79dc[_0x5613d4(0x111,')WoU')]]),..._0x2c79dc[_0x5613d4(0x14d,'%cwK')](crudPaths,_0x2c79dc[_0x5613d4(0xf0,'RQFK')],_0x2c79dc['qXezP'],_0x2c79dc[_0x5613d4(0xb0,'jMsu')],[_0x2c79dc[_0x5613d4(0x12c,'ryd^')]]),'orders/type/{order_type}':{'get':{'tags':[_0x2c79dc[_0x5613d4(0xea,'TLDO')]],'summary':_0x2c79dc['idoKi'],'description':_0x5613d4(0x11d,'DSEn'),'parameters':[_0x2c79dc[_0x5613d4(0xec,'Cqlr')](pathParam,_0x5613d4(0x125,'wkso'),_0x2c79dc['WhKRR'],{'type':_0x2c79dc[_0x5613d4(0x167,'4jZ(')],'enum':[_0x5613d4(0xdc,'i0En'),_0x2c79dc[_0x5613d4(0xa6,'D%Y6')]]}),_0x2c79dc['kiWcc'](queryParam,_0x2c79dc[_0x5613d4(0x170,'Lx[K')],_0x2c79dc['qqUKF'],![],{'type':_0x2c79dc[_0x5613d4(0xee,'V)AZ')]}),_0x2c79dc[_0x5613d4(0x141,')WoU')](queryParam,_0x2c79dc['CUlrq'],_0x2c79dc[_0x5613d4(0x131,'X2K!')],![],{'schema':{'type':_0x2c79dc['LBTFY'],'items':{'type':_0x2c79dc[_0x5613d4(0x164,'jMsu')],'enum':['0','1','2','3','4','5','6','7']}}}),_0x2c79dc[_0x5613d4(0x113,'TLDO')](queryParam,'include',_0x2c79dc[_0x5613d4(0x148,'5NH&')],![],{'type':_0x2c79dc['xCyaq'],'enum':[_0x2c79dc['xOdue']]}),_0x2c79dc['GoJZf'](queryParam,_0x2c79dc[_0x5613d4(0xe7,'0#z$')],_0x2c79dc[_0x5613d4(0xff,'V$Ut')],![],{'type':_0x2c79dc['fcYIK'],'default':0x1}),_0x2c79dc[_0x5613d4(0x168,'5NH&')](queryParam,_0x2c79dc[_0x5613d4(0xca,'D%Y6')],_0x2c79dc['XYJqv'],![],{'type':_0x2c79dc[_0x5613d4(0x163,'V$Ut')],'default':0x0}),_0x2c79dc[_0x5613d4(0x14a,'6z!n')](queryParam,_0x2c79dc['ntisw'],_0x2c79dc[_0x5613d4(0x139,'&dcZ')],![],{'type':'integer','default':0xa})],'responses':{0xc8:_0x2c79dc[_0x5613d4(0x154,'5NH&')](created,a33_0x33d267[_0x2c79dc[_0x5613d4(0x12c,'ryd^')]]),0x190:_0x2c79dc['YJLYN'](errorResponse,_0x2c79dc[_0x5613d4(0x100,'jMsu')]),0x1f4:_0x2c79dc[_0x5613d4(0xd1,'%cwK')](errorResponse,_0x2c79dc['awiTI'])}}},'/orders/{id}/items':{'get':{'tags':[_0x2c79dc[_0x5613d4(0xe9,'5NH&')]],'summary':_0x2c79dc[_0x5613d4(0x133,'blsH')],'description':_0x5613d4(0x153,'V)AZ'),'parameters':[_0x2c79dc[_0x5613d4(0xa3,'6z!n')](pathParam,'id',_0x2c79dc[_0x5613d4(0xf5,'V$Ut')])],'responses':{0xc8:_0x2c79dc[_0x5613d4(0x162,'mb[P')](ok,'')}}},'/orders/receivable':{'post':{'tags':[_0x2c79dc[_0x5613d4(0x15d,'8dZL')]],'summary':_0x2c79dc[_0x5613d4(0x11f,'#o1j')],'description':_0x2c79dc[_0x5613d4(0x156,'Cqlr')],'requestBody':{'required':!![],'content':{'application/json':{'schema':{'$ref':_0x5613d4(0x105,'IvTP')}}}},'responses':{0xc8:_0x2c79dc[_0x5613d4(0xaa,'1lGO')](ok,'')}}},'/orders/payable':{'post':{'tags':[_0x2c79dc[_0x5613d4(0xea,'TLDO')]],'summary':_0x2c79dc['vDEFM'],'description':_0x2c79dc[_0x5613d4(0xd4,'wkso')],'requestBody':{'required':!![],'content':{'application/json':{'schema':{'$ref':_0x2c79dc['Ksjft']}}}},'responses':{0xc8:_0x2c79dc[_0x5613d4(0xed,'8dZL')](ok,'')}}},'/orders/account-receivable':{'get':{'tags':[_0x2c79dc['qXezP']],'summary':_0x2c79dc['JLNTe'],'description':_0x2c79dc[_0x5613d4(0x94,'RQFK')],'responses':{0xc8:_0x2c79dc['FEgGo'](ok,'')}}},'/orders/account-payable':{'get':{'tags':[_0x2c79dc['qXezP']],'summary':_0x2c79dc[_0x5613d4(0x16f,'AgwM')],'description':_0x2c79dc[_0x5613d4(0xa7,'J1Oq')],'responses':{0xc8:_0x2c79dc['tEPxb'](ok,'')}}},'fetch-open-purchase-orders':{'post':{'tags':[_0x2c79dc[_0x5613d4(0xb3,'wHMd')]],'summary':_0x2c79dc['fBrmU'],'description':_0x2c79dc['QSrZQ'],'requestBody':{'required':!![],'content':{'application/json':{'schema':{'$ref':_0x5613d4(0x11c,'Lx[K')}}}},'responses':{0xc8:_0x2c79dc[_0x5613d4(0xab,'4jZ(')](ok,'')}}},'fetch-inventory':{'get':{'tags':[_0x2c79dc['tdkTy']],'summary':_0x2c79dc['KRPVR'],'description':_0x2c79dc[_0x5613d4(0xdb,'1lGO')],'responses':{0xc8:ok('')}}},'adjust-inventory':{'post':{'tags':[_0x2c79dc[_0x5613d4(0xc5,'Zl2I')]],'summary':_0x2c79dc[_0x5613d4(0x160,'J1Oq')],'description':_0x2c79dc[_0x5613d4(0x115,'RQFK')],'requestBody':{'required':!![],'content':{'application/json':{'schema':{'$ref':_0x2c79dc['ALuxC']}}}},'responses':{0xc8:_0x2c79dc['pKzbG'](ok,'')}}},'product-inventory':{'get':{'tags':[_0x5613d4(0xd0,'v4B3')],'summary':_0x2c79dc['zFHsK'],'description':_0x2c79dc[_0x5613d4(0x132,'lE8]')],'responses':{0xc8:_0x2c79dc[_0x5613d4(0xef,'wkso')](ok,'')}}},'fetch-customer-credits':{'post':{'tags':[_0x2c79dc[_0x5613d4(0x14b,'Lx[K')]],'summary':_0x2c79dc[_0x5613d4(0xf8,'TLDO')],'description':_0x2c79dc[_0x5613d4(0xa4,'[RXF')],'requestBody':{'required':!![],'content':{'application/json':{'schema':{'$ref':_0x2c79dc['Ksjft']}}}},'responses':{0xc8:_0x2c79dc[_0x5613d4(0x136,'mb[P')](ok,'')}}}}};}function a33_0x2fe5(_0x3d131e,_0x470aa4){_0x3d131e=_0x3d131e-0x94;const _0x934421=a33_0xc690();let _0x78ebfb=_0x934421[_0x3d131e];if(a33_0x2fe5['DsDSXZ']===undefined){var _0x602947=function(_0x2fa9f8){const _0x1077b9='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x541443='',_0x193cc0='',_0x1159c1=_0x541443+_0x602947,_0x329392=(''+function(){return 0x0;})['indexOf']('\x0a')!==-0x1;for(let _0xf9f170=0x0,_0x5697e6,_0x59aba9,_0x5f493d=0x0;_0x59aba9=_0x2fa9f8['charAt'](_0x5f493d++);~_0x59aba9&&(_0x5697e6=_0xf9f170%0x4?_0x5697e6*0x40+_0x59aba9:_0x59aba9,_0xf9f170++%0x4)?_0x541443+=_0x329392||_0x1159c1['charCodeAt'](_0x5f493d+0xa)-0xa!==0x0?String['fromCharCode'](0xff&_0x5697e6>>(-0x2*_0xf9f170&0x6)):_0xf9f170:0x0){_0x59aba9=_0x1077b9['indexOf'](_0x59aba9);}for(let _0xa2755=0x0,_0x4156f4=_0x541443['length'];_0xa2755<_0x4156f4;_0xa2755++){_0x193cc0+='%'+('00'+_0x541443['charCodeAt'](_0xa2755)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x193cc0);};const _0x5af2d6=function(_0x38f64a,_0x4fbe93){let _0x2db03b=[],_0x32992c=0x0,_0x27feb0,_0x18de97='';_0x38f64a=_0x602947(_0x38f64a);let _0x42fb48;for(_0x42fb48=0x0;_0x42fb48<0x100;_0x42fb48++){_0x2db03b[_0x42fb48]=_0x42fb48;}for(_0x42fb48=0x0;_0x42fb48<0x100;_0x42fb48++){_0x32992c=(_0x32992c+_0x2db03b[_0x42fb48]+_0x4fbe93['charCodeAt'](_0x42fb48%_0x4fbe93['length']))%0x100,_0x27feb0=_0x2db03b[_0x42fb48],_0x2db03b[_0x42fb48]=_0x2db03b[_0x32992c],_0x2db03b[_0x32992c]=_0x27feb0;}_0x42fb48=0x0,_0x32992c=0x0;for(let _0x390862=0x0;_0x390862<_0x38f64a['length'];_0x390862++){_0x42fb48=(_0x42fb48+0x1)%0x100,_0x32992c=(_0x32992c+_0x2db03b[_0x42fb48])%0x100,_0x27feb0=_0x2db03b[_0x42fb48],_0x2db03b[_0x42fb48]=_0x2db03b[_0x32992c],_0x2db03b[_0x32992c]=_0x27feb0,_0x18de97+=String['fromCharCode'](_0x38f64a['charCodeAt'](_0x390862)^_0x2db03b[(_0x2db03b[_0x42fb48]+_0x2db03b[_0x32992c])%0x100]);}return _0x18de97;};a33_0x2fe5['BPgKzG']=_0x5af2d6,a33_0x2fe5['LiKbta']={},a33_0x2fe5['DsDSXZ']=!![];}const _0xc69052=_0x934421[0x0];a33_0x2fe5['yakyZf']!==_0xc69052&&(a33_0x2fe5['LiKbta']={},a33_0x2fe5['yakyZf']=_0xc69052);const _0x2fe5b0=a33_0x2fe5['LiKbta'][_0x3d131e];if(_0x2fe5b0===undefined){if(a33_0x2fe5['FwZlFG']===undefined){const _0x1bafcd=function(_0x394aa7){this['nsnEYd']=_0x394aa7,this['UpIsAp']=[0x1,0x0,0x0],this['NbxTFu']=function(){return'newState';},this['kmbmex']='\x5c\x77\x2b\x20\x2a\x5c\x28\x5c\x29\x20\x2a\x7b\x5c\x77\x2b\x20\x2a',this['YHekhj']='\x5b\x27\x7c\x22\x5d\x2e\x2b\x5b\x27\x7c\x22\x5d\x3b\x3f\x20\x2a\x7d';};_0x1bafcd['prototype']['cWirDR']=function(){const _0x3314ce=new RegExp(this['kmbmex']+this['YHekhj']),_0x2f7403=_0x3314ce['test'](this['NbxTFu']['toString']())?--this['UpIsAp'][0x1]:--this['UpIsAp'][0x0];return this['DzrGuD'](_0x2f7403);},_0x1bafcd['prototype']['DzrGuD']=function(_0x3950dd){if(!Boolean(~_0x3950dd))return _0x3950dd;return this['bIRAvt'](this['nsnEYd']);},_0x1bafcd['prototype']['bIRAvt']=function(_0x2aa1fa){for(let _0x50cdb1=0x0,_0x47aa51=this['UpIsAp']['length'];_0x50cdb1<_0x47aa51;_0x50cdb1++){this['UpIsAp']['push'](Math['round'](Math['random']())),_0x47aa51=this['UpIsAp']['length'];}return _0x2aa1fa(this['UpIsAp'][0x0]);},(''+function(){return 0x0;})['indexOf']('\x0a')===-0x1&&new _0x1bafcd(a33_0x2fe5)['cWirDR'](),a33_0x2fe5['FwZlFG']=!![];}_0x78ebfb=a33_0x2fe5['BPgKzG'](_0x78ebfb,_0x470aa4),a33_0x2fe5['LiKbta'][_0x3d131e]=_0x78ebfb;}else _0x78ebfb=_0x2fe5b0;return _0x78ebfb;}function a33_0xc690(){const _0x4c8df0=['W6XjWRmOeW','h8kBW6/dRKS','cZRcRCo+W7yKza','WQzyW7KVWRy','dqzyW4ldMmo3W4S6FvWYfHNcGMddNSohWODCimoKW7lcJCoKW7JcQG','lqJdS0yEEq3dIa/dO3xdGINdM8k+WPq','i8kjW7xcQCkyW7XwjNGU','FuRdPSk4vCo8WOb+fmkx','rSowCvulWQW','qWHFW6VcLG','WPmfW5dcGCoVW4FcQ3lcTIVcS8o0pG','eSo1W6CZWRW','A3NcKMZcR8kaWO4UDCoeW5q','E8k3aCkHW5C','zCktW7pcIYpcPmo4W4OHWPBcOSo9W6dcUhq3tmkbW6XOWQXexhldOHaSpCkeCColt8kgWPWzW4lcT8kIsGFcSmoZv8oMWRldQW','ltBcSCoiW40','W44nrCkpW6i','rry8q1BdN8o+l8o5W6xcHSoOD1hcLCkNWQbzASkPW6FcGYdcTG','WQ0oW7NcSmojfGaJmmoNW63cS8oqW5b3nxdcK8oFWPLuW6ZdOG','W6vzWOZcMmk9WOpdRNJdLW7cHmofhmkbW49ZC2GmW5ldTColnapcLeK6wmoLWPNdL2TDycpcT8oGtmk0W4/cNCoxk8kXna','W7hdJaL9','WOHhWRG6iq','eaRcPCkuv8oIWPT1h8knDCovmwnJvCoCs8kCWQu5cc3cVSofW7RcKYldUKRdGSkCamoFfq7cReVdRtJdM8kmW7BdRa','W4S1WQRdTWhdP8oSAeGkW6OFDqrOWPH6pbbCWPFcJSo+WP/cOqFcTCoEubhcGru5W60zjSkcctuWW77dRSozz8kDW67dKSkRW5TsW7hcVCoMhwlcI8ogW41KgGZcGCoOkmkuaSkeWPNdMMS8iIJcUmkAb8ohWQbYo0LnlbvRkaqNW43dUCoAW7Kdvff/WQ4mWPyaWO8do8kMFCoWWRJdQCoZWOLWW4ddJG7dOSo+CqGcpJXhW65PWPddTmkOW73dGa0WW5GGW6nPdNvAW5u','WP0HW7xcV8om','o2XDbCkp','FgxcLxtcPq','umomw1Sk','W4X2W48VWQe7BG','W7XVa3eDjsq','fmk4FmkGWPJcQmoSCNPM','WOzUiqhdLfiFW6tcSH8','WO3dQmkmiIbzqwm','WOXaWR4PheddSSkK','vCkHW4tdScW5W6bal10UW5aejdBcKmk7WR5AWRCNlmoKW4pcMsjGW47dJ8ocWODTWRGiq8oSW7vvW6TFW5Dewq','W5DbWPldKCkWWPy','uKRcOCkdua','WRZdLXPt','WRTyiCocWQ4','zCoBWOqGBd7cV8oVWPriW5NcTgK','WOaRW7rVWPymWOS','zSohyLCBWQ3dTw9HW4BdQeq','WOHLnmoxWPa','W5DecLuc','WOKJW6tcMNC','pCkcBmk6WOS','vSkSWOLQW5RcLs8GW6ddHSk4va','lSoSWQxdUeBdGCkn','WQPqW6aXW7O','W4TqWO/dL8kv','o2qEWOujy8kUyvFdHSoBWQK','WQX4WPekiq','AbXuW4hcJq','fCopWQVcNhldRSk/W7DOWO7cUmoaW6C','kmkMW6GhWRSp','h8koW5FcOCk4','Btr4W7FcIG','ySkWW5dcICkFWP48Fq','DSo8WQhdR8kJ','nCo3W7mCWPm','W6TVhwimmItcO8opW6FdH8k/','v8klW77dNZxcPq','h3bJiColW70TW4VdL8kPDCoYWQJdISoPWR3dNCovWRGBDxxcH3BcLSkbELKKlGhcHhjDWQ9WWPZcH8keW5VdJmofW48xv8oeW7ZdUSkQW7pdV8oEks4aW5ZcPMtdG3RdVwVcR2e','w8kQnmkdW60','z8knW7RdIJtcS8oP','AmkHbSk5rJJcQbVdVeXtWQ/cQcCH','hSklW6OBWOO','WQXQfZldGW','Cb9+W47cMq','uLZcNmkABa','W5rhWOxdNSk3WONdI33cGWK','s37cK2/cLW','omoHW5uNWPNcNgT5WQ7cGCkZamosya0eWPP3xtxcV8khWR3cGSoKpw8hWQq2tvJdJt8lWQBdNM56WRFcKqZdKsqZW75WWOlcQXpcOCkGW5bftLPgyH/cQfuuWQFdUG','W7hcJrvqW7CoW6yPW51Nf8o0WQRdGsqBv8ktWOH4pSkiWO7dP8o1WQvxW5m','xmkVW5VdIa0','x8kTW6ZdQfGdW5W','FWVdPvj/rM8','W6NdMMarr8kHmCkxWRZcGMSFWQJcTNhcLfatW4ZcL8kwj8ouFCkFtCoTbtNdRCowjmowW7ZdTxf3WQpdKMtcICkqmgXUyGJdOSouW6mLfftcTCovnmkXWRFcOabmWRtcQSkmW71ZWRH+u24BW4P1d8kaWPy','aSkjW4uSWPy','WPVdJabEW7yxW61NW5fT','j8kDW5BcNCkY','kSkRtmktWQq','CSk7h8k7qxhcNeNdOqLJWORcHa','WQX1WQWWqHhdISk+','W6RdJGv+BbFcQa','tmkpk8kxW6O','WPGFW7/cUSopuq','zCkvW43cQH8','ttVdReTC','nCkeW5DVna','z8oqWOldNmkV','W6ZcRCkKeaj7vgbUhSoDWQiTevxdPSoo','WOvUW5qmW4e','WO0iW5tcMSoQ','cSkBW6xdRuG','smkAW7hdJdtcVG','WODtfmoWWQ0','W4tcM8kVeHS','emkWW5STWRO','CCoBrCoRFdVdG8knsWpdNqW','b0STtui','W5GSCLdcNZTyWQVcLH0dsMXJ','W5BdNK0Rla','gXpdULqsC33dIWlcQW','v8ohW6tcO8kDW6nmo3GZW77dNCohWRqqWOZdGveYkgRcLmkIWR0','W6WHWPGuuW','rwJcSSkUxq','WR1lW78TW6u','C8ohzeiwW7/cPxH8W5ddSLvvW715DZDpB8oxW57dJHe','aSoGe8k3rYhcO1xdQ0DwWQNdOIyWW5tdG0LItmo+Fmk7W5D0WR9UBuPRjmoiW48MkvxdVq','btZcI8oEW6W','W44aWRW9eCoZWQHdiNG','fCoZW6BcSSku','WOJdRGRdHCknpW','qCkDW63cPaa','kbxcUCozW5G','gSoSWQhdT0/cGSkTW47cTCkAECoyW60','dCkCh8kTbq','jWzcW4BdHmk/','WR/dPYDBW64','W6ZdKbr1sGlcSW','hSoSWQxdU0K','W6KQWPWTqXBdVSkF','tspcQmoPW6SdBCo0sun3','mIXiW7xdLW','ub1NW7tcMG','C8oQr1Sz','W5L6h3Gq','bCk4lCkRoq','sCozWQ7dMSk3','gCoQmmkuW6OfWOn+WOHFcCo/WRFcNCoUW6ZcS8o+hez1wSobwa','W60dWP4VlG','W7hdUZbOtW','W4tcJSkKoW0','W4m2ACkFW6SDB1FcLSkJW55gW61+W5JdUSkBWQOQWQn/W6ZdN8kLW58ZWRe','WPLwWPiLja','W4HFnMmq','W6WDWQOJyq','a8kaW7NdTMK','ddzIW7VdKq','ySkAW6VdIcJdTSoDW494WPJcSmo0W7FdUu8Sr8kkW607','W5vTWOxdGSko','WPSLdhSemgVcQmoyW7VdNmk+vef2vaVcM0nZg8kCrmobadtcTSo2W4DqxSk1W5JcNG','A3fU','W5BcVvxcKSoDEX/dO8oCsvFcKSkW','W5yWWQ0VFG','AtDAW5zcomkDvhBdImoM','lJZcQCkwWQlcHSkDp2LXW4hcQSoYfYRdKmkx','W6pcM0ymWQngWReSW5zdb8oIW4e','a8kyWQVdVmk2gSk6va','W5PAWRJdOCksbMStn8o4W73cJSob','W4/cG8oAb8kN','W7edWP4fgI3dVCkp','ymk/gCo4tJ7cR07dO0XmWQ7cRca8W4RdVGPSrSoHpCk8WPb+W61zFfCLp8kjW4z5nbddVhmeqrqGWQPHwvZcMmoAWPC/W7z9WPBdPCkAWOGODSkmWP8xW7/dSCkKigpdJSkUjZ4IW4FcNchdMmoDWO3dJrZdQa1DW6exlw3cOxThWQyYWQ3dUhNdOHZcHCoKo8k+hSkeWPbGWPC/lSk6imoeW4ChW4OaW6/cLd7dPHztWPGOWOXJj8oOWRtdMgOomcawsColW5zrWPRcUmkzW4JcUZGRk2pcHSorW4C/pwztCCoFWRD9umoBW6JcUM/dT1/cTmoNemkXW6FcSCoNAeddOSkSW6ddGCkbWRJdQ1fcFaJcReXeW6GPkmkjySoGta','b3f5jSolW50XW47dLW','WOrCW5S7W4G','emo1W7NcRmk6WRa/Aq','jCkggCk+','zSk9W5ZdKGW','W7NcPCoYkSks','fCoNWRBdUfldHSknWPBcT8kAE8okW7WszwJdJWTfW57cICorWRGoFW','kHfEW4ddIq','W44GWR0Vva3cSmkDgX/dJ1W','cgPVm8kFW7L9','m8kTkmkbja','cctdR3qE','nGlcHSoFW4W','WR4fWPRdT0FdRa','zWrJW6/cOG','rvtcJCknuq','WQ7dOHBdHCkap0NdHmob','B27cJwdcJW','WO14W5aeWR0','WQddQrtcGa','WQDufrFdLq','yN/cJNy','WR47W4JcP8oU','cmoHWRZdPWFdG8kyW5/dPCkwzmklW70ezcZcNrPzWPhcUSogWQ8izdZcUbqVrq/dM8ovquzXqSk6W7qJWP5rWRFcMSkKrmk9xmomf38AjcdcG2z0Dq','tSkaa8kdW6u','W4vAWOFdGmk0','W7C4WQa0dG','W4RdRYz4za','oajaW4tdGW','pu7cSquJaY/cRXnsWQvdWPldTW','rdXFW5rComkjahBdGW','wX/dTfrYwMNdQIi','WOddKMRcKbZdKXiTaLLapmojmfe7WOq7BYSdW6f3x8ozWODOufr4pSo7qSongmkaWO7dHCkbomkNmCoEWRBdUINcQWbiWOzJFwvrt2LugqJcTYzjjdNcQLe','E8kaoCkbW4e','svyVsvxdJSoHkmkYW6hcGCo0nG','W54UFvtcKdOtW7lcIqiyza','ctBcUSknWQa','WRFdLw3cKeJdGbCNvL9b','WRHwW7KI','WRmNW6DfWRW','WRjqamoBWRm','kSkBW6WpWOG','s8kDnSkbW5C','FmomzKasWRBcSsPHW5hdTKneWQ5K','dCkVW5pcQmkG','tmkUW67cOZS','W4xdSxadfG','WPLxpWBdOq','adlcRCoCW5q','W4utWQW5n8kYWR5wn25oWPNdPtuWiaOoWOpdPe/cQqi','zeRcLg7cRW','mSkTW70qWR8cmq','EGb8W5BcVNnr','WR0oW6hcV8o7','f8kEW4nJmwVdQmoeW512W5C','eSoMWQhcTehdJCkDW5JcOq','B8krkSkFW6u','WRPYiCoEWPCKlCoDrMO','jgPUn8kzW5uPW4FcMSkZ','fCogWQ/cMhNdRSk1W4vVWRpcTSo9W5y','z03cR8kigSoZWOrYwSkkCSkgA2jJqmkVtSkrWRq3ax7dPCocW6/dLJJcUe7dLSkcq8otarJdQqFdRYxdISkhW7dcVZVcQ8o7W4hcMmo1l8oLWQ7cNdFcSmkrWQFdHSkRW7GC','WQVdMtpcOgPkW6al','WRbxWRqO','WROrW4pcLSoG','k8krW4tdR00','zSowCvmkWRBcU20ZW4BdOLvoWQ90osHezCogW4K','esdcU8oYW6am','CmkxW7BdMgdcT8o9W4CHWPdcOCk4W6FcQMu6a8kBW7bOWQXowJhdG142mCkzCCkeuSkjW5KFWOZcQSkItqldT8oLw8oVWRNdRmkshSoEdSoVra','W6yxWQW','F8kMWRBdU0RdKSkhW5JcOmkry8oyWQCfzdNdRG1EW5tcKCocWQHey27cVr0XsbBdJSojauC0ua'];a33_0xc690=function(){return _0x4c8df0;};return a33_0xc690();}export function createAutoPoolOpenApiConfig(_0x35625={}){const _0x47a751=a33_0xb79ed5,_0xf09736={'mJGEm':'/api','pmTpZ':_0x47a751(0xe2,'F#A0'),'PTajR':function(_0x29009f,_0x4d7979){return _0x29009f(_0x4d7979);}},_0x2e6a73=_0x35625['openApi']?.[_0x47a751(0x14c,'wHMd')]??_0x35625[_0x47a751(0x16d,')mmV')]??_0xf09736['mJGEm'];return{'path':_0x35625['openApiPath']??_0xf09736['pmTpZ'],'document':_0xf09736['PTajR'](createAutoPoolOpenApiDocument,{..._0x35625[_0x47a751(0x15a,'1lGO')],'prefixPath':_0x2e6a73})};}export function registerOpenApiJsonRoute(_0x5d27a8,_0x2f0df4,_0xa11799={}){const _0x1b7cb4=a33_0xb79ed5,_0x3adbe3={'FsljA':'/openapi.json'},_0x29e101=_0xa11799['path']??_0x3adbe3[_0x1b7cb4(0x96,'2)v&')];_0x5d27a8[_0x1b7cb4(0x104,'[xMa')](_0x29e101,(_0xb323c4,_0x14cd66)=>{const _0x447e35=_0x1b7cb4;if(_0x14cd66[_0x447e35(0xc3,'D%Y6')])return _0x14cd66['code'](0xc8)[_0x447e35(0xfe,'&dcZ')](_0x2f0df4);return _0x14cd66[_0x447e35(0x143,'0h0H')]?.(0xc8)[_0x447e35(0xd5,'%cwK')](_0x2f0df4);});}
+import reqSchemas from "./open-api-schema/req-schema.js";
+import resSchemas from "./open-api-schema/res-schema.js";
+export const queryParam = (name, description, required = false, schema = { type: "string" }) => ({
+    name,
+    in: "query",
+    required,
+    description,
+    schema,
+});
+function ok(schema) {
+    return {
+        description: "OK",
+        content: {
+            "application/json": {
+                schema,
+            },
+        },
+    };
+}
+function created(schema) {
+    return {
+        description: "Created",
+        content: {
+            "application/json": {
+                schema,
+            },
+        },
+    };
+}
+function noContent() {
+    return {
+        description: "No Content",
+    };
+}
+function errorResponse(description) {
+    return {
+        description,
+        content: {
+            "application/json": {
+                schema: { $ref: "#/components/schemas/ErrorResponse" },
+            },
+        },
+    };
+}
+// function pathParam(name: string, description: string) {
+//   return {
+//     name,
+//     description,
+//   };
+// }
+export const pathParam = (name, description, schema = { type: "string" }) => ({
+    name,
+    in: "path",
+    required: true,
+    description,
+    schema,
+});
+function normalizeServerUrl(prefixPath) {
+    if (!prefixPath) {
+        return undefined;
+    }
+    const trimmed = prefixPath.trim();
+    if (!trimmed) {
+        return undefined;
+    }
+    if (trimmed === "/") {
+        return "/";
+    }
+    return trimmed.startsWith("/")
+        ? trimmed.replace(/\/+$/, "")
+        : `/${trimmed.replace(/\/+$/, "")}`;
+}
+function objectSchema(properties, required = [], example) {
+    return {
+        type: "object",
+        properties,
+        ...(required.length ? { required } : {}),
+        ...(example ? { example } : {}),
+    };
+}
+function withProductSchema(baseSchema) {
+    return {
+        allOf: [
+            baseSchema,
+            {
+                type: "object",
+                properties: {
+                    product: {
+                        anyOf: [{ $ref: "#/components/schemas/Product" }, { type: "null" }],
+                    },
+                },
+            },
+        ],
+    };
+}
+function withProductsSchema(baseSchema) {
+    return {
+        allOf: [
+            baseSchema,
+            {
+                type: "object",
+                properties: {
+                    items: {
+                        type: "array",
+                        items: withProductSchema({
+                            type: "object",
+                            additionalProperties: true,
+                        }),
+                    },
+                    products: {
+                        type: "array",
+                        items: withProductSchema({
+                            type: "object",
+                            additionalProperties: true,
+                        }),
+                    },
+                },
+            },
+        ],
+    };
+}
+function crudPaths(path, reqTitle, schema, tags) {
+    const requestSchemaRef = { $ref: `#/components/reqSchemas/${schema}` };
+    const responseSchemaRef = {
+        $ref: `#/components/resSchemas/${schema}`,
+    };
+    return {
+        [path]: {
+            get: {
+                tags: tags,
+                summary: `List All ${reqTitle}`,
+                responses: {
+                    200: ok({ type: "array" }),
+                    500: errorResponse("Server error"),
+                },
+            },
+            post: {
+                tags: tags,
+                summary: `Create ${reqTitle}`,
+                requestBody: {
+                    required: true,
+                    content: {
+                        "application/json": {
+                            schema: requestSchemaRef,
+                        },
+                    },
+                },
+                responses: {
+                    200: created(responseSchemaRef),
+                    400: errorResponse("Invalid request"),
+                    500: errorResponse("Server error"),
+                },
+            },
+        },
+        [`${path}/{id}`]: {
+            get: {
+                tags: tags,
+                summary: `Get ${reqTitle} by id`,
+                parameters: [pathParam("id", `${reqTitle} id`)],
+                responses: {
+                    200: ok(responseSchemaRef),
+                    400: errorResponse("Invalid id"),
+                    404: errorResponse("Not found"),
+                    500: errorResponse("Server error"),
+                },
+            },
+            put: {
+                tags: tags,
+                summary: `Update ${reqTitle} info`,
+                parameters: [pathParam("id", "Order Id", { type: "integer" })],
+                requestBody: {
+                    required: true,
+                    content: {
+                        "application/json": {
+                            schema: { $ref: `#/components/reqSchemas/${schema}-update` },
+                        },
+                    },
+                },
+                responses: {
+                    200: "success",
+                    400: errorResponse("Invalid request"),
+                    404: errorResponse("Not found"),
+                    500: errorResponse("Server error"),
+                },
+            },
+            delete: {
+                tags: tags,
+                summary: `Delete ${reqTitle} by id`,
+                parameters: [pathParam("id", `${reqTitle} id`)],
+                responses: {
+                    204: noContent(),
+                    400: errorResponse("Invalid id"),
+                    404: errorResponse("Not found"),
+                    500: errorResponse("Server error"),
+                },
+            },
+        },
+    };
+}
+export function createAutoPoolOpenApiDocument(options = {}) {
+    const prefixServerUrl = normalizeServerUrl(options.prefixPath);
+    return {
+        openapi: "3.1.0",
+        info: {
+            title: options.title ?? "Stock Pro API",
+            version: options.version ?? "1.0.0",
+            description: options.description ??
+                "Api documentation for the Stock pro routes, product CRUD, and inventory-management actions. Product details in the docs reflect a configurable example model and may differ in host apps or tests.",
+        },
+        tags: [
+            {
+                name: "Orders",
+                description: "All crud operations for Order management",
+            },
+            {
+                name: "Warehouses",
+                description: "All crud operations for Warehouses management",
+            },
+            {
+                name: "Inventory",
+                description: "All crud operations for Inventories management",
+            },
+            {
+                name: "Customer",
+                description: "All crud operations for Customer management",
+            },
+        ],
+        servers: options.servers ??
+            (prefixServerUrl ? [{ url: prefixServerUrl }] : undefined),
+        components: {
+            reqSchemas,
+            resSchemas,
+        },
+        paths: {
+            ...crudPaths("/warehouses", "Warehouse", "Warehouse", ["Warehouses"]),
+            ...crudPaths("/orders", "Orders", "Orders", ["Orders"]),
+            "orders/type/{order_type}": {
+                get: {
+                    tags: ["Orders"],
+                    summary: "List orders by type",
+                    description: "URI /orders/type/{order_type}?status={status}&include={orderItems}&customer_id={customer_id} \n status and include query params are optional",
+                    parameters: [
+                        pathParam("order_type", "Order type", {
+                            type: "string",
+                            enum: ["sales", "purchase"],
+                        }),
+                        queryParam("customer_id", "Customer Id", false, {
+                            type: "string",
+                        }),
+                        queryParam("status", "Filter by status", false, {
+                            schema: {
+                                type: "array",
+                                items: {
+                                    type: "string",
+                                    enum: ["0", "1", "2", "3", "4", "5", "6", "7"],
+                                },
+                            },
+                        }),
+                        queryParam("include", "Include related resources", false, {
+                            type: "string",
+                            enum: ["orderItems"],
+                        }),
+                        queryParam("draw", "DataTables draw counter", false, {
+                            type: "integer",
+                            default: 1,
+                        }),
+                        queryParam("start", "Starting record index", false, {
+                            type: "integer",
+                            default: 0,
+                        }),
+                        queryParam("length", "Number of records to return", false, {
+                            type: "integer",
+                            default: 10,
+                        }),
+                    ],
+                    responses: {
+                        200: created(resSchemas["Orders"]),
+                        400: errorResponse("Invalid request"),
+                        500: errorResponse("Server error"),
+                    },
+                },
+            },
+            "/orders/{id}/items": {
+                get: {
+                    tags: ["Orders"],
+                    summary: "Fetch Order Items",
+                    description: "This api is used fetch order items by order id you will product info as well",
+                    parameters: [pathParam("id", "Purchase order id")],
+                    responses: {
+                        200: ok(""),
+                    },
+                },
+            },
+            "/orders/receivable": {
+                post: {
+                    tags: ["Orders"],
+                    summary: "Fetch Receivable Orders",
+                    description: "This api is used to fetch list of unpaid sales order",
+                    requestBody: {
+                        required: true,
+                        content: {
+                            "application/json": {
+                                schema: {
+                                    $ref: "#/components/reqSchemas/order-pay-res",
+                                },
+                            },
+                        },
+                    },
+                    responses: {
+                        200: ok(""),
+                    },
+                },
+            },
+            "/orders/payable": {
+                post: {
+                    tags: ["Orders"],
+                    summary: "Fetch Payable Orders",
+                    description: "This api is used to fetch list of purchase orders except completed",
+                    requestBody: {
+                        required: true,
+                        content: {
+                            "application/json": {
+                                schema: {
+                                    $ref: "#/components/reqSchemas/order-pay-res",
+                                },
+                            },
+                        },
+                    },
+                    responses: {
+                        200: ok(""),
+                    },
+                },
+            },
+            "/orders/account-receivable": {
+                get: {
+                    tags: ["Orders"],
+                    summary: "Fetch Order Amount Receivable",
+                    description: "This api is used fetch the total due amount on sales orders",
+                    responses: {
+                        200: ok(""),
+                    },
+                },
+            },
+            "/orders/account-payable": {
+                get: {
+                    tags: ["Orders"],
+                    summary: "Orders Payable Amount",
+                    description: "This api is used fetch the total due amount on purchase orders",
+                    responses: {
+                        200: ok(""),
+                    },
+                },
+            },
+            "fetch-open-purchase-orders": {
+                post: {
+                    tags: ["Orders"],
+                    summary: "Fetch open purchase orders",
+                    description: "Fetch open purchase orders using product quantity and product id",
+                    requestBody: {
+                        required: true,
+                        content: {
+                            "application/json": {
+                                schema: {
+                                    $ref: "#/components/reqSchemas/open-purchase-orders",
+                                },
+                            },
+                        },
+                    },
+                    responses: {
+                        200: ok(""),
+                    },
+                },
+            },
+            "fetch-inventory": {
+                get: {
+                    tags: ["Inventory"],
+                    summary: "Fetch All Inventory",
+                    description: "This api is used to Fetch all items available in inventory",
+                    responses: {
+                        200: ok(""),
+                    },
+                },
+            },
+            "adjust-inventory": {
+                post: {
+                    tags: ["Inventory"],
+                    summary: "Adjust Inventory",
+                    description: "This api is used to adjust the quantity of products in inventory",
+                    requestBody: {
+                        required: true,
+                        content: {
+                            "application/json": {
+                                schema: {
+                                    $ref: "#/components/reqSchemas/adjust-inventory",
+                                },
+                            },
+                        },
+                    },
+                    responses: {
+                        200: ok(""),
+                    },
+                },
+            },
+            "product-inventory": {
+                get: {
+                    tags: ["Inventory"],
+                    summary: "Fetch product inventory",
+                    description: "This api is used to Fetch product wise/grouped total inventory",
+                    responses: {
+                        200: ok(""),
+                    },
+                },
+            },
+            "fetch-customer-credits": {
+                post: {
+                    tags: ["Customer"],
+                    summary: "Fetch Expense",
+                    description: "This api is used to fetch customer's current month expenses",
+                    requestBody: {
+                        required: true,
+                        content: {
+                            "application/json": {
+                                schema: {
+                                    $ref: "#/components/reqSchemas/order-pay-res",
+                                },
+                            },
+                        },
+                    },
+                    responses: {
+                        200: ok(""),
+                    },
+                },
+            },
+            // ...crudPaths("/products", "Product", "products", "Product"),
+            // "/inventories/warehouse/{warehouseId}": {
+            //   get: {
+            //     summary: "List inventory by warehouse",
+            //     parameters: [pathParam("warehouseId", "Warehouse id")],
+            //     responses: {
+            //       200: ok({
+            //         type: "array",
+            //         items: { $ref: "#/components/schemas/Inventory" },
+            //       }),
+            //       400: errorResponse("Invalid warehouse id"),
+            //     },
+            //   },
+            // },
+            // "/inventories/product/{productId}": {
+            //   get: {
+            //     summary: "List inventory by product",
+            //     parameters: [pathParam("productId", "Product id")],
+            //     responses: {
+            //       200: ok({
+            //         type: "array",
+            //         items: { $ref: "#/components/schemas/Inventory" },
+            //       }),
+            //       400: errorResponse("Invalid product id"),
+            //     },
+            //   },
+            // },
+            // "/inventories/product/{productId}/warehouse/{warehouseId}": {
+            //   get: {
+            //     summary: "Get inventory by product and warehouse",
+            //     parameters: [
+            //       pathParam("productId", "Product id"),
+            //       pathParam("warehouseId", "Warehouse id"),
+            //     ],
+            //     responses: {
+            //       200: ok({ $ref: "#/components/schemas/Inventory" }),
+            //       400: errorResponse("Invalid ids"),
+            //       404: errorResponse("Not found"),
+            //     },
+            //   },
+            // },
+            // "/inventories/adjust-stock": {
+            //   post: {
+            //     summary: "Adjust inventory stock",
+            //     requestBody: {
+            //       required: true,
+            //       content: {
+            //         "application/json": {
+            //           schema: { $ref: "#/components/schemas/AdjustStockRequest" },
+            //         },
+            //       },
+            //     },
+            //     responses: {
+            //       200: ok({ $ref: "#/components/schemas/Inventory" }),
+            //       400: errorResponse("Invalid request"),
+            //       404: errorResponse("Inventory not found"),
+            //     },
+            //   },
+            // },
+            // ...crudPaths(
+            //   "/purchase-order-items",
+            //   "OrderItems",
+            //   "purchase-order-items",
+            //   "OrderItems",
+            // ),
+            // "/purchase-order-items/by-order/{orderId}": {
+            //   get: {
+            //     summary: "List purchase order items by order",
+            //     parameters: [pathParam("orderId", "Purchase order id")],
+            //     responses: {
+            //       200: ok({
+            //         type: "array",
+            //         items: { $ref: "#/components/schemas/OrderItems" },
+            //       }),
+            //     },
+            //   },
+            // },
+            // ...crudPaths("/sales-orders", "Orders", "sales-orders", "Orders"),
+            // "/sales-orders/{id}/items": {
+            //   get: {
+            //     summary: "Get sales order with items",
+            //     parameters: [pathParam("id", "Sales order id")],
+            //     responses: {
+            //       200: ok({ $ref: "#/components/schemas/Orders" }),
+            //     },
+            //   },
+            // },
+            // ...crudPaths(
+            //   "/sales-order-items",
+            //   "OrderItems",
+            //   "sales-order-items",
+            //   "OrderItems",
+            // ),
+            // "/sales-order-items/by-order/{orderId}": {
+            //   get: {
+            //     summary: "List sales order items by order",
+            //     parameters: [pathParam("orderId", "Sales order id")],
+            //     responses: {
+            //       200: ok({
+            //         type: "array",
+            //         items: { $ref: "#/components/schemas/OrderItems" },
+            //       }),
+            //     },
+            //   },
+            // },
+            // ...crudPaths(
+            //   "/sales-order-item-allocations",
+            //   "SalesOrderItemAllocation",
+            //   "sales-order-item-allocations",
+            //   "SalesOrderItemAllocation",
+            // ),
+            // "/sales-order-item-allocations/by-warehouse/{warehouseId}": {
+            //   get: {
+            //     summary: "List allocations by warehouse",
+            //     parameters: [pathParam("warehouseId", "Warehouse id")],
+            //     responses: {
+            //       200: ok({
+            //         type: "array",
+            //         items: { $ref: "#/components/schemas/SalesOrderItemAllocation" },
+            //       }),
+            //     },
+            //   },
+            // },
+            // "/sales-order-item-allocations/by-order-item/{orderItemId}": {
+            //   get: {
+            //     summary: "List allocations by sales order item",
+            //     parameters: [pathParam("orderItemId", "Sales order item id")],
+            //     responses: {
+            //       200: ok({
+            //         type: "array",
+            //         items: { $ref: "#/components/schemas/SalesOrderItemAllocation" },
+            //       }),
+            //     },
+            //   },
+            // },
+            // "/query/sales-order-items/{salesOrderItemId}/products": {
+            //   get: {
+            //     summary: "Get sales order item with product",
+            //     parameters: [pathParam("salesOrderItemId", "Sales order item id")],
+            //     responses: {
+            //       200: ok(
+            //         withProductSchema({
+            //           $ref: "#/components/schemas/OrderItems",
+            //         }),
+            //       ),
+            //       404: errorResponse("Not found"),
+            //       400: errorResponse("Invalid sales order item id"),
+            //     },
+            //   },
+            // },
+            // "/query/sales-orders/by-business/{businessId}/products": {
+            //   get: {
+            //     summary: "List sales orders with products",
+            //     parameters: [pathParam("businessId", "Business id")],
+            //     responses: {
+            //       200: ok({
+            //         type: "array",
+            //         items: withProductsSchema({
+            //           $ref: "#/components/schemas/Orders",
+            //         }),
+            //       }),
+            //       400: errorResponse("Invalid business id"),
+            //     },
+            //   },
+            // },
+            // "/query/sales-orders/{salesOrderId}/products": {
+            //   get: {
+            //     summary: "Get sales order with products",
+            //     parameters: [pathParam("salesOrderId", "Sales order id")],
+            //     responses: {
+            //       200: ok(
+            //         withProductsSchema({ $ref: "#/components/schemas/Orders" }),
+            //       ),
+            //       404: errorResponse("Not found"),
+            //       400: errorResponse("Invalid sales order id"),
+            //     },
+            //   },
+            // },
+            // "/query/purchase-order-items/{purchaseOrderItemId}/products": {
+            //   get: {
+            //     summary: "Get purchase order item with product",
+            //     parameters: [
+            //       pathParam("purchaseOrderItemId", "Purchase order item id"),
+            //     ],
+            //     responses: {
+            //       200: ok(
+            //         withProductSchema({
+            //           $ref: "#/components/schemas/OrderItems",
+            //         }),
+            //       ),
+            //       404: errorResponse("Not found"),
+            //       400: errorResponse("Invalid purchase order item id"),
+            //     },
+            //   },
+            // },
+            // "/query/purchase-orders/products": {
+            //   post: {
+            //     summary: "List purchase orders with products",
+            //     requestBody: {
+            //       required: true,
+            //       content: {
+            //         "application/json": {
+            //           schema: objectSchema(
+            //             {
+            //               businessId: { type: "integer", minimum: 1 },
+            //               createdBy: { type: "integer", minimum: 1 },
+            //             },
+            //             [],
+            //           ),
+            //         },
+            //       },
+            //     },
+            //     responses: {
+            //       200: ok({
+            //         type: "array",
+            //         items: withProductsSchema({
+            //           $ref: "#/components/schemas/Orders",
+            //         }),
+            //       }),
+            //       400: errorResponse("Invalid request"),
+            //     },
+            //   },
+            // },
+            // "/query/purchase-orders/{purchaseOrderId}/products": {
+            //   get: {
+            //     summary: "Get purchase order with products",
+            //     parameters: [pathParam("purchaseOrderId", "Purchase order id")],
+            //     responses: {
+            //       200: ok(
+            //         withProductsSchema({
+            //           $ref: "#/components/schemas/Orders",
+            //         }),
+            //       ),
+            //       404: errorResponse("Not found"),
+            //       400: errorResponse("Invalid purchase order id"),
+            //     },
+            //   },
+            // },
+            // "/query/inventory/{productId}/products": {
+            //   get: {
+            //     summary: "List inventory with products",
+            //     parameters: [pathParam("productId", "Product id")],
+            //     responses: {
+            //       200: ok({
+            //         type: "array",
+            //         items: withProductSchema({
+            //           $ref: "#/components/schemas/Inventory",
+            //         }),
+            //       }),
+            //       400: errorResponse("Invalid product id"),
+            //     },
+            //   },
+            // },
+            // "/inventory-management/purchase-orders/{purchaseOrderId}/receive": {
+            //   post: {
+            //     summary: "Receive a purchase order",
+            //     parameters: [pathParam("purchaseOrderId", "Purchase order id")],
+            //     responses: {
+            //       200: ok({ $ref: "#/components/schemas/Orders" }),
+            //     },
+            //   },
+            // },
+            // "/inventory-management/sales-orders/{salesOrderId}/allocate": {
+            //   post: {
+            //     summary: "Allocate inventory for a sales order",
+            //     parameters: [pathParam("salesOrderId", "Sales order id")],
+            //     responses: {
+            //       200: ok({ $ref: "#/components/schemas/Orders" }),
+            //     },
+            //   },
+            // },
+            // "/inventory-management/sales-orders/{salesOrderId}/ship": {
+            //   post: {
+            //     summary: "Mark a sales order as shipped",
+            //     parameters: [pathParam("salesOrderId", "Sales order id")],
+            //     responses: {
+            //       200: ok({ $ref: "#/components/schemas/Orders" }),
+            //     },
+            //   },
+            // },
+            // "/inventory-management/sales-orders/{salesOrderId}/cancel": {
+            //   post: {
+            //     summary: "Cancel a sales order",
+            //     parameters: [pathParam("salesOrderId", "Sales order id")],
+            //     responses: {
+            //       200: ok({ $ref: "#/components/schemas/Orders" }),
+            //     },
+            //   },
+            // },
+            // "/inventory-management/stock/transfer": {
+            //   post: {
+            //     summary: "Transfer stock between warehouses",
+            //     requestBody: {
+            //       required: true,
+            //       content: {
+            //         "application/json": {
+            //           schema: { $ref: "#/components/schemas/TransferStockRequest" },
+            //         },
+            //       },
+            //     },
+            //     responses: {
+            //       200: ok({
+            //         type: "object",
+            //         properties: {
+            //           source: { $ref: "#/components/schemas/Inventory" },
+            //           target: { $ref: "#/components/schemas/Inventory" },
+            //         },
+            //       }),
+            //     },
+            //   },
+            // },
+        },
+    };
+}
+export function createAutoPoolOpenApiConfig(options = {}) {
+    const prefixPath = options.openApi?.prefixPath ?? options.prefixPath ?? "/api";
+    return {
+        path: options.openApiPath ?? "/openapi.json",
+        document: createAutoPoolOpenApiDocument({
+            ...options.openApi,
+            prefixPath,
+        }),
+    };
+}
+export function registerOpenApiJsonRoute(target, document, options = {}) {
+    const path = options.path ?? "/openapi.json";
+    target.get(path, (_request, replyOrResponse) => {
+        if (replyOrResponse.code) {
+            return replyOrResponse.code(200).send(document);
+        }
+        return replyOrResponse.status?.(200).json(document);
+    });
+}

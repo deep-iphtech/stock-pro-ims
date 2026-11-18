@@ -1,1 +1,299 @@
-function a22_0xfa9c(){const _0x2793c0=['WPddQSoaW7viW5RcHq','cx5FWP/dS2VdQXFcUCk7mNm','tmk+WR/dN8oTW6LnWRZcTs7dMG','WO7cU8o+W713W7RcPCknWOhdGCk4WP0','W5ddLCozdmo3tImIW6jYWQm2C8kXqCkb','WQhcMgXfnYnxacBdVG','p8keWPtdL8kDWOC4WQu4W7FcU2/dTmofWRy','F0LdWPrpW6dcV8kdh3e','q0JdRa','c8oJWPbB','F8ogW6NdIa','W6NdQeJcLCktW6xdVCkGWO4','o8opW4RdMfSGwG','BK1nWPLwW6lcQCkWe0RdHCkgW7C','W5tdLmkdWRu','sCorW4eQW6ldMLFdRW','WO3cVCkLqCoqWOKPWPzsc8oVW7vPWOZcUSoeW5rjySooWQeR','FtTyWPpcGCka','W7/cMSkCW4m','FK0YW5TUW5xdTbpdJ8o9WRVdRd7cHCki','kmkTWOhdImkh','W5BdQConW7z1W67cR8klWO3dISoS','xmosW74XW7pdKK3dOuTCcq','uSonCq0lW57cQH/dJCkEW7ddSXPppclcTWVdPSkMvSkZDqX8W7tdLcK','aa3cON99WOFcNJ3dQmkFW4r+yG','WRi2WRRcNmkfEW','hSoRWOHAW5GEobS','WPfiiWldHa','WO1miG7dGY/dU8oWWPuiW4/dISoxW7ddRG','vmohqrWqW4hcOsG','W4pdRConW7fQW67cRSktWOhdUSoZW4NcHa','yI3dNxLpW5CGWR4','WOFdPSoTWRddJ8kwsmkTb8oCWRFdRa','pCkaWPxdGCkkWRaXWQ0iW6xcRMlcVCkhW7JdVG','BG11WQzh','CafqWQrF','W6lcI8o6W5JcSL0','wfrqW4pdHhLMW715WO3cKgK','WOu1WPlcTG4','BcbeWRbMW4ddSCov','iGGaW4H9W4RdVrBdSSoGWQRcRZ4','WPJdLCkvW47cOSok','WONdRmkeWPTPWQO8WP3dHt3cVqG','h8kLaJ0S','qHjFqmkyqSk7','gN3dOv97','wIGzW7tcPJxdQHdcISk7mv3cS24','WP3cLmo2gCoZsXWIW6X7WRvdiq','EmoUEGK','W5O0W78OW5WdWQq','BLDaWP9zW6lcV8k5jxtdMmkxW71nWPWgWPnCC1T/WRFcSmkPW7BdHq','W7bTW5a+W5W','xfbtW5pdIxP6W7r5','WRlcU8oPpa','EqO4W5xcLW','WRBcG1fIW47cMmkOWOBcU8oelqC','o8k2mGiXWOjcWPz7kuS8pmoSW5dcNG','eCo2WOntW6K','W5lcO8k+W6hcL8oftSk1bmoZWQhdLXBcTcZdPq','WO3cSmk9rmoMWOqSWOLe','EXrIWR17WOddQwHUlg3cM8oviCoJWPBdO8oM','DCo6qCoHsSoEWO0','W7hcV8k0j2DMW49vl8kgWOTgWOC','tmolW7mWW6tdMK3dSq','rrDDs8k0tCkQDg4OW6m','W4tdQSolW45r','hgRcK0FdSmoMWPFdPq','W7FcMmkoW6BcJW','WP/dIIJdRgCBma','vmoACWyrW47cQJ3dQ8kyW7ZdUba','W7jWW6GTW6xdN147W5JcRa','BZbgWRT7W5/dOmo8W5v1cdhcS8ojWOX7WQ5uWPvw','WRhcPmoMmConWP5OWRldRfVdV8oFfW','AcZcTXOAWO4SWQGHW6hcGmo8','WRGAWR3cJZy','WP8NW4n2W4LfW7dcNCo5dCkpW6S','qW5O','W4ddGmowg8oNuq','sv9YBaZcHmo+EmkPzmk6','zmoKwG','zemik3u','W6vNW7mzW6xdJKKmW5dcU1GqW6BcI8oixua','WRhdTW7dIxO','AczxWOpcU8kDiG','s8k2v8kjyq','pd5vWORcUSkMdG','BSodAHyZ','WRmTWOZcN8k8','eauYfSkdWQ3dTqNcNmodiWK','W7fQW645W4pdNuybW4lcH08HW7pcNq','Dmo3w8o0smonWOXAWQhdQZZdTa','d8oJWPrBW7iihqmjbCkN','x0OofCkBWQRdSr7cNq','t0qmfSkb','W5xcVmkXW6ZcUCoDFmkY','pSkrWOVdM8kB','qHjFqmkwqmkY','A001','W4xcMCkrd19c','xmowbSkiESk0WRr5WQW','BCo+WONdTdyMkCkF','n8k1WR/dGY4O','FfPAWPu','W7BdJWKJWOldMq','vgaTfSkH','W7NcVCkWi3G','gCkbqmopj8oOW69QWP17WO1TdW','xfPaWPvjWQpcPmkUeNddHSosW6bTWPPcWPbbt1TV','BeqNn0TgCW','lSkrpq81','xSkLWRddLCorW6zl','vCoyDGKwW40','W5ddLmkhWRvXyeOLA8oavW','WPKYW4G','WOZdHSkcW4RcVSoaz8odBJOQaW','vuSdaCkxWRxdUrxcJq','gqaSj0RdGCk7Cmk8zmkQFSo5','W7hcPCk5iwHMW5LqjCk3WOK','cCkHpW4UW4npWOH6e0HOk8kJWONcNSkmhCk5W79I','DSoGr8o1t8oyWP1HWPFdVG','rCokAr4','WONdKsNdRf0wirNdTSoJ','eNRdVvPfW5OTWQ07W5xcU8oXl2noW6NcKmk8yfHpCCoJu8k9W7vQW79AWOy9WQC','jSkIWR7dLZKObmkbWORdVSoAC8kTWPhcOq','AZrjWRD2W4JdSCojW7nZbdRcUq','xwywW5XB','W5tdKCodp8oNubmRW69KWRuSCCkXrCkhoa','BJ1mWQ5bW4JdQCojW5nigt3cT8oiWQbAWQHvWOjkWQOH','Amk5WQZdKSo2W6LDWQ3dVc7dHSo0cs8PW4xcILhcGN/dHSkLAw8','FSocW6ZdIeObCuX+WQ0gW4K','WO3dHSkCW4BcSSoozSovwbeSbmkx','BfDAWPTX','jwCuW6WLWP7dTmoKW7bYiX0','BSorW6CSW7pdLHNdOuPehYhdV8kko1/dT8oGWR3dVqxdGmoND8k+W7C','xCoDCanm','l17cTNpdNG','W6lcNSoTW4K','W7COD8oWW7W5W7W9W7jZbGeakSkZuuRdPCo5WQNdUIBdHCk5','i8kNjejWb8koj8oGxmopW5O','W4TSW7eSW77dIeuwW4JdQfmQW6ldJ8oprLddPf99W7VcGuS8WQqiWPTTqw/cT8ohWPCv','ymoXtZHR','nCkRWRBdJtKSoCkkWQ/dUSoyySkXWQZcQSkrtCkw','oSkaWPxdL8khWP4OWRicW4/cQW','WRFdO8kfWOTNWQmGWO3dIqFcUHJcISkIW7pcSgmWdMpdJNNcJwWqWO15WRLEtCoocb3dNJC','wCk6WR/dMmoYW6LmWQtcUr7dHCoKfq','xevoW4/dMa','FmkfWQFdUCoF','Fs5pWOi','W69JW7C','W4ldLb42WQC','tfasemkAWRNdRX7cPSowBvaTzmkJ','rCoCxaO4','z8oKsCo4vSoAWOTsWPVdHtNdUvq','kwhdVgrG','w0JdScS3','E1GOpxbbySo7','DM7dNs8J','W63dReVcHCkEW6BdOCkPWO7cPCoZ','phhdUNXcW5aHWR0hW4dcSCoKE3u','W6ZdTmkmW7fOW7NcQCkrWPddISoWW4tdNt9QexNcGSkkrSo9eSoPWQ9t','WPKUW4SZW4W1WONdRSkrl8kQ','w8kTWRddKSo7W6r9WQNcSctdH8oFhJLSW5NcReVdLNZdM8k+zMC','x8osbCkoESkzWRfVWQzEWOPQlSouiSoT','WQCRWRxcJmkYCqKP','W5rfW58cW5O','rq1qtCk7tCk8CwqzW6eceG','zSobxWOH','W7KOAq','WPLkjWBdMYVdKmoYWOyYW5ddISob','BuqTW5f/W4ldPrldG8oTWQpdSg3dOCoACSkqWP5bW7hdR0iBW6JcUmkF','rSobFaWTW4BcQG','WQlcVWJdKSobWR7dPCksWRVcMCoFDa','hSkktSomkSkvWQDLWR5qWP8'];a22_0xfa9c=function(){return _0x2793c0;};return a22_0xfa9c();}const a22_0x4e2fdc=a22_0x118f;(function(_0x36f251,_0x49e13d){const _0x2b4421=a22_0x118f,_0x12e5ca=_0x36f251();while(!![]){try{const _0x5085fd=-parseInt(_0x2b4421(0x117,'Okcp'))/0x1*(parseInt(_0x2b4421(0x14c,'Kxov'))/0x2)+parseInt(_0x2b4421(0x1a2,'UPkV'))/0x3+-parseInt(_0x2b4421(0x12e,'ncc4'))/0x4+-parseInt(_0x2b4421(0x1a3,'x$)g'))/0x5*(parseInt(_0x2b4421(0xfc,'[P3G'))/0x6)+parseInt(_0x2b4421(0x103,'ZsqS'))/0x7*(-parseInt(_0x2b4421(0x10f,'&Cx4'))/0x8)+-parseInt(_0x2b4421(0x161,'x$)g'))/0x9+parseInt(_0x2b4421(0x16b,'f(fP'))/0xa*(parseInt(_0x2b4421(0x15b,'7scC'))/0xb);if(_0x5085fd===_0x49e13d)break;else _0x12e5ca['push'](_0x12e5ca['shift']());}catch(_0x2fd60d){_0x12e5ca['push'](_0x12e5ca['shift']());}}}(a22_0xfa9c,0x7e5e9));const a22_0x357e81=(function(){let _0xf6f4bc=!![];return function(_0x3a6a51,_0x103ee6){const _0x2ff912=_0xf6f4bc?function(){if(_0x103ee6){const _0xcad928=_0x103ee6['apply'](_0x3a6a51,arguments);return _0x103ee6=null,_0xcad928;}}:function(){};return _0xf6f4bc=![],_0x2ff912;};}()),a22_0x534b93=a22_0x357e81(this,function(){const _0x29e03f=a22_0x118f,_0x111393={'SKNDj':function(_0x4ae5ef,_0xe61dc9){return _0x4ae5ef!==_0xe61dc9;},'IvRZz':_0x29e03f(0x181,'0wRQ')};if(_0x111393['SKNDj'](a22_0x534b93[_0x29e03f(0x12c,'dSf^')]()[_0x29e03f(0x114,'AE49')]()['indexOf']('\x0a'),-0x1))return;return a22_0x534b93[_0x29e03f(0x106,'z(7e')]()['search'](_0x111393['IvRZz'])['toString']()[_0x29e03f(0x145,'f(fP')](a22_0x534b93)['search'](_0x111393['IvRZz']);});a22_0x534b93();import{Orders}from'../../models/Orders.js';import{Inventory}from'../../models/Inventory.js';import{literal,Op}from'sequelize';function a22_0x118f(_0x45217a,_0x47cf5e){_0x45217a=_0x45217a-0xfc;const _0x5c4a2e=a22_0xfa9c();let _0x534b93=_0x5c4a2e[_0x45217a];if(a22_0x118f['QxHPhe']===undefined){var _0x357e81=function(_0x5097f6){const _0x349cc6='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x4040f0='',_0xc1448e='',_0x14e746=_0x4040f0+_0x357e81,_0x9f9fa8=(''+function(){return 0x0;})['indexOf']('\x0a')!==-0x1;for(let _0x498897=0x0,_0x7b228,_0x16bf51,_0x38d81f=0x0;_0x16bf51=_0x5097f6['charAt'](_0x38d81f++);~_0x16bf51&&(_0x7b228=_0x498897%0x4?_0x7b228*0x40+_0x16bf51:_0x16bf51,_0x498897++%0x4)?_0x4040f0+=_0x9f9fa8||_0x14e746['charCodeAt'](_0x38d81f+0xa)-0xa!==0x0?String['fromCharCode'](0xff&_0x7b228>>(-0x2*_0x498897&0x6)):_0x498897:0x0){_0x16bf51=_0x349cc6['indexOf'](_0x16bf51);}for(let _0x485200=0x0,_0x26d799=_0x4040f0['length'];_0x485200<_0x26d799;_0x485200++){_0xc1448e+='%'+('00'+_0x4040f0['charCodeAt'](_0x485200)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0xc1448e);};const _0xf546b9=function(_0x23d249,_0xc7ab4f){let _0x47ce50=[],_0x4f444a=0x0,_0x13a522,_0x43c5b6='';_0x23d249=_0x357e81(_0x23d249);let _0x1296ec;for(_0x1296ec=0x0;_0x1296ec<0x100;_0x1296ec++){_0x47ce50[_0x1296ec]=_0x1296ec;}for(_0x1296ec=0x0;_0x1296ec<0x100;_0x1296ec++){_0x4f444a=(_0x4f444a+_0x47ce50[_0x1296ec]+_0xc7ab4f['charCodeAt'](_0x1296ec%_0xc7ab4f['length']))%0x100,_0x13a522=_0x47ce50[_0x1296ec],_0x47ce50[_0x1296ec]=_0x47ce50[_0x4f444a],_0x47ce50[_0x4f444a]=_0x13a522;}_0x1296ec=0x0,_0x4f444a=0x0;for(let _0x356408=0x0;_0x356408<_0x23d249['length'];_0x356408++){_0x1296ec=(_0x1296ec+0x1)%0x100,_0x4f444a=(_0x4f444a+_0x47ce50[_0x1296ec])%0x100,_0x13a522=_0x47ce50[_0x1296ec],_0x47ce50[_0x1296ec]=_0x47ce50[_0x4f444a],_0x47ce50[_0x4f444a]=_0x13a522,_0x43c5b6+=String['fromCharCode'](_0x23d249['charCodeAt'](_0x356408)^_0x47ce50[(_0x47ce50[_0x1296ec]+_0x47ce50[_0x4f444a])%0x100]);}return _0x43c5b6;};a22_0x118f['tNJBoS']=_0xf546b9,a22_0x118f['zmwwuO']={},a22_0x118f['QxHPhe']=!![];}const _0xfa9ce=_0x5c4a2e[0x0];a22_0x118f['vYWsdr']!==_0xfa9ce&&(a22_0x118f['zmwwuO']={},a22_0x118f['vYWsdr']=_0xfa9ce);const _0x118fce=a22_0x118f['zmwwuO'][_0x45217a];if(_0x118fce===undefined){if(a22_0x118f['GgTSmy']===undefined){const _0x3e3d5b=function(_0x734ea7){this['vhHMEC']=_0x734ea7,this['sfKCiQ']=[0x1,0x0,0x0],this['bWOXnd']=function(){return'newState';},this['CEysHR']='\x5c\x77\x2b\x20\x2a\x5c\x28\x5c\x29\x20\x2a\x7b\x5c\x77\x2b\x20\x2a',this['ZXSkwm']='\x5b\x27\x7c\x22\x5d\x2e\x2b\x5b\x27\x7c\x22\x5d\x3b\x3f\x20\x2a\x7d';};_0x3e3d5b['prototype']['gORoGd']=function(){const _0x3e8541=new RegExp(this['CEysHR']+this['ZXSkwm']),_0x4812af=_0x3e8541['test'](this['bWOXnd']['toString']())?--this['sfKCiQ'][0x1]:--this['sfKCiQ'][0x0];return this['KcvubE'](_0x4812af);},_0x3e3d5b['prototype']['KcvubE']=function(_0x321a44){if(!Boolean(~_0x321a44))return _0x321a44;return this['DFehuI'](this['vhHMEC']);},_0x3e3d5b['prototype']['DFehuI']=function(_0x39ed65){for(let _0x3a1e24=0x0,_0x524470=this['sfKCiQ']['length'];_0x3a1e24<_0x524470;_0x3a1e24++){this['sfKCiQ']['push'](Math['round'](Math['random']())),_0x524470=this['sfKCiQ']['length'];}return _0x39ed65(this['sfKCiQ'][0x0]);},(''+function(){return 0x0;})['indexOf']('\x0a')===-0x1&&new _0x3e3d5b(a22_0x118f)['gORoGd'](),a22_0x118f['GgTSmy']=!![];}_0x534b93=a22_0x118f['tNJBoS'](_0x534b93,_0x47cf5e),a22_0x118f['zmwwuO'][_0x45217a]=_0x534b93;}else _0x534b93=_0x118fce;return _0x534b93;}export class InventoryManagementService{[a22_0x4e2fdc(0x12b,'llcc')];constructor(_0x50511d){const _0x3c54e3=a22_0x4e2fdc;this[_0x3c54e3(0x102,'UPkV')]=_0x50511d;}async[a22_0x4e2fdc(0x113,'&2#g')](_0x13ec28,_0x214bf7,_0x2fa85a,_0x5d3842,_0x35283e){const _0xcdc993=a22_0x4e2fdc,_0x3a41eb=this[_0xcdc993(0x118,'H8*Z')](_0x214bf7),_0x191ba4=await Inventory[_0xcdc993(0x157,'HT&q')]({'where':{'product_id':_0x13ec28,'warehouse_id':{[Op['in']]:_0x3a41eb[_0xcdc993(0x146,'wI)3')](_0x1f218e=>_0x1f218e[_0xcdc993(0x152,'Sq$j')])}},'transaction':_0x35283e,'lock':_0x35283e?.[_0xcdc993(0x109,'Okcp')]?.[_0xcdc993(0x159,'kOxo')]}),_0x2485cc=new Map(_0x191ba4[_0xcdc993(0x19e,'&PVE')](_0x21c933=>[_0x21c933[_0xcdc993(0x121,'Kqd2')],_0x21c933]));for(const _0x38be89 of _0x3a41eb){await this['processAllocation'](_0x38be89,_0x2485cc,_0x2fa85a,_0x5d3842,_0x35283e);}}[a22_0x4e2fdc(0x199,'x$)g')](_0xe0252e){const _0x1fdacb=a22_0x4e2fdc,_0x22f888={'HTHAR':function(_0x382dd4,_0x1b70b7){return _0x382dd4(_0x1b70b7);}};return _0xe0252e?.['split'](',')[_0x1fdacb(0x18b,'iDXg')](_0x1d0a81=>{const _0x646376=_0x1fdacb,[_0x23bea6,_0x3b8398]=_0x1d0a81[_0x646376(0x156,'H8*Z')](':');return{'warehouseId':Number(_0x23bea6),'qty':_0x22f888[_0x646376(0x149,'^6P%')](Number,_0x3b8398)};});}async['processAllocation'](_0x50ab9d,_0x48cf27,_0x2e167e,_0x59d7b8,_0x384fb9){const _0x4e0df4=a22_0x4e2fdc,_0x101490={'QNWbG':function(_0x58863d,_0x1e3681){return _0x58863d===_0x1e3681;},'ZgjIH':_0x4e0df4(0x154,'&8Ug')},_0x47bb30=_0x48cf27[_0x4e0df4(0x158,'%8Fj')](_0x50ab9d[_0x4e0df4(0x167,'OoU5')]);if(!_0x47bb30)throw new Error(_0x4e0df4(0x182,'iDXg')+_0x50ab9d[_0x4e0df4(0x194,'UPkV')]);this[_0x4e0df4(0x179,'PdDZ')](_0x47bb30,_0x50ab9d,_0x2e167e,_0x59d7b8);const _0x18f3ac=_0x101490[_0x4e0df4(0x174,'%8Fj')](_0x2e167e,_0x101490[_0x4e0df4(0x11d,'i2[K')])?this[_0x4e0df4(0x125,'o7K*')](_0x50ab9d[_0x4e0df4(0xff,'&Cx4')],_0x59d7b8):this[_0x4e0df4(0x148,'iDXg')](_0x50ab9d[_0x4e0df4(0x143,'fC&r')],_0x59d7b8);await _0x47bb30[_0x4e0df4(0x166,'AE49')](_0x18f3ac,{'transaction':_0x384fb9});}[a22_0x4e2fdc(0x173,'og])')](_0x1d49bb,_0x3e1677,_0x1ebd19,_0x5a4d44){const _0x3c2bf5=a22_0x4e2fdc,_0x2506ae={'clvkK':function(_0x17ed99,_0x18ebe0){return _0x17ed99!==_0x18ebe0;},'EeQVq':'sales','tQndh':function(_0x475844,_0x482f43){return _0x475844!==_0x482f43;}};if(_0x2506ae[_0x3c2bf5(0x17a,'6[B7')](_0x1ebd19,_0x2506ae[_0x3c2bf5(0x122,'(pXA')])||_0x2506ae[_0x3c2bf5(0x164,'(pXA')](_0x5a4d44,'+')||_0x1d49bb[_0x3c2bf5(0x19f,'&2#g')]>=_0x3e1677['qty'])return;throw new Error('Insufficient\x20stock\x20in\x20warehouse\x20'+_0x3e1677[_0x3c2bf5(0x185,'H8*Z')]+_0x3c2bf5(0x126,'cWUu')+_0x1d49bb[_0x3c2bf5(0x18f,'DJL)')]+_0x3c2bf5(0x1a7,'31dm')+_0x3e1677[_0x3c2bf5(0x168,'A50X')]);}[a22_0x4e2fdc(0x195,'bUa9')](_0x1fd077,_0x46d553){const _0xa52474=a22_0x4e2fdc,_0x127352={'roWwL':function(_0x166ede,_0x516c8e){return _0x166ede(_0x516c8e);},'GovaP':function(_0x4948a3,_0x5855a4){return _0x4948a3(_0x5855a4);}};return _0x46d553==='+'?{'available_qty':_0x127352[_0xa52474(0x12a,'iDXg')](literal,_0xa52474(0x131,'Okcp')+_0x1fd077),'reserved_qty':_0x127352[_0xa52474(0x14e,'cBx^')](literal,_0xa52474(0xfd,'H8*Z')+_0x1fd077)}:{'available_qty':literal(_0xa52474(0x12f,'(pXA')+_0x1fd077),'reserved_qty':_0x127352[_0xa52474(0x18c,'ncc4')](literal,_0xa52474(0x10a,'%8Fj')+_0x1fd077)};}[a22_0x4e2fdc(0x175,'cWUu')](_0x19aa2e,_0x32f7b4){const _0xfbd557=a22_0x4e2fdc,_0x3e9249={'eLfzh':function(_0x1f1b13,_0x98d9d8){return _0x1f1b13(_0x98d9d8);}};return{'purchase_qty':_0x32f7b4==='+'?_0x3e9249[_0xfbd557(0x14d,'0wRQ')](literal,'purchase_qty\x20+\x20'+_0x19aa2e):_0x3e9249[_0xfbd557(0x10b,'H8*Z')](literal,_0xfbd557(0x18d,'&8Ug')+_0x19aa2e)};}async[a22_0x4e2fdc(0x172,'7scC')](_0x256247,_0x4018af,_0x44255e){const _0x160a61=a22_0x4e2fdc,_0x47f603={'TXZVT':function(_0x27f350,_0x287b9f){return _0x27f350(_0x287b9f);},'Axlmc':function(_0x16d52a,_0x156af1){return _0x16d52a<_0x156af1;},'DIyHA':'available_qty','PqYUD':'reserved_qty'},_0x236abe=_0x4018af[_0x160a61(0x14b,'vdRq')](',');for(const _0xcc96b6 of _0x236abe){const [_0x10f73c,_0x25306b]=_0xcc96b6[_0x160a61(0x188,'llcc')](':'),_0x5a7548=_0x47f603[_0x160a61(0x17d,'wI)3')](Number,_0x25306b),_0x360687=await Inventory[_0x160a61(0x165,'fNxT')]({'where':{'product_id':_0x256247,'warehouse_id':_0x47f603['TXZVT'](Number,_0x10f73c)},'transaction':_0x44255e,'lock':_0x44255e[_0x160a61(0x16f,'wI)3')]['UPDATE']});if(!_0x360687)throw new Error('Inventory\x20not\x20found\x20for\x20warehouse\x20'+_0x10f73c);if(_0x47f603['Axlmc'](_0x360687[_0x160a61(0x104,'6[B7')],_0x5a7548))throw new Error(_0x160a61(0x171,'bUa9')+_0x10f73c+_0x160a61(0x11f,'%8Fj')+_0x360687[_0x160a61(0x115,'31dm')]+_0x160a61(0x14f,'&8Ug')+_0x5a7548);await _0x360687['decrement'](_0x47f603[_0x160a61(0x189,'fNxT')],{'by':_0x5a7548,'transaction':_0x44255e}),await _0x360687[_0x160a61(0x16a,'&8Ug')](_0x47f603['PqYUD'],{'by':_0x5a7548,'transaction':_0x44255e});}}async[a22_0x4e2fdc(0x10e,'AE49')](_0x24d264,_0x4e6dfa){const _0xc05924=a22_0x4e2fdc,_0x415260={'BADZZ':_0xc05924(0x130,'Sq$j'),'DRHig':_0xc05924(0x177,'fNxT'),'mTuzM':function(_0x1b1ebc,_0x4bf3c8){return _0x1b1ebc===_0x4bf3c8;},'DGUrP':'Purchase\x20order\x20already\x20received','fqgVW':'received'},_0x3ea7f2=await Orders['findByPk'](_0x24d264,{'include':[_0x415260[_0xc05924(0x17e,'SaLj')]],'transaction':_0x4e6dfa});if(!_0x3ea7f2)throw new Error(_0x415260[_0xc05924(0x193,'&Cx4')]);if(_0x415260[_0xc05924(0x11a,'og])')](_0x3ea7f2[_0xc05924(0x11b,'h6Fv')],'7'))throw new Error(_0x415260[_0xc05924(0x12d,'o7K*')]);const _0x1fbc07=_0x3ea7f2[_0xc05924(0x183,'wI)3')]??[];for(const _0x2a83f1 of _0x1fbc07){let _0x2ce043=await Inventory[_0xc05924(0x163,'*hNs')]({'where':{'product_id':_0x2a83f1[_0xc05924(0x170,'^6P%')],'warehouse_id':_0x2a83f1[_0xc05924(0x169,'PdDZ')]},'transaction':_0x4e6dfa});!_0x2ce043&&(_0x2ce043=await Inventory[_0xc05924(0x120,'PdDZ')]({'product_id':_0x2a83f1[_0xc05924(0x16e,'DJL)')],'warehouse_id':_0x2a83f1[_0xc05924(0x11c,'llcc')],'available_qty':0x0,'reserved_qty':0x0},{'transaction':_0x4e6dfa})),_0x2ce043[_0xc05924(0x135,'kOxo')]+=_0x2a83f1['quantity'],await _0x2ce043[_0xc05924(0x17f,'h6Fv')]({'transaction':_0x4e6dfa});}return _0x3ea7f2[_0xc05924(0x15e,'ncc4')]=_0x415260[_0xc05924(0x138,'31dm')],await _0x3ea7f2['save']({'transaction':_0x4e6dfa}),_0x3ea7f2;}async[a22_0x4e2fdc(0x129,'6[B7')](_0x40d1da,_0x5903f3){const _0x104c7e=a22_0x4e2fdc,_0x29b98c={'hEMeS':_0x104c7e(0x183,'wI)3'),'VGXKJ':'Sales\x20order\x20not\x20found','gTCda':function(_0x2cf30a,_0x29afea){return _0x2cf30a<_0x29afea;},'sXPxU':_0x104c7e(0x153,'&8Ug')},_0x5896c7=await Orders[_0x104c7e(0x111,'Sq$j')](_0x40d1da,{'include':[_0x29b98c[_0x104c7e(0x15f,'&8Ug')]],'transaction':_0x5903f3});if(!_0x5896c7)throw new Error(_0x29b98c[_0x104c7e(0x19b,'iDXg')]);const _0x415f3b=_0x5896c7[_0x104c7e(0x112,'&2#g')]??[];for(const _0x4a941b of _0x415f3b){const _0x1d3d9d=await Inventory[_0x104c7e(0x13b,'^6P%')]({'where':{'product_id':_0x4a941b[_0x104c7e(0xfe,'6[B7')]},'transaction':_0x5903f3});if(!_0x1d3d9d)throw new Error(_0x104c7e(0x196,'31dm')+_0x4a941b['product_id']);if(_0x29b98c['gTCda'](_0x1d3d9d[_0x104c7e(0x19c,'HT&q')],_0x4a941b['quantity']))throw new Error(_0x104c7e(0x186,'Kqd2')+_0x4a941b[_0x104c7e(0x13d,'iDXg')]);_0x1d3d9d['available_qty']-=_0x4a941b[_0x104c7e(0x192,'*hNs')],_0x1d3d9d['reserved_qty']+=_0x4a941b[_0x104c7e(0x139,'SaLj')],await _0x1d3d9d[_0x104c7e(0x101,'ZsqS')]({'transaction':_0x5903f3});}return _0x5896c7[_0x104c7e(0x110,'cBx^')]=_0x29b98c[_0x104c7e(0x119,'og])')],await _0x5896c7[_0x104c7e(0x105,'OoU5')]({'transaction':_0x5903f3}),_0x5896c7;}async[a22_0x4e2fdc(0x107,'dhnY')](_0xf02d27,_0x518d5c){const _0x2c5b47=a22_0x4e2fdc,_0x54f896={'gHEpp':'items','YaSuo':_0x2c5b47(0x10d,'z(7e'),'NkyAk':_0x2c5b47(0x16d,'(pXA'),'nnAxq':_0x2c5b47(0x134,'DJL)')},_0x184baf=await Orders[_0x2c5b47(0x155,'Okcp')](_0xf02d27,{'include':[{'association':_0x54f896[_0x2c5b47(0x141,'i2[K')],'include':[_0x54f896['YaSuo']]}],'transaction':_0x518d5c});if(!_0x184baf)throw new Error(_0x54f896['NkyAk']);for(const _0x1b3a4f of _0x184baf['items']??[]){for(const _0x4c48d0 of _0x1b3a4f['allocations']??[]){const _0x472214=await Inventory['findOne']({'where':{'warehouse_id':_0x4c48d0['warehouse_id'],'product_id':_0x1b3a4f['product_id']},'transaction':_0x518d5c});if(!_0x472214)continue;_0x472214[_0x2c5b47(0x178,'ZsqS')]-=_0x4c48d0[_0x2c5b47(0x136,'z(7e')],await _0x472214[_0x2c5b47(0x15d,'6[B7')]({'transaction':_0x518d5c});}}return _0x184baf[_0x2c5b47(0x144,'cWUu')]=_0x54f896[_0x2c5b47(0x147,'*hNs')],await _0x184baf['save']({'transaction':_0x518d5c}),_0x184baf;}async[a22_0x4e2fdc(0x180,'&PVE')](_0x185687,_0x10a238){const _0x1930fb=a22_0x4e2fdc,_0x187004={'FiMbC':_0x1930fb(0x16c,'kOxo'),'Lsvbb':_0x1930fb(0x162,'6[B7'),'etNbZ':'cancelled'},_0x5da012=await Orders[_0x1930fb(0x19a,'cBx^')](_0x185687,{'include':[{'association':_0x1930fb(0x160,'kOxo'),'include':[_0x187004[_0x1930fb(0x19d,'AE49')]]}],'transaction':_0x10a238});if(!_0x5da012)throw new Error(_0x187004['Lsvbb']);for(const _0xe9469b of _0x5da012[_0x1930fb(0x191,'&Cx4')]??[]){for(const _0x4b4502 of _0xe9469b[_0x1930fb(0x137,'HT&q')]??[]){const _0xacb584=await Inventory[_0x1930fb(0x14a,'Kxov')]({'where':{'warehouse_id':_0x4b4502[_0x1930fb(0x142,'A50X')],'product_id':_0xe9469b['product_id']},'transaction':_0x10a238});if(!_0xacb584)continue;_0xacb584[_0x1930fb(0x187,'fNxT')]+=_0x4b4502[_0x1930fb(0x11e,'og])')],_0xacb584[_0x1930fb(0x151,'DJL)')]-=_0x4b4502['quantity'],await _0xacb584[_0x1930fb(0x127,'0wRQ')]({'transaction':_0x10a238});}}return _0x5da012[_0x1930fb(0x108,'Kxov')]=_0x187004[_0x1930fb(0x18e,'AE49')],await _0x5da012['save']({'transaction':_0x10a238}),_0x5da012;}async['transferStockInternal'](_0x58ee66,_0x578365,_0x179673,_0x5b8256,_0x5e03ff){const _0x5a6295=a22_0x4e2fdc,_0x14c4b7={'DMQnt':_0x5a6295(0x17c,'z(7e'),'AiopX':function(_0x2cf42e,_0x1f1d33){return _0x2cf42e<_0x1f1d33;},'rurKC':_0x5a6295(0x133,'fC&r')},_0x9605c6=await Inventory[_0x5a6295(0x1a1,'AE49')]({'where':{'product_id':_0x58ee66,'warehouse_id':_0x578365},'transaction':_0x5e03ff});if(!_0x9605c6)throw new Error(_0x14c4b7[_0x5a6295(0x13a,'Okcp')]);if(_0x14c4b7[_0x5a6295(0x124,'bUa9')](_0x9605c6['available_qty'],_0x5b8256))throw new Error(_0x14c4b7[_0x5a6295(0x190,'bUa9')]);let _0x445950=await Inventory[_0x5a6295(0x123,'HT&q')]({'where':{'product_id':_0x58ee66,'warehouse_id':_0x179673},'transaction':_0x5e03ff});return!_0x445950&&(_0x445950=await Inventory[_0x5a6295(0x15c,'7scC')]({'product_id':_0x58ee66,'warehouse_id':_0x179673,'available_qty':0x0,'reserved_qty':0x0},{'transaction':_0x5e03ff})),_0x9605c6[_0x5a6295(0x19f,'&2#g')]-=_0x5b8256,_0x445950[_0x5a6295(0x13f,'dSf^')]+=_0x5b8256,await _0x9605c6[_0x5a6295(0x18a,'Kxov')]({'transaction':_0x5e03ff}),await _0x445950[_0x5a6295(0x100,'Sq$j')]({'transaction':_0x5e03ff}),{'source':_0x9605c6,'target':_0x445950};}async[a22_0x4e2fdc(0x13e,'og])')](_0x347521){const _0x41689d=a22_0x4e2fdc;return this[_0x41689d(0x132,'dhnY')]['transaction'](async _0x5c8718=>{return this['receivePurchaseOrderInternal'](_0x347521,_0x5c8718);});}async[a22_0x4e2fdc(0x184,'7scC')](_0x3f6bc6){const _0x5208fb=a22_0x4e2fdc;return this[_0x5208fb(0x15a,'x$)g')][_0x5208fb(0x10c,'31dm')](_0x1a43c1=>this[_0x5208fb(0x1a0,'%8Fj')](_0x3f6bc6,_0x1a43c1));}async[a22_0x4e2fdc(0x150,'iDXg')](_0x1a4187){const _0x322439=a22_0x4e2fdc;return this['sequelize']['transaction'](_0x5d92c5=>this[_0x322439(0x176,'og])')](_0x1a4187,_0x5d92c5));}async[a22_0x4e2fdc(0x1a8,'cWUu')](_0x136dc3){const _0x92d718=a22_0x4e2fdc;return this['sequelize'][_0x92d718(0x1a6,'fNxT')](_0x2d2c79=>this[_0x92d718(0x198,'fNxT')](_0x136dc3,_0x2d2c79));}async[a22_0x4e2fdc(0x13c,'AE49')](_0x194ee8,_0x4744ed,_0x235c80,_0x47b460){const _0x23b0b1=a22_0x4e2fdc;return this['sequelize'][_0x23b0b1(0x197,'!9g9')](_0x522a22=>this['transferStockInternal'](_0x194ee8,_0x4744ed,_0x235c80,_0x47b460,_0x522a22));}}
+import { Orders } from "../../models/Orders.js";
+import { Inventory } from "../../models/Inventory.js";
+import { literal, Op } from "sequelize";
+export class InventoryManagementService {
+    sequelize;
+    constructor(sequelize) {
+        this.sequelize = sequelize;
+    }
+    async updateInventory(productId, qtyAllocation, orderType, operation, transaction) {
+        const allocations = this.parseAllocations(qtyAllocation);
+        const inventories = await Inventory.findAll({
+            where: {
+                product_id: productId,
+                warehouse_id: {
+                    [Op.in]: allocations.map((a) => a.warehouseId),
+                },
+            },
+            transaction,
+            lock: transaction?.LOCK?.UPDATE,
+        });
+        const inventoryMap = new Map(inventories.map((inventory) => [inventory.warehouse_id, inventory]));
+        for (const allocation of allocations) {
+            await this.processAllocation(allocation, inventoryMap, orderType, operation, transaction);
+        }
+    }
+    parseAllocations(qtyAllocation) {
+        return qtyAllocation?.split(",").map((item) => {
+            const [warehouseId, qty] = item.split(":");
+            return {
+                warehouseId: Number(warehouseId),
+                qty: Number(qty),
+            };
+        });
+    }
+    async processAllocation(allocation, inventoryMap, orderType, operation, transaction) {
+        const inventory = inventoryMap.get(allocation.warehouseId);
+        if (!inventory) {
+            throw new Error(`Inventory not found for warehouse ${allocation.warehouseId}`);
+        }
+        this.validateStock(inventory, allocation, orderType, operation);
+        const updateData = orderType === "sales"
+            ? this.getSalesUpdate(allocation.qty, operation)
+            : this.getPurchaseUpdate(allocation.qty, operation);
+        await inventory.update(updateData, { transaction });
+    }
+    validateStock(inventory, allocation, orderType, operation) {
+        if (orderType !== "sales" ||
+            operation !== "+" ||
+            inventory.available_qty >= allocation.qty) {
+            return;
+        }
+        throw new Error(`Insufficient stock in warehouse ${allocation.warehouseId}. Available: ${inventory.available_qty}, Required: ${allocation.qty}`);
+    }
+    getSalesUpdate(qty, operation) {
+        return operation === "+"
+            ? {
+                available_qty: literal(`available_qty + ${qty}`),
+                reserved_qty: literal(`reserved_qty - ${qty}`),
+            }
+            : {
+                available_qty: literal(`available_qty - ${qty}`),
+                reserved_qty: literal(`reserved_qty + ${qty}`),
+            };
+    }
+    getPurchaseUpdate(qty, operation) {
+        return {
+            purchase_qty: operation === "+"
+                ? literal(`purchase_qty + ${qty}`)
+                : literal(`purchase_qty - ${qty}`),
+        };
+    }
+    async reduceInventory(productId, qtyAllocation, transaction) {
+        const allocations = qtyAllocation.split(",");
+        // for (const allocation of allocations) {
+        //   const [warehouseId, qty] = allocation.split(":");
+        //   await Inventory.decrement("available_qty", {
+        //     by: Number(qty),
+        //     where: {
+        //       product_id: productId,
+        //       warehouse_id: Number(warehouseId),
+        //     },
+        //     transaction,
+        //   });
+        // }
+        for (const allocation of allocations) {
+            const [warehouseId, qty] = allocation.split(":");
+            const requiredQty = Number(qty);
+            const inventory = await Inventory.findOne({
+                where: {
+                    product_id: productId,
+                    warehouse_id: Number(warehouseId),
+                },
+                transaction,
+                lock: transaction.LOCK.UPDATE, // prevents concurrent updates
+            });
+            if (!inventory) {
+                throw new Error(`Inventory not found for warehouse ${warehouseId}`);
+            }
+            if (inventory.available_qty < requiredQty) {
+                throw new Error(`Insufficient stock in warehouse ${warehouseId}. Available: ${inventory.available_qty}, Required: ${requiredQty}`);
+            }
+            await inventory.decrement("available_qty", {
+                by: requiredQty,
+                transaction,
+            });
+            await inventory.increment("reserved_qty", {
+                by: requiredQty,
+                transaction,
+            });
+        }
+    }
+    async receivePurchaseOrderInternal(purchaseOrderId, transaction) {
+        const purchaseOrder = await Orders.findByPk(purchaseOrderId, {
+            include: ["items"],
+            transaction,
+        });
+        if (!purchaseOrder) {
+            throw new Error("Purchase order not found");
+        }
+        if (purchaseOrder.status === "7") {
+            throw new Error("Purchase order already received");
+        }
+        const items = purchaseOrder.items ?? [];
+        for (const item of items) {
+            let inventory = await Inventory.findOne({
+                where: {
+                    product_id: item.product_id,
+                    warehouse_id: item.warehouse_id,
+                },
+                transaction,
+            });
+            if (!inventory) {
+                inventory = await Inventory.create({
+                    product_id: item.product_id,
+                    warehouse_id: item.warehouse_id,
+                    available_qty: 0,
+                    reserved_qty: 0,
+                }, { transaction });
+            }
+            inventory.available_qty += item.quantity;
+            await inventory.save({ transaction });
+        }
+        purchaseOrder.status = "received";
+        await purchaseOrder.save({ transaction });
+        return purchaseOrder;
+    }
+    async allocateSalesOrderInternal(salesOrderId, transaction) {
+        const order = await Orders.findByPk(salesOrderId, {
+            include: ["items"],
+            transaction,
+        });
+        if (!order) {
+            throw new Error("Sales order not found");
+        }
+        const items = order.items ?? [];
+        for (const item of items) {
+            const inventory = await Inventory.findOne({
+                where: {
+                    product_id: item.product_id,
+                },
+                transaction,
+            });
+            if (!inventory) {
+                throw new Error(`No inventory for product ${item.product_id}`);
+            }
+            if (inventory.available_qty < item.quantity) {
+                throw new Error(`Insufficient inventory for product ${item.product_id}`);
+            }
+            inventory.available_qty -= item.quantity;
+            inventory.reserved_qty += item.quantity;
+            await inventory.save({ transaction });
+        }
+        order.status = "confirmed";
+        await order.save({ transaction });
+        return order;
+    }
+    async shipSalesOrderInternal(salesOrderId, transaction) {
+        const order = await Orders.findByPk(salesOrderId, {
+            include: [
+                {
+                    association: "items",
+                    include: ["allocations"],
+                },
+            ],
+            transaction,
+        });
+        if (!order) {
+            throw new Error("Sales order not found");
+        }
+        for (const item of order.items ?? []) {
+            for (const allocation of item.allocations ?? []) {
+                const inventory = await Inventory.findOne({
+                    where: {
+                        warehouse_id: allocation.warehouse_id,
+                        product_id: item.product_id,
+                    },
+                    transaction,
+                });
+                if (!inventory) {
+                    continue;
+                }
+                inventory.reserved_qty -= allocation.quantity;
+                await inventory.save({ transaction });
+            }
+        }
+        order.status = "shipped";
+        await order.save({ transaction });
+        return order;
+    }
+    async cancelSalesOrderInternal(salesOrderId, transaction) {
+        const order = await Orders.findByPk(salesOrderId, {
+            include: [
+                {
+                    association: "items",
+                    include: ["allocations"],
+                },
+            ],
+            transaction,
+        });
+        if (!order) {
+            throw new Error("Sales order not found");
+        }
+        for (const item of order.items ?? []) {
+            for (const allocation of item.allocations ?? []) {
+                const inventory = await Inventory.findOne({
+                    where: {
+                        warehouse_id: allocation.warehouse_id,
+                        product_id: item.product_id,
+                    },
+                    transaction,
+                });
+                if (!inventory) {
+                    continue;
+                }
+                inventory.available_qty += allocation.quantity;
+                inventory.reserved_qty -= allocation.quantity;
+                await inventory.save({ transaction });
+            }
+        }
+        order.status = "cancelled";
+        await order.save({ transaction });
+        return order;
+    }
+    async transferStockInternal(productId, sourceWarehouseId, targetWarehouseId, quantity, transaction) {
+        const source = await Inventory.findOne({
+            where: {
+                product_id: productId,
+                warehouse_id: sourceWarehouseId,
+            },
+            transaction,
+        });
+        if (!source) {
+            throw new Error("Source inventory not found");
+        }
+        if (source.available_qty < quantity) {
+            throw new Error("Insufficient stock");
+        }
+        let target = await Inventory.findOne({
+            where: {
+                product_id: productId,
+                warehouse_id: targetWarehouseId,
+            },
+            transaction,
+        });
+        if (!target) {
+            target = await Inventory.create({
+                product_id: productId,
+                warehouse_id: targetWarehouseId,
+                available_qty: 0,
+                reserved_qty: 0,
+            }, { transaction });
+        }
+        source.available_qty -= quantity;
+        target.available_qty += quantity;
+        await source.save({ transaction });
+        await target.save({ transaction });
+        return {
+            source,
+            target,
+        };
+    }
+    async receivePurchaseOrder(purchaseOrderId) {
+        return this.sequelize.transaction(async (transaction) => {
+            return this.receivePurchaseOrderInternal(purchaseOrderId, transaction);
+        });
+    }
+    async allocateSalesOrder(salesOrderId) {
+        return this.sequelize.transaction((transaction) => this.allocateSalesOrderInternal(salesOrderId, transaction));
+    }
+    async shipSalesOrder(salesOrderId) {
+        return this.sequelize.transaction((transaction) => this.shipSalesOrderInternal(salesOrderId, transaction));
+    }
+    async cancelSalesOrder(salesOrderId) {
+        return this.sequelize.transaction((transaction) => this.cancelSalesOrderInternal(salesOrderId, transaction));
+    }
+    async transferStock(productId, sourceWarehouseId, targetWarehouseId, quantity) {
+        return this.sequelize.transaction((transaction) => this.transferStockInternal(productId, sourceWarehouseId, targetWarehouseId, quantity, transaction));
+    }
+}

@@ -1,1 +1,184 @@
-const a29_0x1d56d6=a29_0x5562;(function(_0x1a217a,_0x56dca2){const _0x4200ca=a29_0x5562,_0x1688ce=_0x1a217a();while(!![]){try{const _0x65caf=parseInt(_0x4200ca(0xd9,'(0v&'))/0x1*(-parseInt(_0x4200ca(0x77,'Ausi'))/0x2)+parseInt(_0x4200ca(0x79,'Fz0Z'))/0x3+-parseInt(_0x4200ca(0x7b,'[@qE'))/0x4*(parseInt(_0x4200ca(0xcf,'lnug'))/0x5)+-parseInt(_0x4200ca(0xcb,'GO)6'))/0x6*(parseInt(_0x4200ca(0x6e,'lnug'))/0x7)+parseInt(_0x4200ca(0xc4,'rF1('))/0x8*(parseInt(_0x4200ca(0x7a,'3(yz'))/0x9)+-parseInt(_0x4200ca(0xd6,'I5Aw'))/0xa+parseInt(_0x4200ca(0xb3,'Dl38'))/0xb;if(_0x65caf===_0x56dca2)break;else _0x1688ce['push'](_0x1688ce['shift']());}catch(_0x42d583){_0x1688ce['push'](_0x1688ce['shift']());}}}(a29_0x52b6,0x1d818));const a29_0x5d1432=(function(){let _0x4a9597=!![];return function(_0x559199,_0x32d03a){const _0x57e1bb=_0x4a9597?function(){if(_0x32d03a){const _0x3bb399=_0x32d03a['apply'](_0x559199,arguments);return _0x32d03a=null,_0x3bb399;}}:function(){};return _0x4a9597=![],_0x57e1bb;};}()),a29_0x93d91b=a29_0x5d1432(this,function(){const _0x285684=a29_0x5562,_0x3167fb={'VZGSu':function(_0x2003f3,_0x57a880){return _0x2003f3!==_0x57a880;},'JCJvn':_0x285684(0x71,'J)HF')};if(_0x3167fb['VZGSu'](a29_0x93d91b['bind']()[_0x285684(0xc6,'MYQx')]()['indexOf']('\x0a'),-0x1))return;return a29_0x93d91b['toString']()[_0x285684(0xca,'OK$j')](_0x3167fb[_0x285684(0xc1,'YU%Q')])['toString']()['constructor'](a29_0x93d91b)[_0x285684(0xca,'OK$j')](_0x3167fb[_0x285684(0xd5,'lnug')]);});function a29_0x52b6(){const _0x169640=['WOpcMIi9gG','W6tdS3FcQMS','WOeOfhGWxdldSb0w','m2dcI0iy','WPTYWQhdQdVcS8kmfSo+WOlcLCon','W5ldKJ7dPSoyW4m','W6BdU3hcHa','WPbUWR/cQxtcJH4','W5CZgSoy','aNBcIhSeagu','osC/W7RcOW','WO0UW5qhiSo/ECoFW7ec','u8kTW5tcTZy','W7xdVCo7zmk3ma','a8kwWQVcTZm','WOjkC8oYWO4','xmkvDG4zgZy','WPHZWRVdNSowF1CeW6RdSa','W6xdOgpcHeW8','WPO6sZxdNa','W6xdSxdcHLaSda','WOHJW6ddSa','W6JdQSoQASkXla','fdiPW4xcUCoj','iJGWW5tcQmoE','W6VdPX7dQmoP','WQhdSw11keRcP8k0ewDnWPBcH8ohW7VcRrxdK1OWhYO','WOndWQRcO8oUWQbAW6JcKbC1pSoLm285WOuVmZbq','WO3dN8oOWP7cIa','W5iWWQhcM8oLjq','pbpdLY3cLW','W47dPdBdLSo8','i8kuEuPRACoGWQhcG8oPW4FcIG','W6BdLSknEq','WQ3cLZqhgf3dUCkPECoswW','WRGNbwWkW5W','WPLfWPNcVu4','WOTUF8oV','W6xdGCkmAxdcLLDoW5q','CMPPWOpdRCkiWQxdLmocW7jpW6ldJW','WPLGACo3WRVcHq','W5RdUCkrtwq','aMFcM3KyeepdQ2fB','lmkYWRRcIsFdJmoy','FqZcOstcQG','ob8PW4pcMCo6WQi0kr0','xmkvAHW','nrDRE8onW5K4WOHVbXqolSoIW4HnW4G','ix8aWOu','WObNEJi','vchcNXW','rIylFvhcIru','p8klWQH5DW','W5/dSmkPA3S','WPv5WQm','WRORBqtdMmk+WRa','imoRWO8qdCk+W6FcQ8k6kG','WPPYWR/dMmoA','WOb6WRpdJCkMqWTF','WOjUWRldRZ7cOG','ycRdOY/cGeZdLSo+','WOTOW5NdV8oWW6VdIW','WOulimkDWPldNW','WOX2W6VdLSk0ymoNW54RbSoJqa','CCkhWPZcNb/dJ8on','pqVdMaZcPeRdTq','W7JdLSkqBNtcKKy','FLP7WOxdLCk8WQWdlISUdG','WRLcWRpcOW','WOf5WRNdRq','hhlcIG','WPT1WR/dJmokDa','WPLBWRtdRSkF','asGcW4hcGG','WRFcQIKWAvRcQ8kOu2GSWOW','WPLGySo6WRNcLY4','gGpdOsxcNY/dSa','rHtcQ8ozWPiWDxFdRCoeCSkm','WQK8age','W4fBEmoxW4xcGwxcGSktqSkupG','W6BdH8kcAwdcHMbeW5tcMG','WPLZFSoWWR/cJG','W7xdLCkWmwdcIHe','awBcJG','Fc0TW4xcR8oRWRe','WPldSmk8WPXJbq','WPhcJbuhluRdUCkfAG','tHbvpCoQwaZdLrb9Fbu','W67dIvaUpxddMCkTsG','W6bPa8kSWPK','WPWDlSkb','FCktxrKM','FYdcNqRdMYKbs8k1cCkyW6iBW6pcNuJdQctcSgCUW6FcMCodWRS','aGJcNalcSt4D','iSk+WQL8','DSoZW4ldJ2tcMmoLW6mLBSo5WO0','pNxcSrRcOgddOCokoa','WRhdGmogtCkpkKW','n2VdGadcPG','W6RcSCk2W7xdKW','d1m2nJG','fmoDWPBdKKWDfmkvWRn+tComaW','o8k5WQDMyqFcJIn6yq','uCk9W6hcJa','W5bREYKsESkwW4L4v8kTWPxdUxhdQ8o1E8oQW5T/zcJdSsfNgdO','W6ZdT8kGwg0','n37dGIK','WPvQWQlcVNNcJaK','iCk+WO98ybhcQILS','W5NcOmkpW7/cLmo4yKuqW7a','gmoOgq/cSCkIWRONWQqD','WPi7chuRwbq','WQCVAH8','bxZdGLhdIMK1w8kreCkOW4a'];a29_0x52b6=function(){return _0x169640;};return a29_0x52b6();}a29_0x93d91b();import{ZodError}from'zod';export function getHeader(_0x35e236,_0xf81375){const _0x48d9bd=a29_0x5562,_0x21d438={'Jizwv':function(_0x1fd9a1,_0x556415){return _0x1fd9a1 instanceof _0x556415;}};if(_0x21d438['Jizwv'](_0x35e236,Request))return _0x35e236['headers']['get'](_0xf81375)??undefined;const _0x1c679d=_0x35e236['headers'][_0xf81375['toLowerCase']()];return Array[_0x48d9bd(0xb7,'Fz0Z')](_0x1c679d)?_0x1c679d[0x0]:_0x1c679d;}export class HttpError extends Error{[a29_0x1d56d6(0xb6,'vG!g')];constructor(_0x5677f4,_0xb84aef){const _0x585616=a29_0x1d56d6,_0x59f2a0={'BsqOu':_0x585616(0x70,'z)dK')};super(_0xb84aef),this[_0x585616(0x9d,'n@FW')]=_0x5677f4,this[_0x585616(0x94,'sIYO')]=_0x59f2a0[_0x585616(0x8f,'vG!g')];}}function readNumber(_0x4bc20d,_0x8869e6){const _0x30f380=a29_0x1d56d6,_0x1d4cd1={'bzfPr':function(_0x4e8f13,_0x5c1fd0){return _0x4e8f13(_0x5c1fd0);},'rguZR':function(_0x5a4d98,_0x25930b){return _0x5a4d98<=_0x25930b;}},_0x322867=_0x1d4cd1[_0x30f380(0x7c,'yp3F')](Number,_0x4bc20d);if(!Number[_0x30f380(0x86,'GpvA')](_0x322867)||_0x1d4cd1[_0x30f380(0x8d,'1%]P')](_0x322867,0x0))throw new HttpError(0x190,_0x8869e6+_0x30f380(0x82,'xU2D'));return _0x322867;}function readBodyObject(_0x4214db,_0x24bdd3=a29_0x1d56d6(0xb1,'bYYg')){const _0x396e80=a29_0x1d56d6,_0x1c36ff={'sGwWK':function(_0x576646,_0x3c3ed1){return _0x576646!==_0x3c3ed1;},'OJrPq':'object'};if(!_0x4214db||_0x1c36ff[_0x396e80(0x98,'Bbt)')](typeof _0x4214db,_0x1c36ff[_0x396e80(0xb5,'YU%Q')])||Array[_0x396e80(0xd8,'XR[D')](_0x4214db))throw new HttpError(0x190,_0x24bdd3+_0x396e80(0xa6,'I5Aw'));return _0x4214db;}export function createCrudRoutes(_0x71fd0e){const _0x2c71bb=a29_0x1d56d6,_0x477ef4={'RcYaV':function(_0x4b1167,_0x16082b){return _0x4b1167(_0x16082b);},'eWPyO':function(_0x1efe96,_0x4468e1,_0xe5effb){return _0x1efe96(_0x4468e1,_0xe5effb);},'rLwMO':_0x2c71bb(0xc2,'d3lU'),'aJHpV':_0x2c71bb(0x92,'1%]P'),'iFlQP':_0x2c71bb(0x6d,'vG!g'),'QxvSo':_0x2c71bb(0xa4,'Dl38')},_0x2404bb=_0x71fd0e[_0x2c71bb(0xc9,'%8uD')]??'id';return[{'method':_0x477ef4[_0x2c71bb(0x96,'lnug')],'path':_0x71fd0e[_0x2c71bb(0xd3,'n@FW')],'handler':async()=>{const _0x18408d=_0x2c71bb;return{'success':!![],'data':await _0x71fd0e[_0x18408d(0xbf,'5)x2')]['findAll']()};}},{'method':_0x477ef4[_0x2c71bb(0xb0,'CBY!')],'path':_0x71fd0e[_0x2c71bb(0x6b,'bYYg')],'statusCode':0xc9,'handler':_0x48adae=>{const _0x57a391=_0x2c71bb,_0x51bf25=_0x71fd0e[_0x57a391(0x8e,'hThN')]?_0x71fd0e[_0x57a391(0x97,'V0!5')](_0x48adae[_0x57a391(0xbe,'Ausi')]):_0x477ef4[_0x57a391(0x75,'g(JA')](readBodyObject,_0x48adae[_0x57a391(0x84,'yp3F')]);if(_0x71fd0e['createHandler'])return _0x71fd0e['createHandler'](_0x51bf25,_0x48adae);return _0x71fd0e[_0x57a391(0x95,'vG!g')]['create'](_0x51bf25);}},{'method':_0x477ef4[_0x2c71bb(0xab,'2QV@')],'path':_0x71fd0e[_0x2c71bb(0xc7,'d3lU')]+'/:'+_0x2404bb,'handler':async({params:_0x1289fd,body:_0x4457f0})=>{const _0x332521=_0x2c71bb,_0x5a25dc=_0x477ef4['eWPyO'](readNumber,_0x1289fd[_0x2404bb],_0x2404bb);return await _0x71fd0e[_0x332521(0x9c,'g(JA')][_0x332521(0x91,'2QV@')](_0x5a25dc,_0x4457f0),{'success':!![],'message':_0x332521(0x76,'Ausi')};}},{'method':_0x477ef4['QxvSo'],'path':_0x71fd0e[_0x2c71bb(0x99,'[@qE')]+'/:'+_0x2404bb,'statusCode':0xcc,'handler':async({params:_0x193563})=>{const _0xe0a673=_0x2c71bb;return await _0x71fd0e[_0xe0a673(0xa0,'1%]P')]['delete'](readNumber(_0x193563[_0x2404bb],_0x2404bb)),{'success':!![]};}}];}export function buildRouteContext(_0x206548,_0xdd77d2,_0x1d672f,_0x513d43,_0x2bec7b){return{'db':_0x206548,'sequelize':_0x206548['sequelize'],'request':_0xdd77d2,'params':_0x1d672f,'query':_0x513d43,'body':_0x2bec7b};}export async function executeRoute(_0x23372a,_0x35dd6c,_0x5e8d0e,_0x8186b5,_0x3fb325,_0x499df9){const _0x32f1d6=a29_0x1d56d6,_0x4ba9be={'OZXQv':function(_0x2d8ec7,_0x4c52cc,_0x313d81,_0x33cc94,_0x34112b,_0x58ce41){return _0x2d8ec7(_0x4c52cc,_0x313d81,_0x33cc94,_0x34112b,_0x58ce41);}};return _0x23372a[_0x32f1d6(0x93,'CBY!')](_0x4ba9be[_0x32f1d6(0x73,'at*z')](buildRouteContext,_0x35dd6c,_0x5e8d0e,_0x8186b5,_0x3fb325,_0x499df9));}function getZodStatus(_0x48310c){const _0x2eb05d=a29_0x1d56d6,_0x185fd5=_0x48310c[_0x2eb05d(0xa9,'GO)6')][_0x2eb05d(0xd0,'nT6#')](_0x2891c9=>_0x2891c9['code']===_0x2eb05d(0x90,'d3lU')&&_0x2891c9[_0x2eb05d(0xc3,'Ktu9')][_0x2eb05d(0xc8,'3(yz')]('undefined'));return _0x185fd5?0x190:0x1a6;}function normalizeError(_0x4511b3){const _0x16ee5c=a29_0x1d56d6,_0x230cea={'ZbCJr':function(_0xff3f18,_0x5d2288){return _0xff3f18 instanceof _0x5d2288;},'Ocwzz':function(_0x2918d7,_0x3932af){return _0x2918d7(_0x3932af);},'KBZAQ':_0x16ee5c(0xbb,'p&#u'),'kKhdX':_0x16ee5c(0xa7,'nT6#')};if(_0x230cea['ZbCJr'](_0x4511b3,HttpError))return{'statusCode':_0x4511b3['statusCode'],'payload':{'message':_0x4511b3['message']}};if(_0x230cea[_0x16ee5c(0x8c,'z)dK')](_0x4511b3,ZodError))return{'statusCode':_0x230cea[_0x16ee5c(0xaa,'XR[D')](getZodStatus,_0x4511b3),'payload':{'message':_0x230cea[_0x16ee5c(0xb8,'Ausi')],'errors':_0x4511b3['issues'][_0x16ee5c(0xd2,'vG!g')](_0x432232=>({'field':_0x432232[_0x16ee5c(0xbd,'xU2D')][_0x16ee5c(0xa1,'%8uD')]('.'),'message':_0x432232[_0x16ee5c(0xce,'YU%Q')]}))}};const _0x49e27f=_0x230cea['ZbCJr'](_0x4511b3,Error)?_0x4511b3[_0x16ee5c(0x85,'CBY!')]:_0x230cea[_0x16ee5c(0x9b,'bYYg')];return{'statusCode':0x1f4,'payload':{'message':_0x49e27f}};}function getHandlerStatus(_0x38ef14,_0x593fe1){const _0x5cb960=a29_0x1d56d6,_0x451a6f={'mNTWK':function(_0x167951,_0x36682c){return _0x167951===_0x36682c;}};if(_0x38ef14['statusCode'])return _0x38ef14[_0x5cb960(0xb9,'lnug')];if(_0x451a6f[_0x5cb960(0xd4,'MYQx')](_0x593fe1,null)||_0x451a6f[_0x5cb960(0xa8,'xUlM')](_0x593fe1,undefined))return 0xcc;return 0xc8;}export function registerFastifyRoutes(_0x2b4e4b,_0x26b876,_0x23c45c,_0x2a812d){const _0x9a60fc=a29_0x1d56d6,_0x24f81f={'wFnkc':function(_0x102ccb,_0x37076e,_0x53e889,_0x51abf6,_0x4e877e,_0x5dd218,_0x3bf1bc){return _0x102ccb(_0x37076e,_0x53e889,_0x51abf6,_0x4e877e,_0x5dd218,_0x3bf1bc);},'GfDcv':function(_0x3d6feb,_0x212599,_0x34b863){return _0x3d6feb(_0x212599,_0x34b863);},'FWPLf':function(_0x2d6029,_0x50fb0f){return _0x2d6029===_0x50fb0f;},'yDCEx':function(_0x4009f9,_0x18c187){return _0x4009f9(_0x18c187);}};for(const _0x4e07b1 of _0x23c45c){_0x2b4e4b['route']({'method':_0x4e07b1[_0x9a60fc(0x6f,'ORuU')][_0x9a60fc(0xae,'z)dK')](),'url':_0x4e07b1[_0x9a60fc(0x8a,'Ktu9')],..._0x4e07b1[_0x9a60fc(0xb2,'YU%Q')]&&_0x2a812d?{'preHandler':_0x2a812d}:{},'handler':async(_0x4cc13b,_0x3a40a3)=>{const _0x353ab4=_0x9a60fc;try{const _0x1cd8fe=await _0x24f81f[_0x353ab4(0xc0,'GpvA')](executeRoute,_0x4e07b1,_0x26b876,_0x4cc13b,_0x4cc13b['params'],_0x4cc13b['query'],_0x4cc13b['body']),_0x8512aa=_0x24f81f[_0x353ab4(0x7e,'V&!A')](getHandlerStatus,_0x4e07b1,_0x1cd8fe);if(_0x24f81f[_0x353ab4(0x9a,'Fz0Z')](_0x8512aa,0xcc))return _0x3a40a3['code'](0xcc)[_0x353ab4(0xba,'g(JA')]();return _0x3a40a3[_0x353ab4(0x81,')psx')](_0x8512aa)[_0x353ab4(0xd1,'d3lU')](_0x1cd8fe);}catch(_0x3af6e0){const _0x29836d=_0x24f81f[_0x353ab4(0x83,'YU%Q')](normalizeError,_0x3af6e0);return _0x3a40a3['code'](_0x29836d[_0x353ab4(0x80,'GpvA')])[_0x353ab4(0xad,'YU%Q')](_0x29836d[_0x353ab4(0xd7,'bYYg')]);}}});}}function a29_0x5562(_0x2f4b7a,_0x4dac14){_0x2f4b7a=_0x2f4b7a-0x6b;const _0x398fe1=a29_0x52b6();let _0x93d91b=_0x398fe1[_0x2f4b7a];if(a29_0x5562['pnrrhh']===undefined){var _0x5d1432=function(_0x186591){const _0x54294e='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x4043f1='',_0x3dc7a8='',_0x19b836=_0x4043f1+_0x5d1432,_0x803d93=(''+function(){return 0x0;})['indexOf']('\x0a')!==-0x1;for(let _0x50e8a2=0x0,_0x1a34f1,_0x3fff90,_0x3e74c9=0x0;_0x3fff90=_0x186591['charAt'](_0x3e74c9++);~_0x3fff90&&(_0x1a34f1=_0x50e8a2%0x4?_0x1a34f1*0x40+_0x3fff90:_0x3fff90,_0x50e8a2++%0x4)?_0x4043f1+=_0x803d93||_0x19b836['charCodeAt'](_0x3e74c9+0xa)-0xa!==0x0?String['fromCharCode'](0xff&_0x1a34f1>>(-0x2*_0x50e8a2&0x6)):_0x50e8a2:0x0){_0x3fff90=_0x54294e['indexOf'](_0x3fff90);}for(let _0x155525=0x0,_0xa7524a=_0x4043f1['length'];_0x155525<_0xa7524a;_0x155525++){_0x3dc7a8+='%'+('00'+_0x4043f1['charCodeAt'](_0x155525)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x3dc7a8);};const _0x2fe4c6=function(_0x1b71a8,_0x107f95){let _0x280d9c=[],_0x54999d=0x0,_0x1e4476,_0x3ef842='';_0x1b71a8=_0x5d1432(_0x1b71a8);let _0x48a41b;for(_0x48a41b=0x0;_0x48a41b<0x100;_0x48a41b++){_0x280d9c[_0x48a41b]=_0x48a41b;}for(_0x48a41b=0x0;_0x48a41b<0x100;_0x48a41b++){_0x54999d=(_0x54999d+_0x280d9c[_0x48a41b]+_0x107f95['charCodeAt'](_0x48a41b%_0x107f95['length']))%0x100,_0x1e4476=_0x280d9c[_0x48a41b],_0x280d9c[_0x48a41b]=_0x280d9c[_0x54999d],_0x280d9c[_0x54999d]=_0x1e4476;}_0x48a41b=0x0,_0x54999d=0x0;for(let _0x3d0db0=0x0;_0x3d0db0<_0x1b71a8['length'];_0x3d0db0++){_0x48a41b=(_0x48a41b+0x1)%0x100,_0x54999d=(_0x54999d+_0x280d9c[_0x48a41b])%0x100,_0x1e4476=_0x280d9c[_0x48a41b],_0x280d9c[_0x48a41b]=_0x280d9c[_0x54999d],_0x280d9c[_0x54999d]=_0x1e4476,_0x3ef842+=String['fromCharCode'](_0x1b71a8['charCodeAt'](_0x3d0db0)^_0x280d9c[(_0x280d9c[_0x48a41b]+_0x280d9c[_0x54999d])%0x100]);}return _0x3ef842;};a29_0x5562['sqIEze']=_0x2fe4c6,a29_0x5562['arehEm']={},a29_0x5562['pnrrhh']=!![];}const _0x52b60d=_0x398fe1[0x0];a29_0x5562['munKfB']!==_0x52b60d&&(a29_0x5562['arehEm']={},a29_0x5562['munKfB']=_0x52b60d);const _0x5562f8=a29_0x5562['arehEm'][_0x2f4b7a];if(_0x5562f8===undefined){if(a29_0x5562['BBzHzs']===undefined){const _0x70c65d=function(_0x209169){this['ojacjG']=_0x209169,this['YRKDFr']=[0x1,0x0,0x0],this['wBEPxR']=function(){return'newState';},this['cHyGqv']='\x5c\x77\x2b\x20\x2a\x5c\x28\x5c\x29\x20\x2a\x7b\x5c\x77\x2b\x20\x2a',this['udouxO']='\x5b\x27\x7c\x22\x5d\x2e\x2b\x5b\x27\x7c\x22\x5d\x3b\x3f\x20\x2a\x7d';};_0x70c65d['prototype']['EHLkbx']=function(){const _0x440bf4=new RegExp(this['cHyGqv']+this['udouxO']),_0x32d254=_0x440bf4['test'](this['wBEPxR']['toString']())?--this['YRKDFr'][0x1]:--this['YRKDFr'][0x0];return this['fIRFvs'](_0x32d254);},_0x70c65d['prototype']['fIRFvs']=function(_0x8aa9fe){if(!Boolean(~_0x8aa9fe))return _0x8aa9fe;return this['SMJIOr'](this['ojacjG']);},_0x70c65d['prototype']['SMJIOr']=function(_0xc143c0){for(let _0x2ac1c2=0x0,_0x45774c=this['YRKDFr']['length'];_0x2ac1c2<_0x45774c;_0x2ac1c2++){this['YRKDFr']['push'](Math['round'](Math['random']())),_0x45774c=this['YRKDFr']['length'];}return _0xc143c0(this['YRKDFr'][0x0]);},(''+function(){return 0x0;})['indexOf']('\x0a')===-0x1&&new _0x70c65d(a29_0x5562)['EHLkbx'](),a29_0x5562['BBzHzs']=!![];}_0x93d91b=a29_0x5562['sqIEze'](_0x93d91b,_0x4dac14),a29_0x5562['arehEm'][_0x2f4b7a]=_0x93d91b;}else _0x93d91b=_0x5562f8;return _0x93d91b;}export function registerExpressRoutes(_0x1f0d5d,_0x42b77,_0x17cb92,_0x50c625){const _0x3d81d8=a29_0x1d56d6,_0x20b940={'EliAS':function(_0x3b2003,_0x589638,_0x7ce500,_0x14f9d1,_0x58ee9e,_0x112905,_0x54b72b){return _0x3b2003(_0x589638,_0x7ce500,_0x14f9d1,_0x58ee9e,_0x112905,_0x54b72b);},'LEDoE':function(_0x18695a,_0x6ebf9,_0x513a5b){return _0x18695a(_0x6ebf9,_0x513a5b);},'NxFoF':function(_0x1ae2e6,_0x5e9129){return _0x1ae2e6(_0x5e9129);},'weYgQ':function(_0x457681,_0x473fe9){return _0x457681===_0x473fe9;},'dokrl':function(_0x38f43f,_0x495c7b){return _0x38f43f instanceof _0x495c7b;},'JZjoh':function(_0x17acd8,_0x2531f7){return _0x17acd8(_0x2531f7);}};for(const _0xfd0fbc of _0x17cb92){_0x1f0d5d[_0xfd0fbc[_0x3d81d8(0xa2,'[@qE')]](_0xfd0fbc[_0x3d81d8(0xbc,'06EP')],..._0xfd0fbc['protected']&&_0x50c625?_0x50c625:[],async(_0xd66f2b,_0xa3b3b,_0x25ea73)=>{const _0x2011ac=_0x3d81d8;try{const _0x12b7ee=await _0x20b940[_0x2011ac(0x7d,'j&oU')](executeRoute,_0xfd0fbc,_0x42b77,_0xd66f2b,_0xd66f2b[_0x2011ac(0xb4,'bYYg')]??{},_0xd66f2b[_0x2011ac(0xc5,'n@FW')]??{},_0xd66f2b[_0x2011ac(0xda,'AosU')]),_0x230b58=_0x20b940[_0x2011ac(0xa5,'2QV@')](getHandlerStatus,_0xfd0fbc,_0x12b7ee);if(_0x230b58===0xcc){_0xa3b3b['status'](0xcc)['end']();return;}_0xa3b3b[_0x2011ac(0x9e,'1%]P')](_0x230b58)[_0x2011ac(0x78,'GpvA')](_0x12b7ee);}catch(_0x355d31){const _0x1c7390=_0x20b940['NxFoF'](normalizeError,_0x355d31);_0xa3b3b[_0x2011ac(0xaf,'AosU')](_0x1c7390[_0x2011ac(0x88,'G]lR')])[_0x2011ac(0x74,'OK$j')](_0x1c7390[_0x2011ac(0x89,'hThN')]),_0x20b940['weYgQ'](_0x1c7390[_0x2011ac(0xdc,'YU%Q')],0x1f4)&&!_0x20b940['dokrl'](_0x355d31,HttpError)&&_0x20b940['JZjoh'](_0x25ea73,_0x355d31);}});}}export async function createExpressRouter(_0x36b68d,_0x1903e8,_0x15162f){const _0x5697cf=a29_0x1d56d6,_0x5a6109={'MtUBe':function(_0x53563d,_0x120203,_0x2d0998,_0x5adfcd,_0x5d32e4){return _0x53563d(_0x120203,_0x2d0998,_0x5adfcd,_0x5d32e4);}},_0x193492=await import('express'),_0x141827=_0x193492[_0x5697cf(0x6c,')8JO')]??_0x193492,_0x5f1430=_0x141827[_0x5697cf(0xa3,'Dl38')]();return _0x5a6109[_0x5697cf(0x9f,'Ktu9')](registerExpressRoutes,_0x5f1430,_0x36b68d,_0x1903e8,_0x15162f),_0x5f1430;}
+import { ZodError } from "zod";
+export function getHeader(request, name) {
+    if (request instanceof Request) {
+        return request.headers.get(name) ?? undefined;
+    }
+    const value = request.headers[name.toLowerCase()];
+    return Array.isArray(value) ? value[0] : value;
+}
+export class HttpError extends Error {
+    statusCode;
+    constructor(statusCode, message) {
+        super(message);
+        this.statusCode = statusCode;
+        this.name = "HttpError";
+    }
+}
+function readNumber(value, label) {
+    const parsed = Number(value);
+    if (!Number.isInteger(parsed) || parsed <= 0) {
+        throw new HttpError(400, `${label} must be a positive integer`);
+    }
+    return parsed;
+}
+function readBodyObject(body, label = "body") {
+    if (!body || typeof body !== "object" || Array.isArray(body)) {
+        throw new HttpError(400, `${label} must be a JSON object`);
+    }
+    return body;
+}
+export function createCrudRoutes(options) {
+    const idParam = options.idParam ?? "id";
+    return [
+        {
+            method: "get",
+            path: options.prefix,
+            handler: async () => {
+                return {
+                    success: true,
+                    data: await options.service.findAll(),
+                };
+            },
+        },
+        {
+            method: "post",
+            path: options.prefix,
+            statusCode: 201,
+            handler: (context) => {
+                const body = options.createBody
+                    ? options.createBody(context.body)
+                    : readBodyObject(context.body);
+                if (options.createHandler) {
+                    return options.createHandler(body, context);
+                }
+                return options.service.create(body);
+            },
+        },
+        {
+            method: "put",
+            path: `${options.prefix}/:${idParam}`,
+            handler: async ({ params, body }) => {
+                const id = readNumber(params[idParam], idParam);
+                await options.service.update(id, body);
+                return {
+                    success: true,
+                    message: `Info updated successfully`,
+                };
+            },
+        },
+        {
+            method: "delete",
+            path: `${options.prefix}/:${idParam}`,
+            statusCode: 204,
+            handler: async ({ params }) => {
+                await options.service.delete(readNumber(params[idParam], idParam));
+                return {
+                    success: true,
+                };
+            },
+        },
+    ];
+}
+export function buildRouteContext(db, request, params, query, body) {
+    return {
+        db,
+        sequelize: db.sequelize,
+        request,
+        params,
+        query,
+        body,
+    };
+}
+export async function executeRoute(route, db, request, params, query, body) {
+    return route.handler(buildRouteContext(db, request, params, query, body));
+}
+function getZodStatus(error) {
+    const hasMissingFields = error.issues.some((issue) => issue.code === "invalid_type" && issue.message.includes("undefined"));
+    return hasMissingFields ? 400 : 422;
+}
+function normalizeError(error) {
+    if (error instanceof HttpError) {
+        return {
+            statusCode: error.statusCode,
+            payload: { message: error.message },
+        };
+    }
+    if (error instanceof ZodError) {
+        return {
+            statusCode: getZodStatus(error),
+            payload: {
+                message: "Validation failed",
+                errors: error.issues.map((issue) => ({
+                    field: issue.path.join("."),
+                    message: issue.message,
+                })),
+            },
+        };
+    }
+    const message = error instanceof Error ? error.message : "Internal Server Error";
+    return {
+        statusCode: 500,
+        payload: { message },
+    };
+}
+function getHandlerStatus(route, result) {
+    if (route.statusCode) {
+        return route.statusCode;
+    }
+    if (result === null || result === undefined) {
+        return 204;
+    }
+    return 200;
+}
+export function registerFastifyRoutes(fastify, db, routes, preHandler) {
+    for (const route of routes) {
+        fastify.route({
+            method: route.method.toUpperCase(),
+            url: route.path,
+            ...(route.protected && preHandler ? { preHandler } : {}),
+            handler: async (request, reply) => {
+                try {
+                    const result = await executeRoute(route, db, request, request.params, request.query, request.body);
+                    const statusCode = getHandlerStatus(route, result);
+                    if (statusCode === 204) {
+                        return reply.code(204).send();
+                    }
+                    return reply.code(statusCode).send(result);
+                }
+                catch (error) {
+                    const normalized = normalizeError(error);
+                    return reply.code(normalized.statusCode).send(normalized.payload);
+                }
+            },
+        });
+    }
+}
+export function registerExpressRoutes(router, db, routes, preHandler) {
+    for (const route of routes) {
+        router[route.method](route.path, ...(route.protected && preHandler ? preHandler : []), async (req, res, next) => {
+            try {
+                const result = await executeRoute(route, db, req, req.params ?? {}, req.query ?? {}, req.body);
+                const statusCode = getHandlerStatus(route, result);
+                if (statusCode === 204) {
+                    res.status(204).end();
+                    return;
+                }
+                res.status(statusCode).json(result);
+            }
+            catch (error) {
+                const normalized = normalizeError(error);
+                res.status(normalized.statusCode).json(normalized.payload);
+                if (normalized.statusCode === 500 && !(error instanceof HttpError)) {
+                    next(error);
+                }
+            }
+        });
+    }
+}
+export async function createExpressRouter(db, routes, preHandler) {
+    const expressModule = await import("express");
+    const express = expressModule.default ?? expressModule;
+    const router = express.Router();
+    registerExpressRoutes(router, db, routes, preHandler);
+    return router;
+}

@@ -1,1 +1,62 @@
-function a9_0x5810(_0x4d9d4a,_0x317e3e){_0x4d9d4a=_0x4d9d4a-0xdf;var _0x47baa0=a9_0x2850();var _0x5b3252=_0x47baa0[_0x4d9d4a];if(a9_0x5810['lmSbOw']===undefined){var _0x3bc7ad=function(_0x189cfe){var _0x14f679='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';var _0x130338='',_0x3949a2='',_0x498ab8=_0x130338+_0x3bc7ad,_0x18f267=(''+function(){return 0x0;})['indexOf']('\x0a')!==-0x1;for(var _0x2b45e4=0x0,_0x58f2dc,_0x526bfa,_0x38e646=0x0;_0x526bfa=_0x189cfe['charAt'](_0x38e646++);~_0x526bfa&&(_0x58f2dc=_0x2b45e4%0x4?_0x58f2dc*0x40+_0x526bfa:_0x526bfa,_0x2b45e4++%0x4)?_0x130338+=_0x18f267||_0x498ab8['charCodeAt'](_0x38e646+0xa)-0xa!==0x0?String['fromCharCode'](0xff&_0x58f2dc>>(-0x2*_0x2b45e4&0x6)):_0x2b45e4:0x0){_0x526bfa=_0x14f679['indexOf'](_0x526bfa);}for(var _0x1254e9=0x0,_0x57b842=_0x130338['length'];_0x1254e9<_0x57b842;_0x1254e9++){_0x3949a2+='%'+('00'+_0x130338['charCodeAt'](_0x1254e9)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x3949a2);};var _0x1f22f0=function(_0x26fca5,_0x4d2e0b){var _0x1d7184=[],_0x340e5c=0x0,_0x880b06,_0x41a826='';_0x26fca5=_0x3bc7ad(_0x26fca5);var _0x55bdbb;for(_0x55bdbb=0x0;_0x55bdbb<0x100;_0x55bdbb++){_0x1d7184[_0x55bdbb]=_0x55bdbb;}for(_0x55bdbb=0x0;_0x55bdbb<0x100;_0x55bdbb++){_0x340e5c=(_0x340e5c+_0x1d7184[_0x55bdbb]+_0x4d2e0b['charCodeAt'](_0x55bdbb%_0x4d2e0b['length']))%0x100,_0x880b06=_0x1d7184[_0x55bdbb],_0x1d7184[_0x55bdbb]=_0x1d7184[_0x340e5c],_0x1d7184[_0x340e5c]=_0x880b06;}_0x55bdbb=0x0,_0x340e5c=0x0;for(var _0x46f4e8=0x0;_0x46f4e8<_0x26fca5['length'];_0x46f4e8++){_0x55bdbb=(_0x55bdbb+0x1)%0x100,_0x340e5c=(_0x340e5c+_0x1d7184[_0x55bdbb])%0x100,_0x880b06=_0x1d7184[_0x55bdbb],_0x1d7184[_0x55bdbb]=_0x1d7184[_0x340e5c],_0x1d7184[_0x340e5c]=_0x880b06,_0x41a826+=String['fromCharCode'](_0x26fca5['charCodeAt'](_0x46f4e8)^_0x1d7184[(_0x1d7184[_0x55bdbb]+_0x1d7184[_0x340e5c])%0x100]);}return _0x41a826;};a9_0x5810['TLgJLo']=_0x1f22f0,a9_0x5810['OynDuv']={},a9_0x5810['lmSbOw']=!![];}var _0x285050=_0x47baa0[0x0];a9_0x5810['tkLSTy']!==_0x285050&&(a9_0x5810['OynDuv']={},a9_0x5810['tkLSTy']=_0x285050);var _0x581005=a9_0x5810['OynDuv'][_0x4d9d4a];if(_0x581005===undefined){if(a9_0x5810['CzccBm']===undefined){var _0xd176a2=function(_0x11dd0f){this['puYAFP']=_0x11dd0f,this['KZXttW']=[0x1,0x0,0x0],this['pJjbrj']=function(){return'newState';},this['gEFppA']='\x5c\x77\x2b\x20\x2a\x5c\x28\x5c\x29\x20\x2a\x7b\x5c\x77\x2b\x20\x2a',this['zDQYGC']='\x5b\x27\x7c\x22\x5d\x2e\x2b\x5b\x27\x7c\x22\x5d\x3b\x3f\x20\x2a\x7d';};_0xd176a2['prototype']['efQEKN']=function(){var _0xf60cc6=new RegExp(this['gEFppA']+this['zDQYGC']),_0x3561db=_0xf60cc6['test'](this['pJjbrj']['toString']())?--this['KZXttW'][0x1]:--this['KZXttW'][0x0];return this['gsxACV'](_0x3561db);},_0xd176a2['prototype']['gsxACV']=function(_0x3f7389){if(!Boolean(~_0x3f7389))return _0x3f7389;return this['aZOLrW'](this['puYAFP']);},_0xd176a2['prototype']['aZOLrW']=function(_0x18efa3){for(var _0x112524=0x0,_0x41c5d2=this['KZXttW']['length'];_0x112524<_0x41c5d2;_0x112524++){this['KZXttW']['push'](Math['round'](Math['random']())),_0x41c5d2=this['KZXttW']['length'];}return _0x18efa3(this['KZXttW'][0x0]);},(''+function(){return 0x0;})['indexOf']('\x0a')===-0x1&&new _0xd176a2(a9_0x5810)['efQEKN'](),a9_0x5810['CzccBm']=!![];}_0x5b3252=a9_0x5810['TLgJLo'](_0x5b3252,_0x317e3e),a9_0x5810['OynDuv'][_0x4d9d4a]=_0x5b3252;}else _0x5b3252=_0x581005;return _0x5b3252;}var a9_0x4b37ba=a9_0x5810;(function(_0x4045ec,_0x1f9910){var _0x3a2d3e=a9_0x5810,_0x132377=_0x4045ec();while(!![]){try{var _0x3cd53f=-parseInt(_0x3a2d3e(0xf6,'dO[s'))/0x1*(parseInt(_0x3a2d3e(0x101,'3(wP'))/0x2)+-parseInt(_0x3a2d3e(0xf1,'*DCi'))/0x3+parseInt(_0x3a2d3e(0xec,'OQb4'))/0x4+-parseInt(_0x3a2d3e(0xf7,'Ipmv'))/0x5+parseInt(_0x3a2d3e(0xe6,'0bUN'))/0x6*(-parseInt(_0x3a2d3e(0xed,'jEhq'))/0x7)+parseInt(_0x3a2d3e(0x107,'IOr]'))/0x8+parseInt(_0x3a2d3e(0xea,'L!ZC'))/0x9;if(_0x3cd53f===_0x1f9910)break;else _0x132377['push'](_0x132377['shift']());}catch(_0x392063){_0x132377['push'](_0x132377['shift']());}}}(a9_0x2850,0xf3660));var a9_0x3bc7ad=(function(){var _0x4939e7=!![];return function(_0x72b6df,_0x390a19){var _0xaa582e=_0x4939e7?function(){var _0x4ba9a2=a9_0x5810;if(_0x390a19){var _0x344ca5=_0x390a19[_0x4ba9a2(0x100,'$Qt0')](_0x72b6df,arguments);return _0x390a19=null,_0x344ca5;}}:function(){};return _0x4939e7=![],_0xaa582e;};}()),a9_0x5b3252=a9_0x3bc7ad(this,function(){var _0x2d286b=a9_0x5810,_0x2f7d68={'GtjyS':function(_0x17dd36,_0x570e58){return _0x17dd36!==_0x570e58;},'MQAbh':_0x2d286b(0xe7,'Y[F^')};if(_0x2f7d68['GtjyS'](a9_0x5b3252[_0x2d286b(0xe8,')c#q')]()[_0x2d286b(0x104,'guXs')]()[_0x2d286b(0x105,'yz40')]('\x0a'),-0x1))return;return a9_0x5b3252['toString']()[_0x2d286b(0xf0,'VHl@')](_0x2f7d68[_0x2d286b(0xfb,'iT(8')])[_0x2d286b(0xe3,'L!ZC')]()[_0x2d286b(0xf5,'ZJ9b')](a9_0x5b3252)[_0x2d286b(0x10b,'cToB')](_0x2f7d68[_0x2d286b(0xf4,'*DCi')]);});a9_0x5b3252();import{DataTypes,Model}from'sequelize';export class OrderItems extends Model{static[a9_0x4b37ba(0xe1,'MLJJ')](_0x53e16f){var _0x168a2b=a9_0x4b37ba,_0x4ed5a2={'oUlIf':_0x168a2b(0xe5,'ZJ9b'),'rBucr':_0x168a2b(0x106,'guXs'),'fJVYq':_0x168a2b(0x108,'lcdj'),'EEdjT':_0x168a2b(0xdf,')c#q'),'CiBtL':_0x168a2b(0xfc,'guXs')};OrderItems[_0x168a2b(0xfe,'Y[F^')]({'id':{'type':DataTypes[_0x168a2b(0x10d,'V!Mo')],'primaryKey':!![],'autoIncrement':!![]},'order_id':{'type':DataTypes[_0x168a2b(0xf9,'P10n')],'allowNull':![],'references':{'model':_0x4ed5a2[_0x168a2b(0xee,'81!W')],'key':'id'},'onDelete':_0x4ed5a2[_0x168a2b(0xfa,'&Ee2')]},'product_id':{'type':DataTypes[_0x168a2b(0x10d,'V!Mo')],'allowNull':![]},'warehouse_id':{'type':DataTypes[_0x168a2b(0xe0,'guXs')],'allowNull':!![],'references':{'model':_0x4ed5a2[_0x168a2b(0xf8,'tz5J')],'key':'id'}},'quantity':{'type':DataTypes[_0x168a2b(0xf2,'L%1S')],'allowNull':![]},'quantity_allocation':{'type':DataTypes['STRING'],'allowNull':!![]},'price':{'type':DataTypes[_0x168a2b(0x10c,'iT(8')](0xc,0x2),'allowNull':![]},'created_at':{'type':DataTypes['DATE'],'allowNull':![],'defaultValue':DataTypes[_0x168a2b(0xff,'MLJJ')]},'updated_at':{'type':DataTypes[_0x168a2b(0x109,'MLJJ')],'allowNull':!![],'defaultValue':null}},{'sequelize':_0x53e16f,'modelName':_0x4ed5a2[_0x168a2b(0xfd,'zv1m')],'tableName':'ims_order_items','timestamps':![],'hooks':{'beforeUpdate':_0x44bf7b=>{var _0x1b59da=_0x168a2b;_0x44bf7b[_0x1b59da(0x102,'KLkQ')](_0x4ed5a2[_0x1b59da(0x103,'zv1m')],new Date());}}});}}function a9_0x2850(){var _0x42f63d=['lcKFl8kBW4ddTmoyW43cSW','WOfrsCo1gHjMW5Sh','WQuXrmkgBCoTW6VcNZhdSbSZ','W6xdMCk6iG','WOHCtCkargecW4qMW5VdSgH6','WOHlg8o3re7dV8owW54jeWNcQSkC','W4ZdIIviW403WPJdQSkxrJ4','BCojdSo9FthcNtRcVCkuW6RcUG0','W4n4WRLofGNdII/dHqDL','WP3dV8kTWP1j','gN3dVmknEa/dKNO','WOHzemkjW7Kz','W5CuW6Pvj8o0rZpdMr7cHCoPWO8','W4RdOSoFWRZcS8ozWOG','WQVcSLNcT1RdJCowsZxdGmoAzx4','WQT8WP8fEG','oJyvpCkBW5FdPCoKW5JcQhq','AslcMWbOqItdI0NdLSo2','rCk+W4RcK3JcRSo+s8kjqCoiWQ5Q','wmkUWOVdNGC','W6jIpSkyBbez','ymooWPtcVfe','W6FcPImTrq','DZdcThKibIWMhv0','iSoIgYZdHG','W6r3bCoC','WO3cN2y','WRGcBahdTq','WQbbWQueWQbqW5PS','oSk3W6LYW7ZcMCk7taNdLSooWQi','dSoEnrhdRa','tc3cG2GijJyK','W7ddRG3dOXBcTCkg','us/cO0mvptWMaL0','WPRcJWm7pSkuWOZdHftcPf3dPCkLaq','W71LW5nHgJ3cKq','WOFcKwxcPa','WQT6FSoCWRSDWRtcQapdJMJcKSoG','xsRdVmk4tZe','W67cSIegymofiW','eYrVWR7dHu56','W67dNCkNgCkecdGGWPVdL8oHfZFcTa','CqZcHfK9cGO','WQRcVLJcLrVcJMG9W5W','dd3dGw3cRmkaWOKtW7m','W40CEmk1aXhcOSkg','umkZAw7cV8oJoJRdImoYD33dRmoS'];a9_0x2850=function(){return _0x42f63d;};return a9_0x2850();}
+import { DataTypes, Model } from "sequelize";
+export class OrderItems extends Model {
+    static initModel(sequelize) {
+        OrderItems.init({
+            id: {
+                type: DataTypes.INTEGER,
+                primaryKey: true,
+                autoIncrement: true,
+            },
+            order_id: {
+                type: DataTypes.INTEGER,
+                allowNull: false,
+                references: {
+                    model: "ims_orders",
+                    key: "id",
+                },
+                onDelete: "CASCADE",
+            },
+            product_id: {
+                type: DataTypes.INTEGER,
+                allowNull: false,
+            },
+            warehouse_id: {
+                type: DataTypes.INTEGER,
+                allowNull: true,
+                references: {
+                    model: "ims_warehouses",
+                    key: "id",
+                },
+            },
+            quantity: {
+                type: DataTypes.INTEGER,
+                allowNull: false,
+            },
+            quantity_allocation: { type: DataTypes.STRING, allowNull: true },
+            price: {
+                type: DataTypes.DECIMAL(12, 2),
+                allowNull: false,
+            },
+            created_at: {
+                type: DataTypes.DATE,
+                allowNull: false,
+                defaultValue: DataTypes.NOW,
+            },
+            updated_at: {
+                type: DataTypes.DATE,
+                allowNull: true,
+                defaultValue: null,
+            },
+        }, {
+            sequelize,
+            modelName: "OrderItems",
+            tableName: "ims_order_items",
+            timestamps: false,
+            hooks: {
+                beforeUpdate: (purchaseOrder) => {
+                    purchaseOrder.setDataValue("updated_at", new Date());
+                },
+            },
+        });
+    }
+}

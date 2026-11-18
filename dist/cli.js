@@ -1,2 +1,193 @@
 #!/usr/bin/env node
-const a0_0x242bda=a0_0x4107;(function(_0xca3514,_0x2cf791){const _0x2e6f1d=a0_0x4107,_0x522bb4=_0xca3514();while(!![]){try{const _0x2c56ec=-parseInt(_0x2e6f1d(0x15e,'RY%S'))/0x1*(-parseInt(_0x2e6f1d(0x19b,'08F)'))/0x2)+-parseInt(_0x2e6f1d(0x140,'z89v'))/0x3*(parseInt(_0x2e6f1d(0x18f,'Bm!M'))/0x4)+parseInt(_0x2e6f1d(0x154,'&20l'))/0x5+-parseInt(_0x2e6f1d(0x145,'qNwS'))/0x6+parseInt(_0x2e6f1d(0x17c,'6hcg'))/0x7+parseInt(_0x2e6f1d(0x16f,'*&bz'))/0x8*(parseInt(_0x2e6f1d(0x162,'Lchj'))/0x9)+-parseInt(_0x2e6f1d(0x131,'&2dt'))/0xa;if(_0x2c56ec===_0x2cf791)break;else _0x522bb4['push'](_0x522bb4['shift']());}catch(_0x5623b1){_0x522bb4['push'](_0x522bb4['shift']());}}}(a0_0x3e46,0xce30e));import{createAutoPool,syncAutoPoolData}from'./init.js';import{createAutoPoolExpressRouter,registerAutoPoolFastifyRoutes}from'./services/index.js';import a0_0x20e10d from'node:readline/promises';import{stdin as a0_0x281e45,stdout as a0_0x33194d}from'node:process';function a0_0x3e46(){const _0x557f94=['WOnoWQNcHtbtoa','WP42WP7dVsC','vmoztbJdKa','eCksz3S8','WPvaWOiqCG','bmk6b33cKSoyqvGGW77dUCoIW7i','WP0OWPq','ouNdIMP7b8o8D3CQWQK','k8kpWOTkuColtCk/BLW','vCkAnq','FfRcVSoZtW','WQbNd8o4mW','CbdcSSouWPu','F8kWgfT+','aNufWRdcMSo0WOtdNX1ZWRXcW4lcJSowWRpcKNyC','emkJdaRcICoMW7r9omowW7tdGG','WP8wWOlcTKj7l0LDnmkOBt4ssrJcS8oMW5C','W6TBW47cIJi','W6BcLmkyW5e+i8kt','W75pW7y5WPiqW7zXhSkSWPRdICkl','W6hcPLjTWQ4','W7xdNeLAfGW','rK0ZWRfl','WO9cWO8wB8kPiW','hmkBqL8','W445WPJdLGtdTG','gSkprfGt','WOfCaSo0lvhcNcldTCoj','CcVcRmohWO8','nrlcM8o2WQLWWQ5l','W6FcS8kUW51YBHxdPLTFfwyeW57cTGVdMH7cN8oYc8o0W7pcIWBdS8kyv8kSW4Tmiw3cVG','WQSxWQ0','wJhcLwpdVSkBWQ8P','tSoyW7pcU2pdHG','WRBcO8oLWRFcRmoxlL/cUIK','n8o1W64','kuRdJxPQ','WONdJmkHWRTgW6nU','lCoTW6ujuG','jrWXFmkmjhhdPG','WProWRVcOtDniX3dL8oKdL/dMeFdHq','W7BcKSoKlCku','WPOkESko','WR4ZWR7dQZldK8kfWOtdNZW','baWZWOz9W40','WRldJmotWPrUDmoCEmonW7tdVCohWPS','W69otKBdUW','rmkzELCdsG','W4pcTSkOW6G4','pCocWORcM0G','W7xcHSko','WQOyWRq','WPRdICkQWRVdHq','FmkMmMvr','AXtcJ8oOWQC','dMBcRG','WPnFWO4','xSoxC3ddPq','rmkXzG9t','ECoFxJ3dQq','WQbBW6/cIa','FHisyq','W6xcH8kzW4OL','mmoBWONcG1tcHa','WOX/WOhdTGNdGeBdRW','W4lcVe5hWPm','gICiFmk1','WR3cG15BeGZcNgy9WPe2','W6SdWQ3dQdm','W6bQWQZdVdtdLSk3WP/cLG','bCkeWRGhW7qPW4X1sSkzW4FdL8kQW67dSCkswKpdMxBcNmkPW4LEW7zmW7uwdx5zWPVdU8kp','WRZdH8kjWOxcVmoxWPRdVSkrsmkTACocW67dVCk1WRC','WPNdKmkoW7bL','W5pcK8ohm8kPxgKTCSo6WOZdUcrhdXhdJeys','WOpcK8onjSkPvM87vCk7WO/cTdDJgW3dMG','nI1DrSof','WPhcQmoEe8k9Eha','W4mdWP3cVay/mKGFASk1BZ9lrHJcTSoXW59WW7hcN8oHsI8ABSkmiSkeldrQW4ZdOqGHWOe','oe/dIN0','vmootKua','W4TfW4VcSmkO','mmkAWPK','WQayWRn4W4vdWQC','CmkMrW','WOCbEmkJWP0','tSoZESoTDHuGWRhdGSkarmo/','WR0FWRvYW70','W5hcHmompSkUwN4Q','W5qCW7FdLNqkEaldI8ogiLxdLq','frrVw8oc','WP0PWOLUW4e','W5WyWPu','q3aFWQXM','pH8kwSkK','m8o7W7O','WRi3q8k1WQC','ASokW5Kbe8kpi8oMxe7cTtrxaW','WPDdl8ogbW','qCo/vtVdLSkyjKCFW7a','uMLftCkQWQ40WPrc','W5FcJSoKomkRwM8Dr8oOWOS','W7FcPe0','WOWmW6ToDulcSCkt','W7RcR0HCWQy','W63cLSotWP/cGmoJcfxdOuO','W6VcO25zW7SDnW','wLFcTCoHxuNcMa','WRiYlrRcV0TYBmkRmCkNdG','FSokWPyrW6S7W4eHxmkyWPxcG8kQW6tcU8oa','WO7dJmolomkYwxq5','WQdcLSo7WOhcOq','WRZdO8kOW7fb','u8oJDvxdUq','WRn8W5RdQSo0WQS9c8oXW4qNW41gySk7etqHAsddUIBdSCkiiCo2','k8kpWOTmumol','wu/cOSoU','gmk3xsZcKCkDWR5Sr8oYWRpcJ8kHyJCX','n8kxWOjQFW','mSkQWQ53uG','sxedWRZdMCoYWPNdGvvUWRW','nK/dL21QgW','WQnEWPKCzCoglbeRpHddKMldMw3dSSocbSo6dYBcTab3WPhcUCoFWOvAWQW/WQJdVa','WQhdG8k+WQhdHq','WQdcGKDTfa','ySoezX0','kmkToCk1nq','baWOWOzJW4VdNmk5','W75pW7RcKJZdSa0g','dSoxWOVcGLtcMxnpsCoks3ldPSkoW7VdK8krdJCEWQBdKf/dHmo1WOtdLWZdShGvWQO','ab3cO8okFwmEhW','f8kMrwRdImkxW7n+','u8kzBKatvdq','W6FdVCk4W6JdS8khrW7cIdVdHc7cPIe','W7v5W63cTJG','u1pcVW','W7XFW7hcHq','DatcKmoJWQT9','WODlbCoM','qmk6ehDHWQaLWRRcV3DVWQu6WR7dVmkAAmkBWRhdOCkWW47dNCotC8kMhCowavSlEmkKd8kVW73cRMnuW4FdHSohvbxcSmolnmoXW7hcIwdcHYZcOtZdLmoWz09ws8kJp8kGsSkBWP1OqW','pSo5WPtdG8kH','W7H0W4FcTmk6','quqOWRf8','AuC6WPbLW5tdN8kYFwzMW7S5','ySkLAu4v','mHiwA8kw','gqtdUSk/bbZdImouW5BcUs0UWRi','WQ5Kc8oBaq','bSojmrztdGxdTtJcNIRcGG','AXxcN8oWWQPMWP8zrwy','sCkWtIvT','WOPeWRBcVtm','ECkNvG','iCoOwta5W6D0WRpdI0bmWQK3','W55OW4JcGmkPla','emkLoa','W445WPJdKaxdTLRdTKtdGq','cSkpqKGt','eITsE8oX','D2RcOmoJBx4','hCoYWPBdQ8knW4Legmo7EdpcRmkaW7RdP1ZcHZVdRY7cSgyEomk5W6hcISonW7ddN8oGlSoyWQzjrCkMaSoxdmkNdSkAxmk8uq','l8kavYBcUq','WRPtW43dKCou'];a0_0x3e46=function(){return _0x557f94;};return a0_0x3e46();}import{normalizeError}from'./utils/normalize-error.js';const KNOWN_ENVS=new Set([a0_0x242bda(0x124,'AY6M'),a0_0x242bda(0x115,'eSS3'),'test']),KNOWN_SERVERS=new Set(['express',a0_0x242bda(0x161,'6hcg')]);async function askToCreateTables(){const _0x31749e=a0_0x242bda,_0x4f666b={'suqlx':_0x31749e(0x137,'qNwS'),'vNUji':_0x31749e(0x133,'PQ&F')},_0x157d58=a0_0x20e10d['createInterface']({'input':a0_0x281e45,'output':a0_0x33194d}),_0x259d53=await _0x157d58[_0x31749e(0x12c,'5B3%')](_0x4f666b[_0x31749e(0x185,'XEI#')]);return _0x157d58[_0x31749e(0x169,'bGj1')](),['y',_0x4f666b['vNUji']]['includes'](_0x259d53['trim']()[_0x31749e(0x111,'08F)')]());}function printHelp(){console['log']('\x0aUsage:\x0a\x20\x20stock-pro-ims\x20-development\x0a\x20\x20stock-pro-ims\x20-production\x0a\x20\x20stock-pro-ims\x20-test\x0a\x20\x20stock-pro-ims\x20-server\x20fastify\x0a\x20\x20stock-pro-ims\x20-server\x20express\x0a\x0aOptions:\x0a\x20\x20-development\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20Use\x20development\x20config\x0a\x20\x20-production\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20Use\x20production\x20config\x0a\x20\x20-test\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20Use\x20test\x20config\x0a\x20\x20--env\x20<name>\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20Use\x20any\x20custom\x20config\x20key\x0a\x20\x20--config\x20<path>\x20\x20\x20\x20\x20\x20\x20Use\x20a\x20specific\x20config\x20file\x0a\x20\x20--no-sync\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20Register\x20models\x20and\x20authenticate\x20without\x20creating\x20tables\x0a\x20\x20--server\x20<name>\x20\x20\x20\x20\x20\x20\x20Start\x20the\x20HTTP\x20server\x20(express\x20or\x20fastify)\x0a\x20\x20--help\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20Show\x20this\x20help\x0a');}function readValue(_0x504f34,_0x2909a7,_0x443931){const _0x178beb=a0_0x242bda,_0x271894={'jPDyE':function(_0x5157e4,_0x175557){return _0x5157e4+_0x175557;}},_0x3721a7=_0x504f34[_0x271894[_0x178beb(0x106,'fgYR')](_0x2909a7,0x1)];if(!_0x3721a7||_0x3721a7[_0x178beb(0x17a,'mUIp')]('-'))throw new Error(_0x443931+_0x178beb(0x199,'08F)'));return _0x3721a7;}function parseArgs(_0xb63129){const _0x498509=a0_0x242bda,_0x9c2d71={'XxFlN':_0x498509(0x124,'AY6M'),'CCCMo':function(_0x2a567e,_0x45d88d){return _0x2a567e<_0x45d88d;},'KTjtK':function(_0x3bb2d5,_0x468b57){return _0x3bb2d5===_0x468b57;},'daQkz':_0x498509(0x17b,'lc6i'),'moyYv':function(_0xa4c929,_0xa748d0){return _0xa4c929===_0xa748d0;},'UYaos':function(_0x2fc71f){return _0x2fc71f();},'uZpPd':_0x498509(0x19e,'bGj1'),'PTIee':function(_0xc5be81,_0xbc0d3d){return _0xc5be81===_0xbc0d3d;},'olhRZ':function(_0x1f44ef,_0x2e358a,_0x2d86e9,_0x17cfea){return _0x1f44ef(_0x2e358a,_0x2d86e9,_0x17cfea);},'hesRm':_0x498509(0x164,'3T71'),'ZvspY':_0x498509(0x11a,'08F)'),'jQDOw':'--config=','zqgTV':_0x498509(0x12b,'lc6i'),'MEPON':function(_0x2d1e29,_0xa4dfc6){return _0x2d1e29===_0xa4dfc6;},'PCeUg':'-server','HxVlY':_0x498509(0x194,'mUIp'),'OuRUv':_0x498509(0x16c,'XEI#'),'lIZkq':function(_0x37e97c,_0x59e58a){return _0x37e97c===_0x59e58a;},'nySgY':_0x498509(0x110,'fgYR')};let _0x559d67=process.env.NODE_ENV??_0x9c2d71[_0x498509(0x189,'x8jK')],_0x32662d,_0x494252=!![],_0x4fbab6;for(let _0x2a84c8=0x0;_0x9c2d71[_0x498509(0x17f,'6hcg')](_0x2a84c8,_0xb63129['length']);_0x2a84c8+=0x1){const _0x32c44b=_0xb63129[_0x2a84c8];(_0x9c2d71[_0x498509(0x191,'$ycc')](_0x32c44b,_0x9c2d71[_0x498509(0x160,'5B3%')])||_0x9c2d71[_0x498509(0x14a,'fgYR')](_0x32c44b,'-h'))&&(_0x9c2d71[_0x498509(0x13c,'z89v')](printHelp),process[_0x498509(0x167,'bGj1')](0x0));if(_0x9c2d71['KTjtK'](_0x32c44b,_0x9c2d71[_0x498509(0x11b,'&2dt')])||_0x9c2d71[_0x498509(0x107,'Lchj')](_0x32c44b,'-e')){_0x559d67=_0x9c2d71[_0x498509(0x165,'lc6i')](readValue,_0xb63129,_0x2a84c8,_0x32c44b),_0x2a84c8+=0x1;continue;}if(_0x32c44b[_0x498509(0x157,'1bai')](_0x9c2d71[_0x498509(0x114,'zcsW')])){_0x559d67=_0x32c44b[_0x498509(0x163,'zcsW')](_0x9c2d71[_0x498509(0x13a,'lc6i')][_0x498509(0x135,'XEI#')]);continue;}if(_0x9c2d71[_0x498509(0x15c,'qNwS')](_0x32c44b,_0x9c2d71['ZvspY'])||_0x9c2d71[_0x498509(0x143,'ZJjY')](_0x32c44b,'-c')){_0x32662d=_0x9c2d71[_0x498509(0x122,'1bai')](readValue,_0xb63129,_0x2a84c8,_0x32c44b),_0x2a84c8+=0x1;continue;}if(_0x32c44b['startsWith'](_0x9c2d71[_0x498509(0x109,'lc6i')])){_0x32662d=_0x32c44b[_0x498509(0x173,'uFy^')](_0x9c2d71[_0x498509(0x123,'1bai')]['length']);continue;}if(_0x9c2d71[_0x498509(0x18a,'&20l')](_0x32c44b,_0x9c2d71['zqgTV'])||_0x9c2d71[_0x498509(0x10c,'ffPY')](_0x32c44b,_0x9c2d71[_0x498509(0x197,'lHx7')])){const _0x243a9f=_0x9c2d71[_0x498509(0x10a,'$ycc')](readValue,_0xb63129,_0x2a84c8,_0x32c44b);if(!KNOWN_SERVERS[_0x498509(0x147,'Xyp&')](_0x243a9f))throw new Error(_0x498509(0x121,'mskQ')+_0x243a9f+_0x498509(0x16d,'lHx7'));_0x4fbab6=_0x243a9f,_0x2a84c8+=0x1;continue;}if(_0x32c44b[_0x498509(0x148,'Bm!M')](_0x9c2d71['HxVlY'])||_0x32c44b[_0x498509(0x10f,'&20l')](_0x9c2d71[_0x498509(0x159,'1e6P')])){const _0x4e1a25=_0x32c44b['split']('=',0x2)[0x1];if(!KNOWN_SERVERS[_0x498509(0x172,'os0!')](_0x4e1a25))throw new Error(_0x498509(0x119,'&eW&')+_0x4e1a25+_0x498509(0x195,'&eW&'));_0x4fbab6=_0x4e1a25;continue;}if(_0x9c2d71[_0x498509(0x17d,'BwCv')](_0x32c44b,_0x9c2d71[_0x498509(0x184,'qNwS')])){_0x494252=![];continue;}if(_0x32c44b['startsWith']('-')&&KNOWN_ENVS[_0x498509(0x1a0,'1bai')](_0x32c44b[_0x498509(0x149,'bGj1')](0x1))){_0x559d67=_0x32c44b['slice'](0x1);continue;}throw new Error('Unknown\x20option:\x20'+_0x32c44b);}return{'env':_0x559d67,'configPath':_0x32662d,'sync':_0x494252,'server':_0x4fbab6};}async function startExpressServer(_0x326f64){const _0x2317db=a0_0x242bda,_0x134738={'fHbBb':'error','UsLzH':'express','LWgIE':function(_0x17cd38,_0x44b0ca){return _0x17cd38(_0x44b0ca);},'gndIY':function(_0x3fea7a){return _0x3fea7a();}},_0x724083=await import(_0x134738[_0x2317db(0x178,'08F)')]),_0x225869=_0x724083[_0x2317db(0x14f,'ZJjY')]??_0x724083,_0x3c3551=await _0x134738[_0x2317db(0x14e,'sdvd')](createAutoPool,{'env':_0x326f64['env'],'configPath':_0x326f64[_0x2317db(0x16a,'6*bY')],'sync':_0x326f64[_0x2317db(0x120,'PQ&F')]}),_0x368df3=_0x134738[_0x2317db(0x138,']05]')](_0x225869);_0x368df3[_0x2317db(0x181,'6hcg')](_0x225869['json']()),_0x368df3[_0x2317db(0x187,'6507')](await createAutoPoolExpressRouter(_0x3c3551,{'prefixPath':_0x2317db(0x18c,'$ycc')})),_0x368df3[_0x2317db(0x182,'Lchj')]('/',(_0x1fbe2e,_0x179091)=>_0x179091[_0x2317db(0x104,'08F)')](_0x2317db(0x15f,'GVf*')));const _0xc82f0=_0x134738[_0x2317db(0x13f,'6*bY')](Number,process.env.PORT??0xbb8),_0x523a8b=process.env.HOST;await new Promise((_0x30ccaf,_0x5901c3)=>{const _0x132445=_0x2317db,_0x19096e=_0x523a8b?_0x368df3[_0x132445(0x125,'uFy^')](_0xc82f0,_0x523a8b,_0x30ccaf):_0x368df3['listen'](_0xc82f0,_0x30ccaf);_0x19096e['on'](_0x134738[_0x132445(0x19f,'FmLb')],_0x5901c3);}),console[_0x2317db(0x100,'x8jK')](_0x2317db(0x11e,'sdvd')+(_0x523a8b?'http://'+_0x523a8b+':'+_0xc82f0:_0x2317db(0x196,'du$8')+_0xc82f0));}async function startFastifyServer(_0x118d8e,_0x41d270){const _0x5dd040=a0_0x242bda,_0x2fa518={'ryxcT':function(_0x55b993,_0x36641a){return _0x55b993===_0x36641a;},'xCNNU':'FST_ERR_CTP_INVALID_MEDIA_TYPE','uwHkI':_0x5dd040(0x12d,'Rp(1'),'xskYt':function(_0x365df7,_0x39bcc0){return _0x365df7(_0x39bcc0);},'doORG':'fastify','SpnSL':function(_0x1ddfeb,_0x2ed53a){return _0x1ddfeb(_0x2ed53a);},'fRxQr':function(_0x425391,_0x49fca2){return _0x425391*_0x49fca2;},'VNTJB':function(_0x1f9d8c,_0x2cc9e3){return _0x1f9d8c*_0x2cc9e3;},'NzWNC':_0x5dd040(0x13b,'lc6i'),'zCrWp':_0x5dd040(0x158,'qNwS'),'IivdB':_0x5dd040(0x129,'&20l'),'Pirlz':_0x5dd040(0x155,'Lchj'),'SqAda':'PATCH','dtDUc':_0x5dd040(0x14b,'1e6P'),'pbuyY':'OPTIONS','bYadG':function(_0x11950d,_0x42d41c,_0x51422e,_0x1505e9){return _0x11950d(_0x42d41c,_0x51422e,_0x1505e9);},'YCnPX':_0x5dd040(0x18b,'5B3%'),'PvuIX':'0.0.0.0'},_0x13967d=await import(_0x2fa518['doORG']),_0x375839=_0x13967d[_0x5dd040(0x130,'z89v')]??_0x13967d,_0x4cfee5=_0x2fa518['SpnSL'](_0x375839,{'logger':!![],'bodyLimit':_0x2fa518[_0x5dd040(0x151,'&20l')](_0x2fa518[_0x5dd040(0x193,'Bm!M')](0xa,0x400),0x400)}),_0x181c6e=await import(_0x2fa518[_0x5dd040(0x183,'du$8')]),_0x2d5a22=_0x181c6e[_0x5dd040(0x174,'z^rJ')]??_0x181c6e;await _0x4cfee5['register'](_0x2d5a22,{'origin':!![],'methods':[_0x2fa518[_0x5dd040(0x132,'5B3%')],_0x2fa518[_0x5dd040(0x19a,'fgYR')],_0x2fa518[_0x5dd040(0x12a,'Xyp&')],_0x2fa518[_0x5dd040(0x150,'mUIp')],_0x2fa518['dtDUc'],_0x2fa518[_0x5dd040(0x103,'Lchj')]],'credentials':!![]}),_0x4cfee5[_0x5dd040(0x177,'ZJjY')]((_0x148a51,_0x58350b,_0xf0143c)=>{const _0xd90fb1=_0x5dd040;if(_0x2fa518[_0xd90fb1(0x175,'os0!')](_0x148a51['code'],_0x2fa518[_0xd90fb1(0x188,'RY%S')]))return _0xf0143c[_0xd90fb1(0x11f,'1bai')](0x190)['send']({'success':![],'message':_0x2fa518[_0xd90fb1(0x11d,'RY%S')]});const _0x3a413f=_0x2fa518[_0xd90fb1(0x101,'ffPY')](normalizeError,_0x148a51);return _0xf0143c[_0xd90fb1(0x168,'Bm!M')](_0x3a413f[_0xd90fb1(0x141,'XEI#')])[_0xd90fb1(0x134,'5B3%')](_0x3a413f[_0xd90fb1(0x117,'PQ&F')]);}),_0x4cfee5[_0x5dd040(0x186,'*&bz')]('/',async(_0x4003ef,_0x4914d8)=>_0x4914d8['redirect'](_0x5dd040(0x15d,'AY6M'))),await _0x2fa518[_0x5dd040(0x14d,'mskQ')](registerAutoPoolFastifyRoutes,_0x4cfee5,_0x41d270,{'prefixPath':_0x2fa518['YCnPX']});const _0xc97085=_0x2fa518[_0x5dd040(0x128,'3T71')](Number,process.env.PORT??0xbbd),_0x2026c5=process.env.HOST??_0x2fa518[_0x5dd040(0x190,'zcsW')];await _0x4cfee5[_0x5dd040(0x18e,'Rp(1')]({'host':_0x2026c5,'port':_0xc97085}),console[_0x5dd040(0x10b,'os0!')]('Fastify\x20server\x20running\x20at\x20http://'+_0x2026c5+':'+_0xc97085);}function a0_0x4107(_0x494a37,_0x20dde6){_0x494a37=_0x494a37-0x100;const _0x59ae01=a0_0x3e46();let _0x1af74f=_0x59ae01[_0x494a37];if(a0_0x4107['IlckPC']===undefined){var _0x325ef2=function(_0x47c88b){const _0x3bd4b0='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x5e254a='',_0x5acaad='',_0x537f36=_0x5e254a+_0x325ef2,_0x36f14e=(''+function(){return 0x0;})['indexOf']('\x0a')!==-0x1;for(let _0xbc38a8=0x0,_0x5a9803,_0x2e905a,_0x23d426=0x0;_0x2e905a=_0x47c88b['charAt'](_0x23d426++);~_0x2e905a&&(_0x5a9803=_0xbc38a8%0x4?_0x5a9803*0x40+_0x2e905a:_0x2e905a,_0xbc38a8++%0x4)?_0x5e254a+=_0x36f14e||_0x537f36['charCodeAt'](_0x23d426+0xa)-0xa!==0x0?String['fromCharCode'](0xff&_0x5a9803>>(-0x2*_0xbc38a8&0x6)):_0xbc38a8:0x0){_0x2e905a=_0x3bd4b0['indexOf'](_0x2e905a);}for(let _0x105481=0x0,_0x5e1a61=_0x5e254a['length'];_0x105481<_0x5e1a61;_0x105481++){_0x5acaad+='%'+('00'+_0x5e254a['charCodeAt'](_0x105481)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x5acaad);};const _0x243ef4=function(_0x2d2d96,_0x15555f){let _0x4d5e01=[],_0x79e9d3=0x0,_0x224a2b,_0x24f48b='';_0x2d2d96=_0x325ef2(_0x2d2d96);let _0x1d80b1;for(_0x1d80b1=0x0;_0x1d80b1<0x100;_0x1d80b1++){_0x4d5e01[_0x1d80b1]=_0x1d80b1;}for(_0x1d80b1=0x0;_0x1d80b1<0x100;_0x1d80b1++){_0x79e9d3=(_0x79e9d3+_0x4d5e01[_0x1d80b1]+_0x15555f['charCodeAt'](_0x1d80b1%_0x15555f['length']))%0x100,_0x224a2b=_0x4d5e01[_0x1d80b1],_0x4d5e01[_0x1d80b1]=_0x4d5e01[_0x79e9d3],_0x4d5e01[_0x79e9d3]=_0x224a2b;}_0x1d80b1=0x0,_0x79e9d3=0x0;for(let _0x14a18f=0x0;_0x14a18f<_0x2d2d96['length'];_0x14a18f++){_0x1d80b1=(_0x1d80b1+0x1)%0x100,_0x79e9d3=(_0x79e9d3+_0x4d5e01[_0x1d80b1])%0x100,_0x224a2b=_0x4d5e01[_0x1d80b1],_0x4d5e01[_0x1d80b1]=_0x4d5e01[_0x79e9d3],_0x4d5e01[_0x79e9d3]=_0x224a2b,_0x24f48b+=String['fromCharCode'](_0x2d2d96['charCodeAt'](_0x14a18f)^_0x4d5e01[(_0x4d5e01[_0x1d80b1]+_0x4d5e01[_0x79e9d3])%0x100]);}return _0x24f48b;};a0_0x4107['jVDtFr']=_0x243ef4,a0_0x4107['UuaSgK']={},a0_0x4107['IlckPC']=!![];}const _0x3e46b8=_0x59ae01[0x0];a0_0x4107['kyceTI']!==_0x3e46b8&&(a0_0x4107['UuaSgK']={},a0_0x4107['kyceTI']=_0x3e46b8);const _0x4107d7=a0_0x4107['UuaSgK'][_0x494a37];if(_0x4107d7===undefined){if(a0_0x4107['jZEmGF']===undefined){const _0x2b3b84=function(_0x372e0a){this['zuYFxZ']=_0x372e0a,this['ZpatTs']=[0x1,0x0,0x0],this['zKEiJH']=function(){return'newState';},this['JCbenF']='\x5c\x77\x2b\x20\x2a\x5c\x28\x5c\x29\x20\x2a\x7b\x5c\x77\x2b\x20\x2a',this['dCQYnh']='\x5b\x27\x7c\x22\x5d\x2e\x2b\x5b\x27\x7c\x22\x5d\x3b\x3f\x20\x2a\x7d';};_0x2b3b84['prototype']['eqHEIw']=function(){const _0x12639c=new RegExp(this['JCbenF']+this['dCQYnh']),_0x3d3caf=_0x12639c['test'](this['zKEiJH']['toString']())?--this['ZpatTs'][0x1]:--this['ZpatTs'][0x0];return this['XkNQae'](_0x3d3caf);},_0x2b3b84['prototype']['XkNQae']=function(_0xf4b6d1){if(!Boolean(~_0xf4b6d1))return _0xf4b6d1;return this['mMexcw'](this['zuYFxZ']);},_0x2b3b84['prototype']['mMexcw']=function(_0x381fd8){for(let _0x282f7d=0x0,_0x48713a=this['ZpatTs']['length'];_0x282f7d<_0x48713a;_0x282f7d++){this['ZpatTs']['push'](Math['round'](Math['random']())),_0x48713a=this['ZpatTs']['length'];}return _0x381fd8(this['ZpatTs'][0x0]);},(''+function(){return 0x0;})['indexOf']('\x0a')===-0x1&&new _0x2b3b84(a0_0x4107)['eqHEIw'](),a0_0x4107['jZEmGF']=!![];}_0x1af74f=a0_0x4107['jVDtFr'](_0x1af74f,_0x20dde6),a0_0x4107['UuaSgK'][_0x494a37]=_0x1af74f;}else _0x1af74f=_0x4107d7;return _0x1af74f;}async function main(){const _0x5ef552=a0_0x242bda,_0x12fc7c={'IMuDc':function(_0xa3de34,_0x2317b0){return _0xa3de34!==_0x2317b0;},'wevdi':'(((.+)+)+)+$','UynFp':function(_0x694321,_0x10c55c,_0x294a2d){return _0x694321(_0x10c55c,_0x294a2d);},'BTcjw':function(_0x544b71){return _0x544b71();},'upCTC':function(_0x38ba09,_0x2c8aee){return _0x38ba09(_0x2c8aee);},'VInvM':function(_0x2b38e6){return _0x2b38e6();},'QGDut':_0x5ef552(0x14c,']05]'),'hqLPJ':function(_0x522ee0,_0x488f85){return _0x522ee0===_0x488f85;},'OLINA':'express','xPYrG':function(_0x428b43,_0x3f0659){return _0x428b43(_0x3f0659);},'hJRCP':'fastify'},_0x273fb3=(function(){let _0x641ff2=!![];return function(_0x4f025c,_0x1ef048){const _0x383f16=_0x641ff2?function(){const _0x1e8d43=a0_0x4107;if(_0x1ef048){const _0x13a56d=_0x1ef048[_0x1e8d43(0x180,'Rp(1')](_0x4f025c,arguments);return _0x1ef048=null,_0x13a56d;}}:function(){};return _0x641ff2=![],_0x383f16;};}()),_0x57c283=_0x12fc7c[_0x5ef552(0x139,'FmLb')](_0x273fb3,this,function(){const _0x3ab402=_0x5ef552;if(_0x12fc7c['IMuDc'](_0x57c283[_0x3ab402(0x19d,'uFy^')]()[_0x3ab402(0x113,'vxLq')]()[_0x3ab402(0x166,'6507')]('\x0a'),-0x1))return;return _0x57c283['toString']()['search'](_0x12fc7c['wevdi'])[_0x3ab402(0x176,'$ycc')]()[_0x3ab402(0x156,'uFy^')](_0x57c283)[_0x3ab402(0x146,'FmLb')](_0x12fc7c['wevdi']);});_0x12fc7c[_0x5ef552(0x15a,'6*bY')](_0x57c283);const _0x376ff6=_0x12fc7c[_0x5ef552(0x11c,'lHx7')](parseArgs,process['argv'][_0x5ef552(0x153,'6507')](0x2)),_0x359c92=await _0x12fc7c[_0x5ef552(0x127,'du$8')](createAutoPool,{'env':_0x376ff6[_0x5ef552(0x112,'zcsW')],'configPath':_0x376ff6[_0x5ef552(0x171,'&2dt')],'sync':_0x376ff6['sync']??![]});if(!_0x359c92[_0x5ef552(0x170,'eVdG')][_0x5ef552(0x198,'08F)')]){const _0x3ab7e4=await _0x12fc7c['VInvM'](askToCreateTables);!_0x3ab7e4&&(console[_0x5ef552(0x108,'GVf*')]('Aborted.\x20Tables\x20not\x20created.'),process[_0x5ef552(0x179,'ffPY')](0x1)),await _0x12fc7c[_0x5ef552(0x10e,'6*bY')](syncAutoPoolData,!![]),console['log'](_0x12fc7c['QGDut']);}if(_0x12fc7c[_0x5ef552(0x152,'bGj1')](_0x376ff6[_0x5ef552(0x17e,'z89v')],_0x12fc7c['OLINA'])){await _0x12fc7c['xPYrG'](startExpressServer,_0x376ff6);return;}if(_0x12fc7c[_0x5ef552(0x15b,'XEI#')](_0x376ff6[_0x5ef552(0x17e,'z89v')],_0x12fc7c[_0x5ef552(0x16b,'XEI#')]))return await _0x12fc7c[_0x5ef552(0x142,'x8jK')](startFastifyServer,_0x376ff6,_0x359c92);console[_0x5ef552(0x16e,'zCYx')](_0x5ef552(0x19c,'GVf*')+_0x376ff6[_0x5ef552(0x144,'x8jK')]+'\x22');}main()[a0_0x242bda(0x13d,'$ycc')](async _0xd354a=>{const _0x46611c=a0_0x242bda,_0x5c936a={'bxeMy':_0x46611c(0x126,'6507')};console['log'](_0x46611c(0x192,'3T71'),_0xd354a),console[_0x46611c(0x18d,'6hcg')](_0x5c936a['bxeMy']),console['error'](_0xd354a instanceof Error?_0xd354a[_0x46611c(0x1a1,'Lchj')]:_0xd354a),process[_0x46611c(0x136,'6*bY')](0x1);});
+import { createAutoPool, syncAutoPoolData } from "./init.js";
+import { createAutoPoolExpressRouter, registerAutoPoolFastifyRoutes, } from "./services/index.js";
+import readline from "node:readline/promises";
+import { stdin as input, stdout as output } from "node:process";
+import { normalizeError } from "./utils/normalize-error.js";
+const KNOWN_ENVS = new Set(["development", "production", "test"]);
+const KNOWN_SERVERS = new Set(["express", "fastify"]);
+async function askToCreateTables() {
+    const rl = readline.createInterface({ input, output });
+    const answer = await rl.question("Required tables are missing. Create default Auto Pool tables? (y/N): ");
+    rl.close();
+    return ["y", "yes"].includes(answer.trim().toLowerCase());
+}
+function printHelp() {
+    console.log(`
+Usage:
+  stock-pro-ims -development
+  stock-pro-ims -production
+  stock-pro-ims -test
+  stock-pro-ims -server fastify
+  stock-pro-ims -server express
+
+Options:
+  -development          Use development config
+  -production           Use production config
+  -test                 Use test config
+  --env <name>          Use any custom config key
+  --config <path>       Use a specific config file
+  --no-sync             Register models and authenticate without creating tables
+  --server <name>       Start the HTTP server (express or fastify)
+  --help                Show this help
+`);
+}
+function readValue(args, index, flag) {
+    const value = args[index + 1];
+    if (!value || value.startsWith("-")) {
+        throw new Error(`${flag} requires a value`);
+    }
+    return value;
+}
+function parseArgs(args) {
+    let env = process.env.NODE_ENV ?? "development";
+    let configPath;
+    let sync = true;
+    let server;
+    for (let i = 0; i < args.length; i += 1) {
+        const arg = args[i];
+        if (arg === "--help" || arg === "-h") {
+            printHelp();
+            process.exit(0);
+        }
+        if (arg === "--env" || arg === "-e") {
+            env = readValue(args, i, arg);
+            i += 1;
+            continue;
+        }
+        if (arg.startsWith("--env=")) {
+            env = arg.slice("--env=".length);
+            continue;
+        }
+        if (arg === "--config" || arg === "-c") {
+            configPath = readValue(args, i, arg);
+            i += 1;
+            continue;
+        }
+        if (arg.startsWith("--config=")) {
+            configPath = arg.slice("--config=".length);
+            continue;
+        }
+        if (arg === "--server" || arg === "-server") {
+            const value = readValue(args, i, arg);
+            if (!KNOWN_SERVERS.has(value)) {
+                throw new Error(`Unknown server: ${value}. Expected "express" or "fastify".`);
+            }
+            server = value;
+            i += 1;
+            continue;
+        }
+        if (arg.startsWith("--server=") || arg.startsWith("-server=")) {
+            const value = arg.split("=", 2)[1];
+            if (!KNOWN_SERVERS.has(value)) {
+                throw new Error(`Unknown server: ${value}. Expected "express" or "fastify".`);
+            }
+            server = value;
+            continue;
+        }
+        if (arg === "--no-sync") {
+            sync = false;
+            continue;
+        }
+        if (arg.startsWith("-") && KNOWN_ENVS.has(arg.slice(1))) {
+            env = arg.slice(1);
+            continue;
+        }
+        throw new Error(`Unknown option: ${arg}`);
+    }
+    return { env, configPath, sync, server };
+}
+async function startExpressServer(options) {
+    const expressModule = await import("express");
+    const express = expressModule.default ?? expressModule;
+    const db = await createAutoPool({
+        env: options.env,
+        configPath: options.configPath,
+        sync: options.sync,
+    });
+    const app = express();
+    app.use(express.json());
+    app.use(await createAutoPoolExpressRouter(db, {
+        prefixPath: "/api",
+    }));
+    app.get("/", (_req, res) => res.redirect("/api/ims-storyboard"));
+    const port = Number(process.env.PORT ?? 3000);
+    const host = process.env.HOST;
+    await new Promise((resolve, reject) => {
+        const server = host
+            ? app.listen(port, host, resolve)
+            : app.listen(port, resolve);
+        server.on("error", reject);
+    });
+    console.log(`Express server running at ${host ? `http://${host}:${port}` : `http://localhost:${port}`}`);
+}
+async function startFastifyServer(options, db) {
+    const fastifyModule = await import("fastify");
+    const Fastify = fastifyModule.default ?? fastifyModule;
+    // const db = await createAutoPool({
+    //   env: options.env,
+    //   configPath: options.configPath,
+    //   sync: options.sync,
+    // });
+    const app = Fastify({ logger: true, bodyLimit: 10 * 1024 * 1024 });
+    const corsModule = await import("@fastify/cors");
+    const cors = corsModule.default ?? corsModule;
+    await app.register(cors, {
+        origin: true, // or your frontend URL
+        methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
+        credentials: true,
+    });
+    app.setErrorHandler((error, request, reply) => {
+        if (error.code === "FST_ERR_CTP_INVALID_MEDIA_TYPE") {
+            return reply.status(400).send({
+                success: false,
+                message: "Request body must be valid JSON.",
+            });
+        }
+        const normalized = normalizeError(error);
+        return reply.status(normalized.statusCode).send(normalized.payload);
+    });
+    app.get("/", async (_request, reply) => reply.redirect("/api/ims-storyboard"));
+    await registerAutoPoolFastifyRoutes(app, db, {
+        prefixPath: "/api",
+    });
+    const port = Number(process.env.PORT ?? 3005);
+    const host = process.env.HOST ?? "0.0.0.0";
+    await app.listen({
+        host,
+        port,
+    });
+    console.log(`Fastify server running at http://${host}:${port}`);
+}
+async function main() {
+    const options = parseArgs(process.argv.slice(2));
+    const db = await createAutoPool({
+        env: options.env,
+        configPath: options.configPath,
+        sync: options.sync ?? false,
+    });
+    // ❗ handle missing tables here (CLI responsibility)
+    if (!db.status.productsTableExists) {
+        const shouldCreate = await askToCreateTables();
+        if (!shouldCreate) {
+            console.log("Aborted. Tables not created.");
+            process.exit(1);
+        }
+        await syncAutoPoolData(true);
+        console.log("Default Auto Pool tables created successfully.");
+    }
+    if (options.server === "express") {
+        await startExpressServer(options);
+        return;
+    }
+    if (options.server === "fastify") {
+        return await startFastifyServer(options, db);
+    }
+    console.log(`stock-pro-ims models initialized for "${options.env}"`);
+}
+main().catch(async (error) => {
+    console.log("error======", error);
+    console.error("Error initializing stock-pro-ims:");
+    console.error(error instanceof Error ? error.message : error);
+    process.exit(1);
+});

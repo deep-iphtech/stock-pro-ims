@@ -1,1 +1,226 @@
-const a23_0x2a310b=a23_0x1280;(function(_0x16be13,_0x5c0661){const _0x3f2aa4=a23_0x1280,_0x81cce0=_0x16be13();while(!![]){try{const _0x11fce5=-parseInt(_0x3f2aa4(0x17c,'WQRh'))/0x1+parseInt(_0x3f2aa4(0x191,'(cHl'))/0x2+-parseInt(_0x3f2aa4(0x183,'dSSJ'))/0x3+-parseInt(_0x3f2aa4(0x156,'ELmK'))/0x4*(parseInt(_0x3f2aa4(0x157,'TqSI'))/0x5)+parseInt(_0x3f2aa4(0x1b4,'S3D)'))/0x6+parseInt(_0x3f2aa4(0x1bc,'kLX&'))/0x7*(-parseInt(_0x3f2aa4(0x1aa,'80$r'))/0x8)+-parseInt(_0x3f2aa4(0x1b5,')CV!'))/0x9*(-parseInt(_0x3f2aa4(0x187,'g820'))/0xa);if(_0x11fce5===_0x5c0661)break;else _0x81cce0['push'](_0x81cce0['shift']());}catch(_0x6a2626){_0x81cce0['push'](_0x81cce0['shift']());}}}(a23_0x22d2,0x2233a));const a23_0x1dfd59=(function(){let _0xb11a40=!![];return function(_0x35e846,_0x4d4923){const _0x38d497=_0xb11a40?function(){const _0x5a09cd=a23_0x1280;if(_0x4d4923){const _0x4de964=_0x4d4923[_0x5a09cd(0x163,'G4ro')](_0x35e846,arguments);return _0x4d4923=null,_0x4de964;}}:function(){};return _0xb11a40=![],_0x38d497;};}()),a23_0x2b21b0=a23_0x1dfd59(this,function(){const _0x56a8ac=a23_0x1280,_0x202417={'WPnDZ':function(_0x389401,_0x1b54ff){return _0x389401!==_0x1b54ff;},'vFPpB':_0x56a8ac(0x165,'*KlK')};if(_0x202417[_0x56a8ac(0x19f,'pOeV')](a23_0x2b21b0[_0x56a8ac(0x1a9,'9Q09')]()[_0x56a8ac(0x1c3,'$plJ')]()[_0x56a8ac(0x162,'dSSJ')]('\x0a'),-0x1))return;return a23_0x2b21b0[_0x56a8ac(0x1c1,'WG62')]()[_0x56a8ac(0x153,'S3D)')](_0x202417['vFPpB'])[_0x56a8ac(0x1c3,'$plJ')]()[_0x56a8ac(0x16d,'(cHl')](a23_0x2b21b0)[_0x56a8ac(0x1a2,'5UpQ')](_0x202417[_0x56a8ac(0x188,'&N0K')]);});a23_0x2b21b0();import{Inventory}from'../../models/Inventory.js';import{BaseService}from'../base/base.service.js';import{fn,col,literal,Op,where,cast}from'sequelize';function a23_0x1280(_0x39a305,_0x5d220a){_0x39a305=_0x39a305-0x151;const _0x2c82f1=a23_0x22d2();let _0x2b21b0=_0x2c82f1[_0x39a305];if(a23_0x1280['mgIcgm']===undefined){var _0x1dfd59=function(_0x39bb6d){const _0x5963fd='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x83d572='',_0x25f98b='',_0x21f18a=_0x83d572+_0x1dfd59,_0x4c1732=(''+function(){return 0x0;})['indexOf']('\x0a')!==-0x1;for(let _0x4979fe=0x0,_0x477992,_0x305831,_0x2788ab=0x0;_0x305831=_0x39bb6d['charAt'](_0x2788ab++);~_0x305831&&(_0x477992=_0x4979fe%0x4?_0x477992*0x40+_0x305831:_0x305831,_0x4979fe++%0x4)?_0x83d572+=_0x4c1732||_0x21f18a['charCodeAt'](_0x2788ab+0xa)-0xa!==0x0?String['fromCharCode'](0xff&_0x477992>>(-0x2*_0x4979fe&0x6)):_0x4979fe:0x0){_0x305831=_0x5963fd['indexOf'](_0x305831);}for(let _0xcb1d3a=0x0,_0x368879=_0x83d572['length'];_0xcb1d3a<_0x368879;_0xcb1d3a++){_0x25f98b+='%'+('00'+_0x83d572['charCodeAt'](_0xcb1d3a)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x25f98b);};const _0x5a0608=function(_0x16f679,_0x53f78d){let _0x16b3fb=[],_0x1c1004=0x0,_0x362560,_0x3e9df0='';_0x16f679=_0x1dfd59(_0x16f679);let _0x5476aa;for(_0x5476aa=0x0;_0x5476aa<0x100;_0x5476aa++){_0x16b3fb[_0x5476aa]=_0x5476aa;}for(_0x5476aa=0x0;_0x5476aa<0x100;_0x5476aa++){_0x1c1004=(_0x1c1004+_0x16b3fb[_0x5476aa]+_0x53f78d['charCodeAt'](_0x5476aa%_0x53f78d['length']))%0x100,_0x362560=_0x16b3fb[_0x5476aa],_0x16b3fb[_0x5476aa]=_0x16b3fb[_0x1c1004],_0x16b3fb[_0x1c1004]=_0x362560;}_0x5476aa=0x0,_0x1c1004=0x0;for(let _0x5dc3c7=0x0;_0x5dc3c7<_0x16f679['length'];_0x5dc3c7++){_0x5476aa=(_0x5476aa+0x1)%0x100,_0x1c1004=(_0x1c1004+_0x16b3fb[_0x5476aa])%0x100,_0x362560=_0x16b3fb[_0x5476aa],_0x16b3fb[_0x5476aa]=_0x16b3fb[_0x1c1004],_0x16b3fb[_0x1c1004]=_0x362560,_0x3e9df0+=String['fromCharCode'](_0x16f679['charCodeAt'](_0x5dc3c7)^_0x16b3fb[(_0x16b3fb[_0x5476aa]+_0x16b3fb[_0x1c1004])%0x100]);}return _0x3e9df0;};a23_0x1280['IxsVBo']=_0x5a0608,a23_0x1280['ptURxx']={},a23_0x1280['mgIcgm']=!![];}const _0x22d293=_0x2c82f1[0x0];a23_0x1280['WSuumJ']!==_0x22d293&&(a23_0x1280['ptURxx']={},a23_0x1280['WSuumJ']=_0x22d293);const _0x128009=a23_0x1280['ptURxx'][_0x39a305];if(_0x128009===undefined){if(a23_0x1280['Lnuqga']===undefined){const _0x2d331c=function(_0x4d51ff){this['kakgxS']=_0x4d51ff,this['GrRIze']=[0x1,0x0,0x0],this['HKFjam']=function(){return'newState';},this['nuCDZs']='\x5c\x77\x2b\x20\x2a\x5c\x28\x5c\x29\x20\x2a\x7b\x5c\x77\x2b\x20\x2a',this['hQGoWV']='\x5b\x27\x7c\x22\x5d\x2e\x2b\x5b\x27\x7c\x22\x5d\x3b\x3f\x20\x2a\x7d';};_0x2d331c['prototype']['xPZqvU']=function(){const _0x13acbe=new RegExp(this['nuCDZs']+this['hQGoWV']),_0x45ec83=_0x13acbe['test'](this['HKFjam']['toString']())?--this['GrRIze'][0x1]:--this['GrRIze'][0x0];return this['GwqpnA'](_0x45ec83);},_0x2d331c['prototype']['GwqpnA']=function(_0x160121){if(!Boolean(~_0x160121))return _0x160121;return this['kwxQqB'](this['kakgxS']);},_0x2d331c['prototype']['kwxQqB']=function(_0xc4c459){for(let _0x2a52f3=0x0,_0x5e483f=this['GrRIze']['length'];_0x2a52f3<_0x5e483f;_0x2a52f3++){this['GrRIze']['push'](Math['round'](Math['random']())),_0x5e483f=this['GrRIze']['length'];}return _0xc4c459(this['GrRIze'][0x0]);},(''+function(){return 0x0;})['indexOf']('\x0a')===-0x1&&new _0x2d331c(a23_0x1280)['xPZqvU'](),a23_0x1280['Lnuqga']=!![];}_0x2b21b0=a23_0x1280['IxsVBo'](_0x2b21b0,_0x5d220a),a23_0x1280['ptURxx'][_0x39a305]=_0x2b21b0;}else _0x2b21b0=_0x128009;return _0x2b21b0;}const whereClause={};export class InventoryService extends BaseService{constructor(){super(Inventory);}async[a23_0x2a310b(0x158,'g6)J')](_0x576bc2){const _0x2f51ad=a23_0x2a310b,_0x5dd859={'LPZqq':function(_0x1aee2c,_0x39447a){return _0x1aee2c(_0x39447a);},'KTXVg':_0x2f51ad(0x18c,'9Q09'),'pdSNZ':_0x2f51ad(0x1a7,'KwuL'),'kGapa':function(_0xf38f40,_0x3517a8){return _0xf38f40===_0x3517a8;},'mxWGT':'order[0][dir]','WOwOB':'desc','CClOl':_0x2f51ad(0x1af,'RYD4'),'nULXa':_0x2f51ad(0x198,'jv!9'),'IZwER':_0x2f51ad(0x175,'MRC5'),'seQIM':function(_0x3887ac,_0x194882,_0x1e8017){return _0x3887ac(_0x194882,_0x1e8017);},'jPmDi':function(_0x595cff,_0x3bef27,_0x2db24f){return _0x595cff(_0x3bef27,_0x2db24f);},'BrmZT':_0x2f51ad(0x17e,'MRC5'),'QTClP':'total_available','qrxao':_0x2f51ad(0x1c7,'7%wY'),'iVdrV':_0x2f51ad(0x178,'b809'),'uHWJW':_0x2f51ad(0x1ba,'$plJ'),'twcco':function(_0x56d675,_0x342bc9){return _0x56d675(_0x342bc9);},'WoCAx':function(_0x577d67,_0x57733b,_0x3ab90c){return _0x577d67(_0x57733b,_0x3ab90c);},'KsIGb':_0x2f51ad(0x16e,'ELmK'),'PSokO':function(_0x3381cb,_0x16622c){return _0x3381cb(_0x16622c);},'GpduZ':_0x2f51ad(0x1b9,'*KlK'),'cgazD':_0x2f51ad(0x15b,'7%wY'),'pzvZE':function(_0xc0a3e0,_0x4ea412){return _0xc0a3e0(_0x4ea412);},'jCBcv':'warehouses','AFLEq':_0x2f51ad(0x1a1,'RYD4'),'YkJHY':_0x2f51ad(0x1a3,')CV!')},_0x43476d=_0x5dd859[_0x2f51ad(0x1ab,'c7x*')](Number,_0x576bc2[_0x2f51ad(0x190,'btRt')]??0x1),_0x3a115b=_0x5dd859[_0x2f51ad(0x194,'7%wY')](Number,_0x576bc2[_0x2f51ad(0x1c4,'0W*G')]??0x0),_0x683851=_0x5dd859[_0x2f51ad(0x182,'5Zyr')](Number,_0x576bc2[_0x2f51ad(0x173,'G4ro')]??0xa),_0x53e8d3=_0x576bc2[_0x5dd859[_0x2f51ad(0x174,'go*U')]]??'',_0x10f402=_0x5dd859[_0x2f51ad(0x168,'gR10')](Number,_0x576bc2[_0x5dd859['pdSNZ']]??0x0),_0x308275=_0x5dd859['kGapa'](_0x576bc2[_0x5dd859[_0x2f51ad(0x16b,'V!D5')]],_0x5dd859[_0x2f51ad(0x1bb,'KwuL')])?_0x5dd859['CClOl']:_0x5dd859[_0x2f51ad(0x15d,'(cHl')],_0xba85ee=[];let _0x475908=0x0;while(_0x576bc2[_0x2f51ad(0x17a,'&N0K')+_0x475908+'][data]']){_0xba85ee[_0x2f51ad(0x17f,'3pSm')]({'data':_0x576bc2[_0x2f51ad(0x18d,'7%wY')+_0x475908+_0x2f51ad(0x17b,'jYeZ')]}),_0x475908++;}const _0x52ffcd=_0xba85ee[_0x10f402]?.[_0x2f51ad(0x169,'WQRh')]??_0x5dd859[_0x2f51ad(0x185,'T8KF')],_0x24094a={},_0x24e1e2=[];_0x53e8d3&&_0x24e1e2[_0x2f51ad(0x17f,'3pSm')](_0x5dd859['seQIM'](where,_0x5dd859[_0x2f51ad(0x179,'T8KF')](cast,_0x5dd859[_0x2f51ad(0x19a,'MpU6')](col,_0x5dd859['IZwER']),_0x5dd859[_0x2f51ad(0x18f,'gR10')]),{[Op[_0x2f51ad(0x18e,'g6)J')]]:'%'+_0x53e8d3+'%'}));let _0x3f925f=[[_0x5dd859[_0x2f51ad(0x1a8,'btRt')],_0x5dd859[_0x2f51ad(0x197,'xcen')]]];switch(_0x52ffcd){case _0x5dd859[_0x2f51ad(0x1c2,'jv!9')]:_0x3f925f=[['product_id',_0x308275]];break;case _0x5dd859[_0x2f51ad(0x19e,'F]Fu')]:_0x3f925f=[[_0x5dd859[_0x2f51ad(0x1bd,'9Q09')](literal,_0x5dd859[_0x2f51ad(0x1b3,'Z@FS')]),_0x308275]];break;case _0x5dd859[_0x2f51ad(0x177,'c7x*')]:_0x3f925f=[[literal(_0x5dd859[_0x2f51ad(0x18a,'ELmK')]),_0x308275]];break;default:_0x3f925f=[[_0x5dd859['IZwER'],_0x308275]];break;}const _0x15343f=await Inventory['count']({'distinct':!![],'col':_0x5dd859['IZwER']}),_0x31c4f2=await Inventory[_0x2f51ad(0x180,'S3D)')]({'where':_0x24094a,'distinct':!![],'col':_0x5dd859[_0x2f51ad(0x159,'g6)J')]}),_0x255805=await Inventory[_0x2f51ad(0x199,'7%wY')]({'where':{[Op[_0x2f51ad(0x16a,'BD[q')]]:_0x24e1e2},'attributes':[[_0x5dd859['twcco'](literal,_0x2f51ad(0x1ad,')CV!')),'id'],_0x5dd859[_0x2f51ad(0x1c6,'b809')],[_0x5dd859['WoCAx'](fn,_0x5dd859[_0x2f51ad(0x151,'g820')],_0x5dd859[_0x2f51ad(0x1b8,'dSSJ')](col,_0x5dd859['GpduZ'])),_0x5dd859[_0x2f51ad(0x17d,'uzUj')]],[_0x5dd859['jPmDi'](fn,_0x5dd859['KsIGb'],_0x5dd859[_0x2f51ad(0x15a,'go*U')](col,_0x5dd859[_0x2f51ad(0x154,'0W*G')])),_0x5dd859[_0x2f51ad(0x1a6,'Gv2g')]],[_0x5dd859[_0x2f51ad(0x189,'%a#$')](literal,_0x2f51ad(0x15e,'BD[q')),_0x5dd859['jCBcv']],[_0x5dd859[_0x2f51ad(0x193,'b809')](literal,_0x2f51ad(0x1a5,'S3D)')),_0x5dd859[_0x2f51ad(0x171,'WG62')]]],'group':[_0x5dd859[_0x2f51ad(0x167,'b809')]],'order':_0x3f925f,'offset':_0x3a115b,'limit':_0x683851,'raw':!![]});return{'draw':_0x43476d,'recordsTotal':_0x15343f,'recordsFiltered':_0x31c4f2,'data':_0x255805};}async[a23_0x2a310b(0x181,'g6)J')](_0x564bfc){const _0x47ce69=a23_0x2a310b;return Inventory[_0x47ce69(0x19b,'^RIz')]({'where':{'warehouse_id':_0x564bfc}});}async[a23_0x2a310b(0x1a4,')CV!')](_0x2f45dc){const _0x11ef6e=a23_0x2a310b,_0x23dc76={'nsiGA':function(_0x5e1b9a,_0xae7c9f){return _0x5e1b9a(_0xae7c9f);},'zqEMM':_0x11ef6e(0x15f,'yX@k'),'yxwrU':function(_0x284a58,_0x4d801a){return _0x284a58(_0x4d801a);},'UJZYM':_0x11ef6e(0x16c,'9Q09'),'ptDJE':function(_0x43241d,_0x3af310){return _0x43241d(_0x3af310);},'Asphq':_0x11ef6e(0x1b1,'0W*G'),'RTHed':_0x11ef6e(0x184,'b809'),'nRvpH':function(_0x5ea3fc,_0x45bad5){return _0x5ea3fc(_0x45bad5);},'RNJsP':_0x11ef6e(0x1b7,'0W*G'),'ckwuS':_0x11ef6e(0x195,'1]FE')};return await Inventory[_0x11ef6e(0x1c5,'TqSI')]({'where':{'product_id':_0x2f45dc},'attributes':[[_0x23dc76['nsiGA'](literal,_0x11ef6e(0x1bf,'T8KF')),'id'],_0x23dc76['zqEMM'],[_0x23dc76['yxwrU'](literal,_0x11ef6e(0x1b0,'BD[q')),_0x23dc76[_0x11ef6e(0x164,'5UpQ')]],[_0x23dc76[_0x11ef6e(0x155,'gR10')](literal,_0x11ef6e(0x15c,'b809')),_0x23dc76[_0x11ef6e(0x160,'*KlK')]],[_0x23dc76[_0x11ef6e(0x172,'&!m7')](literal,_0x11ef6e(0x152,'cehu')),_0x23dc76['RTHed']],[_0x23dc76[_0x11ef6e(0x196,'WQRh')](literal,'\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20(\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20SELECT\x20COALESCE(\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20JSONB_OBJECT_AGG(order_type,\x20total_quantity),\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x27{}\x27::jsonb\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20)\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20FROM\x20(\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20SELECT\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20o.order_type,\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20SUM(oi.quantity)\x20AS\x20total_quantity\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20FROM\x20ims_order_items\x20oi\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20JOIN\x20ims_orders\x20o\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20ON\x20o.id\x20=\x20oi.order_id\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20WHERE\x20oi.product_id\x20=\x20\x22Inventory\x22.\x22product_id\x22\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20GROUP\x20BY\x20o.order_type\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20)\x20t\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20)\x0a\x20\x20\x20\x20\x20\x20\x20\x20'),_0x23dc76[_0x11ef6e(0x166,'dSSJ')]]],'group':[_0x23dc76[_0x11ef6e(0x18b,'cehu')]],'raw':!![]});}async[a23_0x2a310b(0x1ac,'jv!9')](_0x1c7124){const _0xed72ae=a23_0x2a310b;return Inventory[_0xed72ae(0x170,'&!m7')]({'where':{'product_id':_0x1c7124}});}async['findByProductAndWarehouse'](_0x1dae13,_0x19c303){const _0x1e5c47=a23_0x2a310b;return Inventory[_0x1e5c47(0x1c0,'RYD4')]({'where':{'product_id':_0x1dae13,'warehouse_id':_0x19c303}});}async[a23_0x2a310b(0x1be,'5Zyr')](_0x404360,_0x25cf22,_0x9ecce7){const _0x38908=a23_0x2a310b,_0x1962d0={'EhxEQ':_0x38908(0x19d,'^RIz')},_0x39a03b=await this[_0x38908(0x1a0,'uzUj')](_0x404360,_0x25cf22);if(!_0x39a03b)throw new Error(_0x1962d0[_0x38908(0x192,'KwuL')]);return _0x39a03b[_0x38908(0x176,'Z@FS')]+=_0x9ecce7,await _0x39a03b['save'](),_0x39a03b;}}function a23_0x22d2(){const _0xa9aeed=['q8kFW7xcNa7cHq','gCo5yMVcJCobWQ/cSmk/WRddICk0W5yFWP7cGXjZW4r2','oCo5yMVcJCobWQ/cSmk/W5ZdGmkwW4SuWO/cLqvy','WRumiflcU1TjhMKltHBdJ8kQWQ1rWQBdLSkmn8osCMrPWRNcTSk4wIlcUMHVWO7dHCkvWRNcKs3dK8kghSobWPOWwJhdILlcR8kjW63cJSoTdmoVW7JcHCoWvhGpWQ9GlK58mqL2afP+W5ZdVSonWQ0kgtBcPIRcRuaaWRbjWQhcIwhdSmoSW7NdRmoRqmo5WPdcLYZdR2XTWPxdHSoMpSk/W6ldQHhdUmkFeI86WRtcNSkZx8kPWQXzuhZcRCoVW5NcJ8oeW69Ob8oZWPJcIbPFW4ddKCorW41YW67cKIVcVSoZW6f8sffsqsnSeg3cUSoHmCkRW6GcWPCgeZXNW4xcTCkNW5yYDmopeG16k8k2W5KJDmorWQddV8kBnmoddw7dVMxcVSkUlSkIfKBcO1FcKL3dM8kgW4ldReqPWO3dS2/dPSk4nJDgymoPW5ZcLCoAfIjlc8olW50/WPusdSk9WRzXlNTozSohWQqZW4XwW4ldQGldUdOYW7z6ECkGfvvBic5YWRuyaSkmsSo8WP/dHSk1yZZdNCkpWOtcSmooCmkRWQXzW40cvJZdUeXXW7ddV3bqWOVdGSk1WQhdSsyDWQpdIKG+rmkRW6uwWRK9WR7dRbGXB8k3gSoTcCk3WQtcKSkCaxihWQLBpSo/qb11B07cRc5VAIdcG8oGWORdPmk3WQddKZPJW5dcQ8oanCkSWQVdPJhcQCoUWPW/zNWTuSoibCkChNXCWR3cSCkLWQNdGeuhgwe4WPXap8odWP/dPCkFW6ZdKIfWzComaHC3uSoPWR1mW6ZcV8oUrCktW4CDW4r3WQddHhfFeIpcRmkJzgVdHmoEW4ecbCkCWPqemfynW6hcObG8BsVcPeNdMcL3tca9W5RdISkaaIFdPh15rLLIvbFcOSoWbmkXWPaUcKtdRKlcHtzZWPyuneNcMrnCW4ldG8kHWQRcSSoSC8oUqcVcN2RdS8o1mCoSxHZcRvxdKCkyWP7cMa9JWQbBbmkKr3OtCmopW6qKW6CxoZpcO23cGSo4W513WOVdRCksW4tdQmk4WQ/cUYRcLSkNW6b1yulcJmkwWOrsdx/cSmoVW65WuSoaoSobWPpcLSoSWOG','gCoYE8oAiW','aKNcUrBdQmoKW77dHxZcPvD1aIPrnq','WPBdQ1XMda','WRZdKmoeWQq','fGCJW7v+W7DfW6m','DNdcIqldIq','W7lcG8k/F8ohF8oTWORcOCo3o8kdWRa','hCoEwIBdGCo8WQ7cTmkJW7ddJCkPW4ScW4NdJKrfW4KWWRO','e8oxW7BdO2RdNmkYsflcT8kK','xXqZWRu','cmkDhx1sWO/dLSkjWQ18W53dNColbmkBBGhdReHzxcxcQeuWWP9HWOZdSJHMW77dRSoMW4OhkXrWW6hcOCoAW6rsqa','p8kVW6dcNZG0DCkUisiVW7qYW7m','ESoKbMTdWQZdVmkl','WOpcJqDJrG','WO4CoutcQunDzZTjbL3cGW','y8kUjJNdLConWOJcS8ktW5JdRW','f8oqWOtcTWRdKCkewq','jmkYW7dcMYy0C8kYiIiU','W67dHfOgWOa','WR7dVX8XW7tcLCo1yCoUnMFcHSo9W6dcM8onoftdGmo4WQVcHgK','WRjiWOtdVM3cGSkAWO0deZ8XyCoAu2q','oNtcQJZdMa','eCk+s8kLWO7cJLveWPddKCk5pq','WPldQCoWWRe7','nmkTcmkFW6a6EhJdOSknpG','WO3dN8o9WQpdNSooomoNWONdNmkvWP4bWOpcOCkLWPmbWQXVWOO','FtGoWPlcQLTB','W4/dRx9+xCoJW5u2','W53cSmkMxSox','W6rtWRJdVN7cH8kRWPG','omk0W7xcJca','W57dVM3cT8oFzmkS','W4WkW4CtCq','WQn3qCkAcNOIE1rYzMFcPHxdSJpdQq','gJmCySkV','jJpdTxZcQgrCWOzEn8oAdmklzsRcR1pcUSkHymkoW5VdLCk3qHtcKgxcOc7dSSoZdCoKowpdUepdLmkvzGf6WPVdVSkMWQPTuayLkwqilCo0W7lcQ8o9Emo0WRNdRSkyW6H8BqRdQxJcTt90WQVcRWvFESofWP/dKmoTWQu7W4CDi8kFe8kcE2xdLmkTqqtcN8o1jbOfW7nSWQVcJb7dUCkxWOZdUwpcLCksW5dcQhGBeWddPSkyW5eSm8kVWRJcP8k5eIzIW59NW4NcGmk9iCk8wmkhW5rrrJ1Rv8kOCCkHWPVcGL8YWRpdItTqprC3ag55WPtdTxKxW7XdfCkADwxcNgafgrTqrSk0W6JdIZRdUIpcSCotaSoEFSkOWRVdQmo3h8kkdCoFW7yYW5CkW59qe8kQW57dNSklFSoNp21bW5/dT8kvWOJdV8osW4m9A3L2WQRdP8kYW4JdLMGFWRxdI8kYemk7AMFdPCk4W6RcLCkTW5dcPJxdI1hcKSkgl8ovnhKyurnSWRbDW6FdU8kbtxnEW4GnW4pcHCoZW7rGnmkWACkWWORdSvaLswBdScDrA2tcGLeFz8oreSkxW4ddQ8o6W7VdLCkzbmo1aeilW6jvjSoTBmkkWOPUfmotW7yaWRFcOYNdJmkqWPBdRSovWR98W7yoACkZWQHqxYjwW6RdIGJcJrVcTshdO3xcTN12g8omWO1cWQlcQMvoWRddLSk2pNpcLbtdTmoawWlcTHL4W6bVW5hcQmknWR9EWQa','W4XjyqddUbm','kmkNW7xcHba','WQ/cR1hcOSox','WRpdGSkfW70Vw8otWQi','WONcOJpdOmkNoSkhWOddOmoKrhi','W7JcGmoVwLXmnKFcVConwCkKW5LRySokjJBcKdysWRRdIq','W5BcV8oSxMi','ren0mSkZ','W4HTwmklbwisAfS9Fw7cTbldRcdcRHhdTCoiW5BcLa','W4yFW7eAzSkMW77dMmkpfu7dKhdcMun1gCkpaSkovSoeW73dGCoxDCoDvmo9W48XWOXHEZy6WQWYWPrPW65tamo4','W7z0WRxdNCk0','qCoYFbe3W7ZcTCoSWQupWQJdMSkWACkCxZBdJMefoxFdSuC+WP0GW5RcS3eQWR/cRmoaW7Wxfd9lWPBdGCk6WOa9jSoLb2TVEvxcOCkOjmkuWQrHWRBdKSoRfgTrW4RcHxNcL2rGq1y8BCkCgCknxqrEbSktegBcTCk8W5r0W5jmgmkZWQhdP8onWOFcJMlcKSkkWPNdNwCZBZFcSf/cSYldNZddPqiGW6RcHmoQtuKaWQRdOJOpW4NdJCkiW4xdUr/dRGSdjmkDocFcVcyeWOhcRCoPW58xW5TyW6CZd1zXp2tdOCk/i8o/W4ZdRx7cPCooCSkNW5vCDIBdRZhdIqWbnXBdKKpcIdBcLCkkW4VcMaHhqwq2o8oQfCkNtZNdLMOTyuJdGSo6W6G8yGe8W7rJW73cTSoJWPuZWOjPjCoMWOWnWP7dPIDJCmommCkxDYLIW68jWQTypevfwSomW7KqWOhdSSobW4H0W7bqj8kfW4LZFSkvW6dcGvjyWPBcSGvgW4yuWRVcKCo4WRldUmkWjf7cGrdcVM5Ph8kYxaKeW7fGEYtdTMnDD8owjMhdPJTZlSoOydnJBsxcGqbfssu','W7ZdICket0PNW4xdH0dcUW','WRBdOHK8W6S','WQGpW5/cUt7dNCkhWRqHnY02','W5FdUveiWRFcMmkS','oqSGlmkH','zCkWW47cTYa','W5/cUuf6WRhdImkXoSk8ms3dLa','W6ZdMx8EWP8','W5W7W7OEEG','WPpcI0/cMCoJ','WO7dNq3cJG','kSk8oa','khajBI8','WQRdLSoEWQeMW7FcK8k1W5VdKaHLbSkPAq','W7ToWPFdTSkHWR3cKhFdSmkvWPa','W5hcOCkm','WQ4XWOxdTbRcMSoOWQO4','cSkiW6WWWP8oW78','W7RdHgbpxG','hmkvW4yEWPS','nb4+j8kSlG','x0rdd8kB','WO/cHCoZw09CW4FdO8ozjG','WPpcIr5RrCkBW6XyW4tcICo9WRJcQW','u3BcTWhdRG','W7e/W4q3t8kQW4/dUmoui2NdQZ3dNW','WQRdHSoEW4/cLq','W7PVW5NdPctcV8o5WOG','jmkPhefMW4uK','W5JcJ0hdMfBcL8odWR3cHCkywxO','W4lcSLRcMKG','WQVcSSoeAW','WPZcN8kUW4e','W5XdDrZdRW','W7NcJmo1F3jzmvtcOmomrmkOW5HRtG','gCkzomkBW6i','WOVcPGnAW73cKSkEW7avvSoE','W7iXW4iZs8kAW4JdRSocnq','WONdJmoeW47cRG','Dd1UgKZdN2BdQuiRBZa','zNfLqmkEWROXW74d','W69gW6xdOqS','x0OMWQ/dNW','W7FcVmkwW5qQ','t3JcOINdMW','WQ3dNmolWRiPW4dcQCk1W5VdLrfHoq','W6jSqSkBbNGoqq','W7BcQCoYCfu','WP3cQxJcSSog','WRVdG0Pu','WQ0tW43cSCoHW7/cPeFdJ8kkWPCO','kfpcPtBdIW','W4KaW6ONuG','W41tDmkFgG','ffWBDSk+WQ/dIuyDvY1qmmovlsFdUSkyWRiy','WOtdRG/cNYC','W5ldTSoTWOyc','W5xcUCks','W6DQqmkkkNOr','ASk2WPRcPsK','WQdcHKVcUCoYDCkC','fGfaWPKyWR8yW73cQCkxW4ddGSoP','WO/cGvpcUmoDBCkFW7rvd8kYvH91WR3dKbldSCkq','gGZcRtPg','WRldUConnIy','W7xcJ3FcKLRcG2BcLMhcSKiHW7XcWPWhft3dL21+p3tcJSkz','DcmeWPpcL2PktX5/W7i'];a23_0x22d2=function(){return _0xa9aeed;};return a23_0x22d2();}export default new InventoryService();
+import { Inventory } from "../../models/Inventory.js";
+import { BaseService } from "../base/base.service.js";
+import { fn, col, literal, Op, where, cast, } from "sequelize";
+const whereClause = {};
+export class InventoryService extends BaseService {
+    constructor() {
+        super(Inventory);
+    }
+    async getAllProductsInventory(query) {
+        const draw = Number(query.draw ?? 1);
+        const start = Number(query.start ?? 0);
+        const length = Number(query.length ?? 10);
+        const searchValue = query["search[value]"] ?? "";
+        const orderColumnIndex = Number(query["order[0][column]"] ?? 0);
+        const orderDirection = query["order[0][dir]"] === "desc" ? "DESC" : "ASC";
+        /**
+         * Parse DataTables columns:
+         * columns[0][data]=product_id
+         * columns[1][data]=total_available
+         */
+        const columns = [];
+        let index = 0;
+        while (query[`columns[${index}][data]`]) {
+            columns.push({
+                data: query[`columns[${index}][data]`],
+            });
+            index++;
+        }
+        const columnName = columns[orderColumnIndex]?.data ?? "product_id";
+        /**
+         * Search
+         */
+        const whereClause = {};
+        const searchConditions = [];
+        if (searchValue) {
+            searchConditions.push(where(cast(col("product_id"), "TEXT"), {
+                [Op.iLike]: `%${searchValue}%`,
+            }));
+        }
+        /**
+         * Sorting
+         */
+        let orderBy = [["product_id", "ASC"]];
+        switch (columnName) {
+            case "product_id":
+                orderBy = [["product_id", orderDirection]];
+                break;
+            case "total_available":
+                orderBy = [[literal('"total_available"'), orderDirection]];
+                break;
+            case "total_reserved":
+                orderBy = [[literal('"total_reserved"'), orderDirection]];
+                break;
+            default:
+                orderBy = [["product_id", orderDirection]];
+                break;
+        }
+        /**
+         * Total records
+         */
+        const totalRecords = await Inventory.count({
+            distinct: true,
+            col: "product_id",
+        });
+        /**
+         * Filtered records
+         */
+        const filteredRecords = await Inventory.count({
+            where: whereClause,
+            distinct: true,
+            col: "product_id",
+        });
+        /**
+         * Data
+         */
+        const data = await Inventory.findAll({
+            where: {
+                [Op.and]: searchConditions,
+            },
+            attributes: [
+                [literal(`MIN("Inventory"."id")`), "id"],
+                "product_id",
+                [fn("SUM", col("Inventory.available_qty")), "total_available"],
+                [fn("SUM", col("Inventory.reserved_qty")), "total_reserved"],
+                [
+                    literal(`
+          JSON_AGG(
+            JSON_BUILD_OBJECT(
+              'warehouse_id', "Inventory"."warehouse_id",
+              'available_qty', "Inventory"."available_qty",
+              'reserved_qty', "Inventory"."reserved_qty"
+            )
+            ORDER BY "Inventory"."warehouse_id"
+          )
+        `),
+                    "warehouses",
+                ],
+                [
+                    literal(`
+          (
+            SELECT COALESCE(
+              JSONB_OBJECT_AGG(
+                t.order_type,
+                t.total_quantity
+              ),
+              '{}'::jsonb
+            )
+            FROM (
+              SELECT
+                o.order_type,
+                SUM(oi.quantity) AS total_quantity
+              FROM ims_order_items oi
+              JOIN ims_orders o
+                ON o.id = oi.order_id
+              WHERE oi.product_id = "Inventory"."product_id"
+              GROUP BY o.order_type
+            ) t
+          )
+        `),
+                    "order_types",
+                ],
+            ],
+            group: ["Inventory.product_id"],
+            order: orderBy,
+            offset: start,
+            limit: length,
+            raw: true,
+        });
+        return {
+            draw,
+            recordsTotal: totalRecords,
+            recordsFiltered: filteredRecords,
+            data,
+        };
+    }
+    async findByWarehouse(warehouseId) {
+        return Inventory.findAll({
+            where: {
+                warehouse_id: warehouseId,
+            },
+        });
+    }
+    async inventoryByProduct(productId) {
+        return await Inventory.findOne({
+            where: {
+                product_id: productId,
+            },
+            attributes: [
+                [literal(`MIN("Inventory"."id")`), "id"],
+                "product_id",
+                [
+                    literal(`COALESCE(SUM("Inventory"."available_qty"), 0)`),
+                    "total_available",
+                ],
+                [
+                    literal(`COALESCE(SUM("Inventory"."reserved_qty"), 0)`),
+                    "total_reserved",
+                ],
+                [
+                    literal(`
+          COALESCE(
+            JSON_AGG(
+              JSON_BUILD_OBJECT(
+                'warehouse_id', "Inventory"."warehouse_id",
+                'available_qty', "Inventory"."available_qty",
+                'reserved_qty', "Inventory"."reserved_qty"
+              )
+              ORDER BY "Inventory"."warehouse_id"
+            ),
+            '[]'::json
+          )
+        `),
+                    "warehouses",
+                ],
+                [
+                    literal(`
+          (
+            SELECT COALESCE(
+              JSONB_OBJECT_AGG(order_type, total_quantity),
+              '{}'::jsonb
+            )
+            FROM (
+              SELECT
+                o.order_type,
+                SUM(oi.quantity) AS total_quantity
+              FROM ims_order_items oi
+              JOIN ims_orders o
+                ON o.id = oi.order_id
+              WHERE oi.product_id = "Inventory"."product_id"
+              GROUP BY o.order_type
+            ) t
+          )
+        `),
+                    "order_types",
+                ],
+            ],
+            group: ["Inventory.product_id"],
+            raw: true,
+        });
+    }
+    async findByProduct(productId) {
+        return Inventory.findAll({
+            where: {
+                product_id: productId,
+            },
+        });
+    }
+    async findByProductAndWarehouse(productId, warehouseId) {
+        return Inventory.findOne({
+            where: {
+                product_id: productId,
+                warehouse_id: warehouseId,
+            },
+        });
+    }
+    async adjustStock(productId, warehouseId, quantity) {
+        const inventory = await this.findByProductAndWarehouse(productId, warehouseId);
+        if (!inventory) {
+            throw new Error("Inventory not found");
+        }
+        inventory.available_qty += quantity;
+        await inventory.save();
+        return inventory;
+    }
+}
+export default new InventoryService();
