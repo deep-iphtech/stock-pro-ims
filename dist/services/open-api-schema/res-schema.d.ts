@@ -8,10 +8,6 @@ declare const resSchemas: {
             readonly name: {
                 readonly type: "string";
             };
-            readonly isDeletable: {
-                readonly type: "boolean";
-                readonly description: "Returned by the list endpoint. False if the warehouse is linked to any inventory or order item.";
-            };
             readonly created_at: {
                 readonly type: "string";
                 readonly format: "date-time";
