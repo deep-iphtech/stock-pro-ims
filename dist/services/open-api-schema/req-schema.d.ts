@@ -82,7 +82,7 @@ declare const reqSchemas: {
                 readonly type: "object";
             };
             readonly shipping_charges: {
-                readonly type: "integer";
+                readonly type: "number";
             };
             readonly discount: {
                 readonly type: "integer";
